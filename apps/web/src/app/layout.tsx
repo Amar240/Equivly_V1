@@ -10,8 +10,9 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
-  title: "Equivly - Save Thousands on Your Degree",
+  title: "Equivly",
   description: "Transfer community college credits to your university.",
+
 };
 
 export default function RootLayout({
