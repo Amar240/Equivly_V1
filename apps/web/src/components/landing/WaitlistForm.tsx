@@ -1,57 +1,71 @@
 "use client";
 
-import { useActionState, useEffect } from "react";
+import { useActionState } from "react";
 import { useFormStatus } from "react-dom";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import { Loader2 } from "lucide-react";
 import { submitWaitlist } from "@/app/actions";
 import { toast } from "sonner";
-import { cn } from "@/lib/utils";
+import { useEffect } from "react";
+import { Input } from "@/components/ui/input";
+import { Button } from "@/components/ui/button";
+
+// Initial state matching the action's State type
+const initialState = {
+  success: false,
+  message: "",
+};
 
 function SubmitButton() {
   const { pending } = useFormStatus();
+  
   return (
     <Button 
-      size="lg" 
-      className="h-16 px-10 text-xl w-full sm:w-auto rounded-2xl shadow-lg shadow-primary/20 hover:shadow-primary/40 transition-all hover:-translate-y-1 disabled:opacity-50"
+      type="submit" 
       disabled={pending}
+      className={`h-12 px-8 text-base font-extrabold shadow-lg rounded-2xl uppercase tracking-wider transition-all
+        ${pending ? 'opacity-80 cursor-not-allowed' : 'hover:scale-105 active:scale-95 shadow-primary/25 hover:shadow-primary/40'}
+      `}
     >
-      {pending ? "Joining..." : "Join Waitlist"}
+      {pending ? (
+        <>
+          <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+          JOINING...
+        </>
+      ) : (
+        "JOIN WAITLIST"
+      )}
     </Button>
   );
 }
 
 export default function WaitlistForm() {
-    const [state, formAction] = useActionState(submitWaitlist, {
-        success: false,
-        message: "",
-    });
-
+    const [state, action] = useActionState(submitWaitlist, initialState);
+    
     useEffect(() => {
-        if (state.message) {
-            if (state.success) {
-                toast.success(state.message);
-            } else if (state.message !== "Please fix the errors below.") {
-                toast.error(state.message);
-            }
+        if (state?.success) {
+            toast.success("Welcome aboard! 🚀", {
+                description: state.message || "You've been added to the waitlist.",
+            });
+            const form = document.getElementById("waitlist-form") as HTMLFormElement;
+            if (form) form.reset();
+        } else if (state?.message && !state.success) {
+            toast.error("Something went wrong", {
+                description: state.message,
+            });
         }
     }, [state]);
 
     return (
-        <form action={formAction} className="flex flex-col sm:flex-row gap-2 relative">
-             <div className="w-full relative">
+        <form id="waitlist-form" action={action} className="flex flex-col md:flex-row gap-4 w-full max-w-lg mx-auto md:mx-0">
+             <div className="flex-1 relative">
                 <Input 
-                    id="waitlist-input"
-                    name="email"
-                    placeholder="Enter your email address..." 
-                    className={cn(
-                        "h-16 text-xl border-2 focus-visible:ring-4 focus-visible:ring-primary/10 hover:border-primary/50 transition-colors rounded-2xl bg-slate-50 placeholder:text-slate-400 font-bold text-slate-700 px-6 shadow-inner",
-                        state.errors?.email ? "border-red-500 bg-red-50" : "border-slate-200"
-                    )}
+                  id="waitlist-input"
+                  name="email"
+                  type="email" 
+                  placeholder="Enter your email" 
+                  className="h-12 rounded-2xl border-2 border-slate-200 bg-white px-4 text-lg outline-none placeholder:text-slate-400 focus-visible:border-primary/50 focus-visible:ring-4 focus-visible:ring-primary/10 transition-all font-bold text-slate-700 w-full"
+                  required
                 />
-                {state.errors?.email && (
-                    <p className="absolute -bottom-6 left-2 text-xs font-bold text-red-500">{state.errors.email[0]}</p>
-                )}
             </div>
             <SubmitButton />
         </form>

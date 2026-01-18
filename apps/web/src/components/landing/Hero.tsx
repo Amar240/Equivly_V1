@@ -7,7 +7,7 @@ import WaitlistForm from "./WaitlistForm";
 
 export default function Hero() {
   return (
-    <section className="relative pt-16 pb-32 overflow-hidden bg-hero-pattern">
+    <section className="relative py-16 overflow-hidden bg-hero-pattern">
       {/* Background Decorative Elements */}
       <div className="absolute top-20 right-0 w-[500px] h-[500px] bg-accent rounded-full opacity-40 blur-[100px] -z-10 animate-pulse" />
       <div className="absolute bottom-0 left-[-100px] w-[400px] h-[400px] bg-secondary rounded-full opacity-40 blur-[80px] -z-10" />
@@ -60,8 +60,8 @@ export default function Hero() {
           </h1>
 
           <p className="text-xl md:text-2xl text-slate-500 mb-12 max-w-2xl mx-auto leading-relaxed font-semibold">
-            Stay enrolled at your university. Take approved community college courses asynchronously. 
-            <span className="block mt-2 text-slate-800 font-bold">Graduate faster. Save Money.</span>
+            Find course equivalencies, compare AP and IB credit policies, plan your degree, and track your progress. 
+            <span className="block mt-2 text-slate-800 font-bold">For students, parents, and advisors.</span>
           </p>
 
           {/* Waitlist Form */}
@@ -75,18 +75,18 @@ export default function Hero() {
           </div>
 
           {/* Trust Indicators */}
-          <div className="flex flex-wrap justify-center gap-6 md:gap-12 text-slate-500 font-bold text-base md:text-lg">
+          <div className="flex flex-wrap justify-center gap-6 md:gap-8 text-slate-500 font-bold text-base md:text-lg">
             <div className="flex items-center gap-3 group hover:-translate-y-1 transition-transform cursor-default">
               <div className="bg-green-100 p-2 rounded-xl group-hover:bg-green-200 transition-colors"><Check className="w-5 h-5 text-success" strokeWidth={3} /></div>
-              No Guesswork
+              See Where Credits Transfer
             </div>
             <div className="flex items-center gap-3 group hover:-translate-y-1 transition-transform cursor-default">
-              <div className="bg-green-100 p-2 rounded-xl group-hover:bg-green-200 transition-colors"><Check className="w-5 h-5 text-success" strokeWidth={3} /></div>
-              Step-by-Step Guidance
+              <div className="bg-blue-100 p-2 rounded-xl group-hover:bg-blue-200 transition-colors"><Star className="w-5 h-5 text-primary" strokeWidth={3} /></div>
+              Plan Your Degree Path
             </div>
             <div className="flex items-center gap-3 group hover:-translate-y-1 transition-transform cursor-default">
-              <div className="bg-green-100 p-2 rounded-xl group-hover:bg-green-200 transition-colors"><Check className="w-5 h-5 text-success" strokeWidth={3} /></div>
-              Asynchronous
+              <div className="bg-orange-100 p-2 rounded-xl group-hover:bg-orange-200 transition-colors"><Check className="w-5 h-5 text-orange-500" strokeWidth={3} /></div>
+              Track Progress
             </div>
           </div>
 

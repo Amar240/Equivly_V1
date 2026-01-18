@@ -4,24 +4,24 @@ import { Card } from "@/components/ui/card";
 export default function WhyEquivly() {
   const comparisons = [
     {
-      category: "Finding Course Equivalencies",
+      category: "Finding Equivalencies",
       their: "Hours of manual research",
       ours: "Instant multi-course search",
     },
     {
       category: "Planning Your Degree",
       their: "Spreadsheets and guesswork",
-      ours: "Degree Planner with PDF upload",
+      ours: "Visual Planner (Enrollment to Grad)",
     },
     {
-      category: "Transferring Credits",
-      their: "Confusing, multi-step process",
-      ours: "7-step Credit Transfer Center",
+      category: "Getting Answers",
+      their: "Wait for advisor appointments",
+      ours: "24/7 AI Academic Advisor",
     }
   ];
 
   return (
-    <section className="py-24 px-4 bg-white">
+    <section id="how-it-works" className="py-24 px-4 bg-white">
       <div className="container mx-auto max-w-5xl">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-extrabold text-slate-800 mb-6">

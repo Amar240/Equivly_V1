@@ -5,28 +5,28 @@ import { cn } from "@/lib/utils";
 export default function Benefits() {
   const benefits = [
     {
-      title: "Massive Savings",
-      description: "Save avg. $20,000 on your degree. 82% less than university tuition.",
+      title: "Financial Transparency",
+      description: "See potential savings before you enroll anywhere. Compare costs across institutions and make informed decisions about where to take your courses.",
       icon: DollarSign,
       color: "bg-green-500",
       lightColor: "bg-green-100/50",
       textColor: "text-green-700",
       colSpan: "lg:col-span-2",
-      savings: "$20,000"
+      savings: "$20k+"
     },
     {
-      title: "7+ Hours Saved Weekly",
-      description: "Async courses. No scheduled meetings. Learn on your time.",
-      icon: Sun,
+      title: "Save Time Researching",
+      description: "Find course equivalencies instantly instead of spending hours navigating multiple websites and outdated documents.",
+      icon: Sun, // Keeping Sun as 'Zap' equivalent for now, or replace with Zap if imported
       color: "bg-blue-500",
       lightColor: "bg-blue-100/50",
       textColor: "text-blue-700",
       colSpan: "col-span-1"
     },
     {
-      title: "Pass/Fail Protection",
-      description: "Credits transfer as Pass/Fail. Protect your GPA completely.",
-      icon: CheckCircle,
+      title: "Protect Your Credits",
+      description: "Know exactly what transfers before you commit. Avoid wasted coursework and ensure every credit counts toward your degree.",
+      icon: CheckCircle, // Keeping CheckCircle as Shield equivalent
       color: "bg-pink-500",
       lightColor: "bg-pink-100/50",
       textColor: "text-pink-700",
@@ -34,7 +34,7 @@ export default function Benefits() {
     },
     {
       title: "Step-by-Step Guidance",
-      description: "7-step Center guides you from pre-approval to transcript transfer.",
+      description: "From finding course equivalencies to transferring credits successfully, our guided process walks you through every step with clarity.",
       icon: Lightbulb,
       color: "bg-orange-500",
       lightColor: "bg-orange-100/50",
@@ -44,7 +44,7 @@ export default function Benefits() {
   ];
 
   return (
-    <section className="py-20 px-4 bg-slate-50">
+    <section id="benefits" className="py-24 px-4 bg-slate-50">
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-extrabold text-slate-800 mb-6">

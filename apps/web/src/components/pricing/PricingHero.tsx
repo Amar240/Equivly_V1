@@ -1,0 +1,35 @@
+"use client";
+
+import { useWaitlist } from "@/context/WaitlistContext";
+import { Button } from "@/components/ui/button";
+
+export default function PricingHero() {
+  const { openWaitlist } = useWaitlist();
+
+  return (
+    <section className="pt-24 pb-20 px-4 bg-slate-50 border-b border-slate-200">
+      <div className="container mx-auto max-w-4xl text-center">
+        <div className="inline-block bg-white border border-slate-200 shadow-sm rounded-full px-4 py-1.5 mb-6">
+          <div className="flex items-center gap-2">
+            <span className="text-sm font-bold text-slate-600 uppercase tracking-wider">Simple Pricing</span>
+          </div>
+        </div>
+        
+        <h1 className="text-5xl md:text-7xl font-black text-slate-800 mb-6 tracking-tight">
+          Start Free. <span className="text-primary block md:inline">Unlock Everything.</span>
+        </h1>
+        
+        <p className="text-xl text-slate-500 max-w-2xl mx-auto font-bold mb-10 leading-relaxed">
+          Explore course equivalencies for free. Upgrade to Pro for complete savings tracking, AI academic advisor, and comprehensive degree planning tools.
+        </p>
+        
+        <Button 
+            className="h-14 px-8 text-lg rounded-2xl font-extrabold uppercase shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-1 transition-all"
+            onClick={openWaitlist}
+        >
+          Start Free
+        </Button>
+      </div>
+    </section>
+  );
+}
