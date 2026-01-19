@@ -190,7 +190,9 @@ export default function UseCasesContent() {
 }
 
 // Icon component needed for one item
-function CalendarCheck(props: any) {
+import { LucideProps } from "lucide-react";
+
+function CalendarCheck(props: LucideProps) {
     return (
         <svg
       {...props}

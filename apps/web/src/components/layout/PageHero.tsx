@@ -9,6 +9,7 @@ interface PageHeroProps {
   title: React.ReactNode;
   description: string;
   actionLabel?: string;
+  onAction?: () => void;
 }
 
 export default function PageHero({ 
@@ -16,9 +17,18 @@ export default function PageHero({
   badgeColor = "blue", 
   title, 
   description, 
-  actionLabel = "Start Your Journey" 
+  actionLabel = "Start Your Journey",
+  onAction
 }: PageHeroProps) {
   const { openWaitlist } = useWaitlist();
+  
+  const handleAction = () => {
+    if (onAction) {
+        onAction();
+    } else {
+        openWaitlist();
+    }
+  };
 
   // Map simple color names to tailwind classes
   const colorMap = {
@@ -42,7 +52,7 @@ export default function PageHero({
             </p>
              <Button 
                 className="h-14 px-8 text-lg rounded-2xl font-extrabold uppercase shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-1 transition-all"
-                onClick={openWaitlist}
+                onClick={handleAction}
             >
                 {actionLabel}
             </Button>

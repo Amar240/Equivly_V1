@@ -60,7 +60,7 @@ export default function PricingPlans() {
             <Button 
                 variant="outline"
                 className="w-full h-14 rounded-2xl text-lg font-extrabold border-2 border-slate-200 text-slate-500 hover:text-slate-700 hover:border-slate-300 hover:bg-slate-50"
-                onClick={openWaitlist}
+                onClick={() => openWaitlist()}
             >
               Get Started
             </Button>
@@ -114,7 +114,7 @@ export default function PricingPlans() {
 
             <Button 
                 className="w-full h-14 rounded-2xl text-lg font-extrabold shadow-lg shadow-primary/25 hover:shadow-primary/40 uppercase mb-8"
-                onClick={openWaitlist}
+                onClick={() => openWaitlist()}
             >
               Unlock Pro Access
             </Button>

@@ -25,7 +25,7 @@ export default function PricingHero() {
         
         <Button 
             className="h-14 px-8 text-lg rounded-2xl font-extrabold uppercase shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-1 transition-all"
-            onClick={openWaitlist}
+            onClick={() => openWaitlist()}
         >
           Start Free
         </Button>

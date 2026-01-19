@@ -74,7 +74,7 @@ export default function EarningsPotential() {
         </div>
 
         <div className="bg-slate-800 rounded-3xl p-8 md:p-12 text-center text-white relative overflow-hidden">
-          <div className="absolute top-0 left-0 w-full h-full bg-[url('/noise.png')] opacity-10" />
+          <div className="absolute top-0 left-0 w-full h-full opacity-10" />
           <div className="relative z-10 flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
             <div className="space-y-2">
               <div className="text-5xl md:text-6xl font-black text-green-400">20%</div>

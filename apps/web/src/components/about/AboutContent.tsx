@@ -63,7 +63,7 @@ export default function AboutContent() {
             </div>
 
             <div className="bg-slate-50 rounded-[2.5rem] p-8 md:p-10 border-[3px] border-slate-100 relative shadow-xl transform rotate-2 hover:rotate-0 transition-transform duration-500">
-               <div className="absolute top-0 left-0 w-full h-full bg-[url('/noise.png')] opacity-10 rounded-[2.5rem]" />
+               <div className="absolute top-0 left-0 w-full h-full opacity-10 rounded-[2.5rem]" />
               <h3 className="text-xl font-black mb-6 text-center text-slate-700 uppercase tracking-widest">Why We Built This</h3>
               <div className="space-y-4">
                 <div className="p-6 bg-white rounded-2xl shadow-sm border-b-4 border-slate-100">

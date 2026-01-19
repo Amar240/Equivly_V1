@@ -54,7 +54,7 @@ export default function Navbar() {
             </Link>
             <Button 
               className="rounded-xl px-6 font-extrabold text-xs tracking-wider h-10 shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all uppercase"
-              onClick={openWaitlist}
+              onClick={() => openWaitlist()}
             >
               JOIN WAITLIST
             </Button>

@@ -11,7 +11,7 @@ import PricingROI from "@/components/pricing/PricingROI";
 
 export default function PricingPage() {
   return (
-    <main className="min-h-screen pt-20">
+    <main className="min-h-screen">
       <Navbar />
             <PageHero 
               badge="Simple Pricing"
