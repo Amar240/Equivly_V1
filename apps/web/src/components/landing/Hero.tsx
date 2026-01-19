@@ -58,7 +58,7 @@ export default function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
             </div>
-            <span className="text-sm font-extrabold text-slate-600 tracking-wide uppercase">Trusted by Students</span>
+            <span className="text-sm font-extrabold text-slate-600 tracking-wide uppercase">Course Equivalency Platform</span>
           </div>
 
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-black mb-8 leading-[1.1] tracking-tight text-slate-800 drop-shadow-sm">
@@ -70,7 +70,7 @@ export default function Hero() {
           </h1>
 
           <p className="text-xl md:text-2xl text-slate-500 mb-12 max-w-2xl mx-auto leading-relaxed font-semibold">
-            Find course equivalencies, compare AP and IB credit policies, plan your degree, and track your progress. 
+            Find course equivalencies, see where classes transfer, and explore credit options to plan your degree path.
             <span className="block mt-2 text-slate-800 font-bold">For students, parents, and advisors.</span>
           </p>
 

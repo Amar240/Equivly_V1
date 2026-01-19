@@ -32,7 +32,7 @@ export async function submitWaitlist(prevState: State, formData: FormData): Prom
     email: formData.get("email"),
     fullName: formData.get("fullName"),
     userType: formData.get("userType"),
-    otherUserType: formData.get("otherUserType"),
+    otherUserType: formData.get("otherUserType") || undefined,
   });
 
   if (!validatedFields.success) {
@@ -106,7 +106,7 @@ export async function submitPartnerApplication(prevState: State, formData: FormD
     email: formData.get("email"),
     fullName: formData.get("fullName"),
     partnerRoles: rawRoles,
-    otherPartnerRole: formData.get("otherPartnerRole"),
+    otherPartnerRole: formData.get("otherPartnerRole") || undefined,
     instagramHandle: formData.get("instagramHandle") || undefined,
     tiktokHandle: formData.get("tiktokHandle") || undefined,
     linkedinHandle: formData.get("linkedinHandle") || undefined,

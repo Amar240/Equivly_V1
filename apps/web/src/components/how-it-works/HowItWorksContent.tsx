@@ -127,7 +127,7 @@ export default function HowItWorksContent() {
     <div className="bg-white">
         
       {/* 4 Steps Section */}
-      <section className="py-24 px-4">
+      {/* <section className="py-24 px-4">
         <div className="container mx-auto max-w-6xl">
             <div className="text-center mb-16">
                 <h2 className="text-3xl md:text-5xl font-extrabold text-slate-800 mb-6">
@@ -153,7 +153,7 @@ export default function HowItWorksContent() {
                 ))}
             </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Visual Steps / "Simple Process" */}
       <section className="py-24 px-4 bg-slate-50 border-y border-slate-100">
