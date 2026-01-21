@@ -4,10 +4,11 @@ import PageLayout from "@/components/layout/PageLayout";
 import PageHero from "@/components/layout/PageHero";
 import HowItWorksContent from "@/components/how-it-works/HowItWorksContent";
 
+
 export default function HowItWorksPage() {
   return (
     <PageLayout>
-      <PageHero 
+      <PageHero
         badge="Simple Process"
         badgeColor="blue"
         title={<>How <span className="text-primary block md:inline">Equivly</span> Works</>}
