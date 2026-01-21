@@ -2,13 +2,18 @@
 
 import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
+import { after } from "next/server";
+import { sendWelcomeEmail, sendPartnerWelcomeEmail } from "@/lib/emails";
 
+// Schema for validation
 // Schema for validation
 const WaitlistSchema = z.object({
   email: z.string().trim().toLowerCase().email({ message: "Please enter a valid email address." }),
   fullName: z.string().trim().min(2, { message: "Name must be at least 2 characters." }),
   userType: z.string().min(1, { message: "Please select a valid role." }),
   otherUserType: z.string().trim().optional(),
+  school: z.string().trim().optional(),
+  otherSchool: z.string().trim().optional(),
 });
 
 export type State = {
@@ -19,6 +24,7 @@ export type State = {
     fullName?: string[];
     userType?: string[];
     otherUserType?: string[];
+    school?: string[];
     partnerRoles?: string[];
     instagramHandle?: string[];
     tiktokHandle?: string[];
@@ -33,6 +39,8 @@ export async function submitWaitlist(prevState: State, formData: FormData): Prom
     fullName: formData.get("fullName"),
     userType: formData.get("userType"),
     otherUserType: formData.get("otherUserType") || undefined,
+    school: formData.get("school") || undefined,
+    otherSchool: formData.get("otherSchool") || undefined,
   });
 
   if (!validatedFields.success) {
@@ -43,22 +51,28 @@ export async function submitWaitlist(prevState: State, formData: FormData): Prom
     };
   }
 
-  let { email, fullName, userType, otherUserType } = validatedFields.data;
+  let { email, fullName, userType, otherUserType, school, otherSchool } = validatedFields.data;
 
   // Handle "Other" specific logic
   if (userType === "Other" && otherUserType) {
     userType = otherUserType; // Already trimmed by schema
   }
 
+  // Handle "Other" school logic
+  if (school === "Other" && otherSchool) {
+    school = otherSchool;
+  }
+
   const supabase = await createClient();
 
   try {
     const { error } = await supabase
-      .from("waitlist")
+      .from("general_waitlist")
       .insert({
         email,
         full_name: fullName,
-        user_type: userType
+        user_type: userType,
+        school: school || null
       });
 
     if (error) {
@@ -74,6 +88,15 @@ export async function submitWaitlist(prevState: State, formData: FormData): Prom
         message: "Something went wrong. Please try again.",
       };
     }
+
+    // Send Welcome Email (Fire and forget using after)
+    after(async () => {
+      try {
+        await sendWelcomeEmail(email);
+      } catch (emailError) {
+        console.error("Failed to send email:", emailError);
+      }
+    });
 
     return {
       success: true,
@@ -140,11 +163,10 @@ export async function submitPartnerApplication(prevState: State, formData: FormD
 
     // We'll set the 'type' implicitly or rely on 'partner_roles' being present to identify partners
     const { error } = await supabase
-      .from("waitlist")
+      .from("partner_waitlist")
       .insert({
         email,
         full_name: fullName,
-        user_type: "Partner",
         partner_roles: partnerRoles,
         instagram_handle: instagramHandle,
         tiktok_handle: tiktokHandle,
@@ -158,6 +180,15 @@ export async function submitPartnerApplication(prevState: State, formData: FormD
       console.error("Supabase Error:", error);
       return { success: false, message: "Something went wrong. Please try again." };
     }
+
+    // Send Partner Welcome Email (Fire and forget using after)
+    after(async () => {
+      try {
+        await sendPartnerWelcomeEmail(email, fullName, partnerRoles);
+      } catch (emailError) {
+        console.error("Failed to send partner email:", emailError);
+      }
+    });
 
     return { success: true, message: "Application submitted successfully!" };
   } catch (err) {

@@ -102,15 +102,15 @@ export default function Hero() {
           <div className="flex flex-wrap justify-center gap-6 md:gap-8 text-slate-500 font-bold text-base md:text-lg">
             <div className="flex items-center gap-3 group hover:-translate-y-1 transition-transform cursor-default">
               <div className="bg-green-100 p-2 rounded-xl group-hover:bg-green-200 transition-colors"><Check className="w-5 h-5 text-success" strokeWidth={3} /></div>
-              Find Approved Equivalencies
+              Make Every Credit Count
             </div>
             <div className="flex items-center gap-3 group hover:-translate-y-1 transition-transform cursor-default">
               <div className="bg-blue-100 p-2 rounded-xl group-hover:bg-blue-200 transition-colors"><Star className="w-5 h-5 text-primary" strokeWidth={3} /></div>
-              See Where Credits Transfer
+              Every Scenario, One Platform
             </div>
             <div className="flex items-center gap-3 group hover:-translate-y-1 transition-transform cursor-default">
               <div className="bg-orange-100 p-2 rounded-xl group-hover:bg-orange-200 transition-colors"><Check className="w-5 h-5 text-orange-500" strokeWidth={3} /></div>
-              Plan Your Academic Path
+              Know Before You Enroll
             </div>
           </div>
 
