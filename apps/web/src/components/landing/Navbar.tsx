@@ -34,7 +34,7 @@ export default function Navbar() {
             { name: "How it Works", href: "/how-it-works" },
             { name: "Use Cases", href: "/use-cases" },
             // { name: "Pricing", href: "/pricing" },
-            { name: "About", href: "/about" }
+            { name: "About", href: "/about" },
           ].map((item) => (
             <Link
               key={item.name}
@@ -46,11 +46,8 @@ export default function Navbar() {
           ))}
 
           <div className="flex items-center gap-3 ml-4 pl-4 border-l-2 border-slate-100">
-            <Link
-              href="/partners"
-              className="px-5 py-2.5 rounded-xl text-sm font-extrabold text-slate-400 hover:text-primary hover:bg-primary/5 transition-all uppercase tracking-wide"
-            >
-              Partners
+            <Link href="/affiliates" className="px-4 py-2 rounded-xl text-sm font-extrabold text-slate-500 hover:text-primary hover:bg-slate-50 transition-all uppercase tracking-wide">
+              Affiliates
             </Link>
             <Button
               className="rounded-xl px-6 font-extrabold text-xs tracking-wider h-10 shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all uppercase"
@@ -95,11 +92,11 @@ export default function Navbar() {
           ))}
           <hr className="border-slate-100" />
           <Link
-            href="/partners"
+            href="/affiliates"
             className="px-4 py-3 rounded-2xl text-lg font-extrabold text-slate-500 hover:text-primary hover:bg-slate-50 transition-all uppercase tracking-wide text-center"
             onClick={() => setIsOpen(false)}
           >
-            Partners
+            Affiliates
           </Link>
           <Button
             size="lg"

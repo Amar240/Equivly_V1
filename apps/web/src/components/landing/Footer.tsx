@@ -37,7 +37,7 @@ export default function Footer() {
             <h4 className="font-bold text-slate-800 mb-4">Company</h4>
             <ul className="space-y-2 text-sm text-slate-500 font-medium">
               <li><a href="/about" className="hover:text-primary">About Us</a></li>
-              <li><a href="/partners" className="hover:text-primary">Partners</a></li>
+              <li><a href="/affiliates" className="hover:text-primary">Affiliates</a></li>
               <li><a href="/404" className="hover:text-primary">Privacy Policy</a></li>
             </ul>
           </div>
