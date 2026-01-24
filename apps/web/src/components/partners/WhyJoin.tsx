@@ -39,7 +39,7 @@ export default function WhyJoin() {
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-extrabold text-slate-800 mb-6">
-            Why Join the <span className="text-primary">Partner Program?</span>
+            Why Join the <span className="text-primary">Affiliate Program?</span>
           </h2>
         </div>
 
@@ -47,7 +47,7 @@ export default function WhyJoin() {
           {benefits.map((benefit, index) => {
             const Icon = benefit.icon;
             return (
-              <div 
+              <div
                 key={index}
                 className="bg-white rounded-[2.5rem] p-8 text-center border-b-8 border-slate-100 hover:-translate-y-2 transition-transform duration-300"
               >

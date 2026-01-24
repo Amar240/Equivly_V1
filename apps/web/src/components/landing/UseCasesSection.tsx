@@ -2,7 +2,7 @@
 
 import { Building2, GraduationCap, Globe, BookOpen, Plane, RefreshCw, ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { Button } from "@/components/ui/button";
+import { Button } from "@repo/ui";
 
 export default function UseCasesSection() {
   const useCases = [

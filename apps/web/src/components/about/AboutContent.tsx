@@ -1,7 +1,7 @@
 "use client";
 
 import { Target, CheckCircle, Zap, GraduationCap, Lightbulb, Users, BookOpen, DollarSign, Clock, Shield, Search, ListChecks, Bot, ClipboardList } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Button } from "@repo/ui";
 
 export default function AboutContent() {
   const values = [

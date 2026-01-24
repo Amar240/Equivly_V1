@@ -1,7 +1,7 @@
 "use client";
 
 import { useWaitlist } from "@/context/WaitlistContext";
-import { Button } from "@/components/ui/button";
+import { Button } from "@repo/ui";
 
 export default function PricingHero() {
   const { openWaitlist } = useWaitlist();

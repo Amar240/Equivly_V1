@@ -1,6 +1,6 @@
 import { DollarSign, Sun, CheckCircle, Lightbulb } from "lucide-react";
-import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
-import { cn } from "@/lib/utils";
+import { Card, CardHeader, CardTitle, CardContent } from "@repo/ui";
+import { cn } from "@repo/ui";
 
 export default function Benefits() {
   const benefits = [

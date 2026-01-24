@@ -5,13 +5,13 @@ import { useFormStatus } from "react-dom";
 import { Loader2, Check, ChevronsUpDown } from "lucide-react";
 import { submitWaitlist } from "@/app/actions";
 import { toast } from "sonner";
-import { Input } from "@/components/ui/input";
-import { Button } from "@/components/ui/button";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Label } from "@/components/ui/label";
-import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
-import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
-import { cn } from "@/lib/utils";
+import { Input } from "@repo/ui";
+import { Button } from "@repo/ui";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@repo/ui";
+import { Label } from "@repo/ui";
+import { Popover, PopoverContent, PopoverTrigger } from "@repo/ui";
+import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@repo/ui";
+import { cn } from "@repo/ui";
 import schoolsData from "@/lib/top-schools.json";
 
 const initialState = {

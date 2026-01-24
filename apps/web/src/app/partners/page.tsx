@@ -10,16 +10,16 @@ export default function PartnersPage() {
   const { openPartnerModal } = useWaitlist();
 
   return (
-     <PageLayout>
-      <PageHero 
-        badge="Partner Program"
+    <PageLayout>
+      <PageHero
+        badge="Affiliate Program"
         badgeColor="primary"
         title={<>Help Students <span className="text-primary block md:inline">Succeed</span></>}
         description="Partner with Equivly to help students, parents, and advisors discover course equivalencies. Earn revenue while making a difference."
-        actionLabel="Apply to Partner"
+        actionLabel="Become an Affiliate"
         onAction={openPartnerModal}
       />
-      
+
       <EarningsPotential />
       <WhyJoin />
     </PageLayout>

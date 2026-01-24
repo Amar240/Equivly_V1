@@ -1,5 +1,5 @@
 import { Check, Star, X } from "lucide-react";
-import { Card } from "@/components/ui/card";
+import { Card } from "@repo/ui";
 
 export default function WhyEquivly() {
   const comparisons = [

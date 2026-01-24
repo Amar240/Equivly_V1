@@ -1,9 +1,9 @@
 "use client";
 
 import { useWaitlist } from "@/context/WaitlistContext";
-import { Button } from "@/components/ui/button";
+import { Button } from "@repo/ui";
 import { Check, Star, Users } from "lucide-react";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@repo/ui";
 
 export default function PricingPlans() {
   const { openWaitlist } = useWaitlist();

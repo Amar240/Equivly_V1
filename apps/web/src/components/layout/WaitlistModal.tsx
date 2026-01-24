@@ -8,7 +8,7 @@ import {
   DialogHeader,
   DialogTitle,
   DialogDescription,
-} from "@/components/ui/dialog";
+} from "@repo/ui";
 
 export default function WaitlistModal() {
   const { isOpen, closeWaitlist, prefilledEmail } = useWaitlist();
