@@ -65,7 +65,7 @@ export async function signup(formData: FormData) {
   }
 
   // Redirect to verification page instead of home
-  redirect("/auth/verify-email");
+  redirect("/verify-email");
 }
 
 export async function signout() {

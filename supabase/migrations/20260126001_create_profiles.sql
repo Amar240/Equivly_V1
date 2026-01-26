@@ -3,11 +3,13 @@ create table if not exists public.profiles (
   updated_at timestamptz not null default now(),
   full_name text,
   onboarding_completed boolean not null default false,
-  username text unique,
-  avatar_url text
+  username text unique
 );
 
 alter table public.profiles enable row level security;
+
+alter table public.profiles add column if not exists email text;
+create unique index if not exists profiles_email_unique on public.profiles (email);
 
 drop policy if exists "Users can view own profile" on public.profiles;
 drop policy if exists "Users can insert own profile" on public.profiles;
@@ -49,13 +51,13 @@ security definer
 set search_path = public
 as $$
 begin
-  insert into public.profiles (id, full_name, avatar_url)
+  insert into public.profiles (id, full_name, email)
   values (
     new.id,
     new.raw_user_meta_data->>'full_name',
-    new.raw_user_meta_data->>'avatar_url'
+    new.email
   )
-  on conflict (id) do nothing;
+  on conflict (id) do update set email = excluded.email;
 
   return new;
 end;
