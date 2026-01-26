@@ -1,6 +1,6 @@
 -- Migration: Add full_name and user_type to waitlist table
 
-ALTER TABLE waitlist 
+ALTER TABLE general_waitlist 
 ADD COLUMN IF NOT EXISTS full_name TEXT,
 ADD COLUMN IF NOT EXISTS user_type TEXT,
 ADD COLUMN IF NOT EXISTS partner_roles text[] DEFAULT NULL,

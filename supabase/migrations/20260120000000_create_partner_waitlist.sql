@@ -14,6 +14,3 @@ alter table partner_waitlist enable row level security;
 
 create policy "Allow public insert" on partner_waitlist
   for insert with check (true);
-
-ALTER TABLE waitlist RENAME TO general_waitlist;
-
