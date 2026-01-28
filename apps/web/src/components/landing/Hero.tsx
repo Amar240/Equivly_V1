@@ -1,20 +1,10 @@
 "use client";
 
 import { Check, Star } from "lucide-react";
-import { useWaitlist } from "@/context/WaitlistContext";
-import { useRef } from "react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 export default function Hero() {
-  const { openWaitlist } = useWaitlist();
-  const emailRef = useRef<HTMLInputElement>(null);
-
-  const handleJoin = () => {
-    if (emailRef.current) {
-      openWaitlist(emailRef.current.value);
-    } else {
-      openWaitlist();
-    }
-  };
 
   return (
     <section className="relative py-16 overflow-hidden bg-hero-pattern">
@@ -69,33 +59,23 @@ export default function Hero() {
             </span>
           </h1>
 
-          <p className="text-xl md:text-2xl text-slate-500 mb-12 max-w-2xl mx-auto leading-relaxed font-semibold">
+          <p className="text-xl md:text-2xl text-slate-500 mb-8 max-w-2xl mx-auto leading-relaxed font-semibold">
             Find course equivalencies, see where classes transfer, and explore credit options to plan your degree path.
             <span className="block mt-2 text-slate-800 font-bold">For students, parents, and advisors.</span>
           </p>
 
-          {/* Waitlist Input Trigger */}
-          <div className="max-w-xl mx-auto mb-16 relative">
-            <div className="bg-white p-3 rounded-[2rem] border-4 border-slate-100 shadow-2xl relative z-20 flex p-2 pl-4 items-center gap-2">
-              <input
-                ref={emailRef}
-                type="email"
-                placeholder="Enter your email address"
-                className="flex-1 bg-transparent text-lg font-bold text-slate-700 placeholder:text-slate-400 outline-none min-w-0"
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter') handleJoin();
-                }}
-              />
-              <button
-                onClick={handleJoin}
-                className="h-12 px-8 bg-primary hover:bg-primary/90 text-white rounded-xl font-extrabold uppercase tracking-wider transition-all shadow-lg hover:scale-105 active:scale-95 whitespace-nowrap"
-              >
-                Join Waitlist
-              </button>
-            </div>
+          {/* Get Started Button */}
+          <div className="max-w-xl mx-auto mb-16 relative flex justify-center">
+            <Link
+              href={`${process.env.NEXT_PUBLIC_APP_URL}/register`}
+              className="inline-flex items-center gap-3 h-16 px-10 bg-primary hover:bg-primary/90 text-white text-xl rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-primary/30 hover:shadow-primary/50 hover:-translate-y-1 active:scale-95 group"
+            >
+              Start For Free
+              <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" strokeWidth={3} />
+            </Link>
 
-            {/* Decorative form elements */}
-            <div className="absolute -top-12 right-12 text-5xl animate-bounce hidden sm:block">👇</div>
+            {/* Decorative arrow */}
+            {/* <div className="absolute -top-12 -right-4 md:right-12 text-5xl animate-bounce hidden sm:block">👇</div> */}
           </div>
 
           {/* Trust Indicators */}

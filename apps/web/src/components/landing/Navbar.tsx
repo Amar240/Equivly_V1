@@ -5,11 +5,11 @@ import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@repo/ui";
 import { Menu, X } from "lucide-react";
-import { useWaitlist } from "@/context/WaitlistContext";
+
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const { openWaitlist } = useWaitlist();
+  // const { openWaitlist } = useWaitlist();
 
   return (
     <nav className="fixed top-4 left-0 right-0 z-50 flex justify-center px-4">
@@ -49,12 +49,18 @@ export default function Navbar() {
             <Link href="/affiliates" className="px-4 py-2 rounded-xl text-sm font-extrabold text-slate-500 hover:text-primary hover:bg-slate-50 transition-all uppercase tracking-wide">
               Affiliates
             </Link>
-            <Button
-              className="rounded-xl px-6 font-extrabold text-xs tracking-wider h-10 shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all uppercase"
-              onClick={() => openWaitlist()}
+            <Link
+              href={`${process.env.NEXT_PUBLIC_APP_URL}/login`}
+              className="px-4 py-2 rounded-xl text-sm font-extrabold text-slate-500 hover:text-primary hover:bg-slate-50 transition-all uppercase tracking-wide"
             >
-              JOIN WAITLIST
-            </Button>
+              Log in
+            </Link>
+            <Link
+              href={`${process.env.NEXT_PUBLIC_APP_URL}/register`}
+              className="rounded-xl px-6 font-extrabold text-xs tracking-wider h-10 shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all uppercase flex items-center bg-primary text-primary-foreground hover:bg-primary/90"
+            >
+              Sign Up
+            </Link>
           </div>
         </div>
 
@@ -98,16 +104,20 @@ export default function Navbar() {
           >
             Affiliates
           </Link>
-          <Button
-            size="lg"
-            className="w-full rounded-2xl text-base font-extrabold shadow-lg uppercase"
-            onClick={() => {
-              setIsOpen(false);
-              openWaitlist();
-            }}
+          <Link
+            href={`${process.env.NEXT_PUBLIC_APP_URL}/login`}
+            className="px-4 py-3 rounded-2xl text-lg font-extrabold text-slate-500 hover:text-primary hover:bg-slate-50 transition-all uppercase tracking-wide text-center"
+            onClick={() => setIsOpen(false)}
           >
-            JOIN WAITLIST
-          </Button>
+            Log in
+          </Link>
+          <Link
+            href={`${process.env.NEXT_PUBLIC_APP_URL}/register`}
+            className="w-full rounded-2xl text-base font-extrabold shadow-lg uppercase flex items-center justify-center py-3 bg-primary text-primary-foreground hover:bg-primary/90"
+            onClick={() => setIsOpen(false)}
+          >
+            Sign Up
+          </Link>
         </div>
       )}
     </nav>

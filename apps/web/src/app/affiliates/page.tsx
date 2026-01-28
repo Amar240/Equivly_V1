@@ -4,10 +4,10 @@ import PageLayout from "@/components/layout/PageLayout";
 import PageHero from "@/components/layout/PageHero";
 import EarningsPotential from "@/components/partners/EarningsPotential";
 import WhyJoin from "@/components/partners/WhyJoin";
-import { useWaitlist } from "@/context/WaitlistContext";
+import { useModal } from "@/context/ModalContext";
 
 export default function PartnersPage() {
-  const { openPartnerModal } = useWaitlist();
+  const { openPartnerModal } = useModal();
 
   return (
     <PageLayout>

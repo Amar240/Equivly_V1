@@ -2,9 +2,8 @@ import "@/app/globals.css";
 import type { Metadata } from "next";
 import { Nunito } from "next/font/google";
 import Navbar from "@/components/landing/Navbar";
-import { WaitlistProvider } from "@/context/WaitlistContext";
-import WaitlistModal from "@/components/layout/WaitlistModal";
 import PartnerModal from "@/components/layout/PartnerModal";
+import { ModalProvider } from "@/context/ModalContext";
 import { Toaster } from "sonner";
 
 const nunito = Nunito({
@@ -26,17 +25,19 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${nunito.variable}`}>
       <body className={nunito.className}>
-        <WaitlistProvider>
+        <ModalProvider>
+          {/* <WaitlistProvider> */}
           <Navbar />
           <main className="min-h-screen pt-20">
             {children}
           </main>
-          <WaitlistModal />
+          {/* <WaitlistModal /> */}
           <PartnerModal />
           <Toaster position="bottom-center" toastOptions={{
             className: "rounded-2xl border-2 border-slate-100 shadow-xl font-bold text-slate-700",
           }} />
-        </WaitlistProvider>
+          {/* </WaitlistProvider> */}
+        </ModalProvider>
       </body>
     </html>
   );

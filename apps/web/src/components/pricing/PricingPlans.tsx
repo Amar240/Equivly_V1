@@ -1,12 +1,11 @@
 "use client";
 
-import { useWaitlist } from "@/context/WaitlistContext";
 import { Button } from "@repo/ui";
+import Link from "next/link";
 import { Check, Star, Users } from "lucide-react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@repo/ui";
 
 export default function PricingPlans() {
-  const { openWaitlist } = useWaitlist();
 
   const freeFeatures = [
     "Unlimited Course Searches",
@@ -39,13 +38,13 @@ export default function PricingPlans() {
           <div className="bg-white rounded-[2.5rem] p-8 md:p-10 border-4 border-slate-100 shadow-xl hover:-translate-y-1 transition-transform">
             <h3 className="text-2xl font-black text-slate-800 mb-2">FREE</h3>
             <p className="text-slate-500 font-bold mb-8">Get started at no cost</p>
-            
+
             <div className="mb-8 text-center bg-slate-50 rounded-2xl p-6 border-2 border-slate-100">
               <span className="text-6xl font-black text-slate-800">$0</span>
               <span className="text-xl font-bold text-slate-400">/mo</span>
               <p className="text-slate-400 font-bold uppercase tracking-wider text-sm mt-2">forever</p>
             </div>
-            
+
             <ul className="space-y-4 mb-10">
               {freeFeatures.map((feature, i) => (
                 <li key={i} className="flex items-start gap-4">
@@ -56,20 +55,19 @@ export default function PricingPlans() {
                 </li>
               ))}
             </ul>
-            
-            <Button 
-                variant="outline"
-                className="w-full h-14 rounded-2xl text-lg font-extrabold border-2 border-slate-200 text-slate-500 hover:text-slate-700 hover:border-slate-300 hover:bg-slate-50"
-                onClick={() => openWaitlist()}
+
+            <Link
+              href={`${process.env.NEXT_PUBLIC_APP_URL}/register`}
+              className="w-full h-14 rounded-2xl text-lg font-extrabold border-2 border-slate-200 text-slate-500 hover:text-slate-700 hover:border-slate-300 hover:bg-slate-50 flex items-center justify-center"
             >
               Get Started
-            </Button>
+            </Link>
           </div>
 
           {/* Pro Plan */}
           <div className="bg-white rounded-[2.5rem] p-8 md:p-10 border-4 border-primary shadow-[0_20px_50px_-12px_rgba(var(--primary-rgb),0.2)] relative overflow-hidden transform hover:-translate-y-1 transition-transform">
-             <div className="absolute top-0 inset-x-0 h-2 bg-primary" />
-             
+            <div className="absolute top-0 inset-x-0 h-2 bg-primary" />
+
             <h3 className="text-2xl font-black text-primary mb-2">EQUIVLY PRO</h3>
             <p className="text-slate-500 font-bold mb-8">Full access to all features</p>
 
@@ -79,7 +77,7 @@ export default function PricingPlans() {
                 <TabsTrigger value="semester" className="rounded-lg font-bold data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:shadow-sm">Semester</TabsTrigger>
                 <TabsTrigger value="annual" className="rounded-lg font-bold data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:shadow-sm">Annual</TabsTrigger>
               </TabsList>
-              
+
               <div className="mt-8 bg-primary/5 rounded-2xl p-6 border-2 border-primary/10 text-center">
                 <TabsContent value="monthly" className="mt-0">
                   <div className="mb-2">
@@ -87,7 +85,7 @@ export default function PricingPlans() {
                     <p className="text-primary/60 font-bold text-lg">per month</p>
                   </div>
                 </TabsContent>
-                
+
                 <TabsContent value="semester" className="mt-0">
                   <div className="inline-flex items-center gap-1.5 bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-black mb-4 uppercase tracking-wider">
                     <Star className="w-3 h-3 fill-current" /> Save 33%
@@ -98,7 +96,7 @@ export default function PricingPlans() {
                   </div>
                   <p className="text-sm font-bold text-slate-400 mt-2">Effective: $7.50/mo</p>
                 </TabsContent>
-                
+
                 <TabsContent value="annual" className="mt-0">
                   <div className="inline-flex items-center gap-1.5 bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-xs font-black mb-4 uppercase tracking-wider">
                     <Users className="w-3 h-3 fill-current" /> Save 55%
@@ -112,13 +110,13 @@ export default function PricingPlans() {
               </div>
             </Tabs>
 
-            <Button 
-                className="w-full h-14 rounded-2xl text-lg font-extrabold shadow-lg shadow-primary/25 hover:shadow-primary/40 uppercase mb-8"
-                onClick={() => openWaitlist()}
+            <Link
+              href={`${process.env.NEXT_PUBLIC_APP_URL}/register`}
+              className="w-full h-14 rounded-2xl text-lg font-extrabold shadow-lg shadow-primary/25 hover:shadow-primary/40 uppercase mb-8 flex items-center justify-center bg-primary text-primary-foreground hover:bg-primary/90"
             >
               Unlock Pro Access
-            </Button>
-            
+            </Link>
+
             <div className="border-t-2 border-slate-100 pt-8">
               <p className="text-xs font-black text-slate-400 uppercase tracking-widest mb-4">Everything in Free, plus:</p>
               <ul className="space-y-3">

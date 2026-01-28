@@ -7,14 +7,7 @@ import { sendWelcomeEmail, sendPartnerWelcomeEmail } from "@/lib/emails";
 
 // Schema for validation
 // Schema for validation
-const WaitlistSchema = z.object({
-  email: z.string().trim().toLowerCase().email({ message: "Please enter a valid email address." }),
-  fullName: z.string().trim().min(2, { message: "Name must be at least 2 characters." }),
-  userType: z.string().min(1, { message: "Please select a valid role." }),
-  otherUserType: z.string().trim().optional(),
-  school: z.string().trim().optional(),
-  otherSchool: z.string().trim().optional(),
-});
+
 
 export type State = {
   success: boolean;
@@ -32,84 +25,7 @@ export type State = {
   };
 };
 
-export async function submitWaitlist(prevState: State, formData: FormData): Promise<State> {
-  // Validate fields
-  const validatedFields = WaitlistSchema.safeParse({
-    email: formData.get("email"),
-    fullName: formData.get("fullName"),
-    userType: formData.get("userType"),
-    otherUserType: formData.get("otherUserType") || undefined,
-    school: formData.get("school") || undefined,
-    otherSchool: formData.get("otherSchool") || undefined,
-  });
 
-  if (!validatedFields.success) {
-    return {
-      success: false,
-      errors: validatedFields.error.flatten().fieldErrors,
-      message: "Please fix the errors below.",
-    };
-  }
-
-  let { email, fullName, userType, otherUserType, school, otherSchool } = validatedFields.data;
-
-  // Handle "Other" specific logic
-  if (userType === "Other" && otherUserType) {
-    userType = otherUserType; // Already trimmed by schema
-  }
-
-  // Handle "Other" school logic
-  if (school === "Other" && otherSchool) {
-    school = otherSchool;
-  }
-
-  const supabase = await createClient();
-
-  try {
-    const { error } = await supabase
-      .from("general_waitlist")
-      .insert({
-        email,
-        full_name: fullName,
-        user_type: userType,
-        school: school || null
-      });
-
-    if (error) {
-      if (error.code === "23505") { // Unique constraint violation
-        return {
-          success: true,
-          message: "You're already on the list! We'll be in touch soon.",
-        };
-      }
-      console.error("Supabase Error:", error);
-      return {
-        success: false,
-        message: "Something went wrong. Please try again.",
-      };
-    }
-
-    // Send Welcome Email (Fire and forget using after)
-    after(async () => {
-      try {
-        await sendWelcomeEmail(email);
-      } catch (emailError) {
-        console.error("Failed to send email:", emailError);
-      }
-    });
-
-    return {
-      success: true,
-      message: "You've been added to the waitlist!",
-    };
-  } catch (err) {
-    console.error("Server Error:", err);
-    return {
-      success: false,
-      message: "Failed to connect to the server.",
-    };
-  }
-}
 
 // Partner Waitlist Schema
 const PartnerSchema = z.object({

@@ -1,6 +1,6 @@
 "use client";
 
-import { useWaitlist } from "@/context/WaitlistContext";
+import { useModal } from "@/context/ModalContext";
 import { Handshake } from "lucide-react";
 import PartnerForm from "@/components/partners/PartnerForm";
 import {
@@ -12,7 +12,7 @@ import {
 } from "@repo/ui";
 
 export default function PartnerModal() {
-  const { isPartnerOpen, closePartnerModal } = useWaitlist();
+  const { isPartnerOpen, closePartnerModal } = useModal();
 
   return (
     <Dialog open={isPartnerOpen} onOpenChange={(open) => !open && closePartnerModal()}>
