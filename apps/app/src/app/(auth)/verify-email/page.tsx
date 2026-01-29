@@ -1,4 +1,4 @@
-import { Button } from "@repo/ui";
+import { buttonVariants } from "@repo/ui";
 import { Mail } from "lucide-react";
 import Link from "next/link";
 
@@ -17,10 +17,11 @@ export default function VerifyEmailPage() {
       </div>
 
       <div className="pt-4">
-        <Link href="/login">
-          <Button variant="outline" className="h-12 border-2 border-slate-200 rounded-xl px-8 font-bold text-slate-600 hover:text-slate-800 hover:border-slate-300">
-            Back to Login
-          </Button>
+        <Link
+          href="/login"
+          className={buttonVariants({ variant: "outline", className: "h-12 border-2 border-slate-200 rounded-xl px-8 font-bold text-slate-600 hover:text-slate-800 hover:border-slate-300" })}
+        >
+          Back to Login
         </Link>
       </div>
     </div>
