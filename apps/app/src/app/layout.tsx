@@ -10,8 +10,9 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
-  title: "Equivly App",
+  title: "Equivly",
   description: "Manage your course transfers.",
+
 };
 
 export default function RootLayout({
