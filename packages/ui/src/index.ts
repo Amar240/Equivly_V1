@@ -9,5 +9,7 @@ export * from "./components/ui/popover";
 export * from "./components/ui/select";
 export * from "./components/ui/table";
 export * from "./components/ui/tabs";
+export * from "./components/ui/checkbox";
+export * from "./components/ui/radio-group";
 export * from "./components/ui/sonner";
 export * from "./components/ui/separator";
