@@ -36,28 +36,91 @@ export async function searchSchools(query: string): Promise<SchoolSearchResult[]
 
     // Let's try to do it with standard builders.
 
-    const { data: schools, error } = await supabase
+    // We perform two parallel queries to avoid specific PostgREST limitations with OR across joined tables.
+    // Query 1: Match schools by name
+    const nameQuery = supabase
         .from("schools")
         .select(`
-      id,
-      name,
-      state,
-      city,
-      system,
-      is_supported,
-      school_aliases!school_id (
-        alias,
-        normalized_alias
-      )
-    `)
+            id,
+            name,
+            state,
+            city,
+            system,
+            is_supported,
+            school_aliases!school_id (
+                alias,
+                normalized_alias
+            )
+        `)
         .eq("is_active", true)
-        .or(`name.ilike.%${query}%,school_aliases.alias.ilike.%${query}%`)
-        .limit(50); // Fetch a bit more to rank locally
+        .ilike("name", `%${query}%`)
+        .limit(50);
 
-    if (error) {
-        console.error("Error searching schools:", error);
-        return [];
+    // Query 2: Match schools by alias
+    // We select the alias and join the parent school
+    const aliasQuery = supabase
+        .from("school_aliases")
+        .select(`
+            school:schools!school_id (
+                id,
+                name,
+                state,
+                city,
+                system,
+                is_supported,
+                is_active
+            ),
+            alias,
+            normalized_alias
+        `)
+        .ilike("alias", `%${query}%`)
+        .limit(50);
+
+    const [nameRes, aliasRes] = await Promise.all([nameQuery, aliasQuery]);
+
+    if (nameRes.error) console.error("Name search error:", nameRes.error);
+    if (aliasRes.error) console.error("Alias search error:", aliasRes.error);
+
+    // Merge results
+    const schoolMap = new Map<string, any>();
+
+    // Process Name Matches
+    if (nameRes.data) {
+        nameRes.data.forEach((s: any) => {
+            schoolMap.set(s.id, s);
+        });
     }
+
+    // Process Alias Matches
+    if (aliasRes.data) {
+        aliasRes.data.forEach((a: any) => {
+            const school = a.school;
+            // Only add if active and not already added (or merge aliases if needed, but simple add is fine)
+            if (school && school.is_active) {
+                if (!schoolMap.has(school.id)) {
+                    // We need to shape this like the first query for consistent downstream processing
+                    // The first query structure has nested school_aliases. 
+                    // This query result 'a' is just one alias. 
+                    // ideally we'd want ALL aliases for ranking, but for now let's just use the school data.
+                    // To be safe for ranking, we can default aliases to empty or Include THIS match.
+                    schoolMap.set(school.id, {
+                        ...school,
+                        school_aliases: [{ alias: a.alias, normalized_alias: a.normalized_alias }]
+                    });
+                } else {
+                    // If already exists, we might want to push this specific matched alias to the list if not there
+                    // so the ranker sees it.
+                    const existing = schoolMap.get(school.id);
+                    // simple check
+                    if (existing.school_aliases) {
+                        existing.school_aliases.push({ alias: a.alias, normalized_alias: a.normalized_alias });
+                    }
+                }
+            }
+        });
+    }
+
+    const schools = Array.from(schoolMap.values());
 
     if (!schools) return [];
 
