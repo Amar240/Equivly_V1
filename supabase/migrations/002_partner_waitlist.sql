@@ -1,5 +1,5 @@
 -- Create partner_waitlist table
-create table partner_waitlist (
+create table public.partner_waitlist (
   id uuid default gen_random_uuid() primary key,
   email text not null unique,
   full_name text,
@@ -10,7 +10,7 @@ create table partner_waitlist (
   created_at timestamp with time zone default timezone('utc'::text, now()) not null
 );
 
-alter table partner_waitlist enable row level security;
+alter table public.partner_waitlist enable row level security;
 
-create policy "Allow public insert" on partner_waitlist
+create policy "Allow public insert" on public.partner_waitlist
   for insert with check (true);
