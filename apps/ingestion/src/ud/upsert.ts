@@ -9,6 +9,19 @@ import * as crypto from 'crypto';
 export async function upsertSchool(name: string, stateCode: string) {
     const normalized = normalizeSchoolName(name);
 
+    // 1. Check if an alias maps this name to an existing canonical school
+    // This allows an admin to map "Penn State" -> "Pennsylvania State University"
+    const { data: aliasData, error: aliasError } = await supabase
+        .from('school_aliases')
+        .select('school_id')
+        .eq('normalized_alias', normalized)
+        .maybeSingle();
+
+    if (aliasData && aliasData.school_id) {
+        return aliasData.school_id;
+    }
+
+    // 2. Otherwise we upsert the school natively
     const { data, error } = await supabase
         .from('schools')
         .upsert({
@@ -27,11 +40,12 @@ export async function upsertSchool(name: string, stateCode: string) {
     return data.id;
 }
 
-export async function upsertSchoolSource(schoolId: string, externalId: string, sourceName: string) {
+export async function upsertSchoolSource(schoolId: string, schoolName: string, externalId: string, sourceName: string) {
     const { error } = await supabase
         .from('school_sources')
         .upsert({
             school_id: schoolId,
+            school_name: schoolName,
             source: sourceName,
             external_id: externalId
         }, {

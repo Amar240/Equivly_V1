@@ -70,11 +70,14 @@ for each row execute procedure public.set_updated_at();
 create table if not exists public.school_sources (
   id uuid primary key default gen_random_uuid(),
   school_id uuid not null references public.schools(id) on delete cascade,
+  school_name text,
   source text not null,
   external_id text not null,
   created_at timestamptz not null default now(),
   unique (source, external_id)
 );
+
+alter table public.school_sources add column if not exists school_name text;
 
 create index if not exists school_sources_school_id_idx
 on public.school_sources (school_id);

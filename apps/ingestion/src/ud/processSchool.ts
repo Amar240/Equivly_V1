@@ -30,7 +30,7 @@ export async function processSchool(stateCode: string, schoolName: string, insti
 
         // 3. Upsert Source School
         const schoolId = await upsertSchool(schoolName, stateCode);
-        await upsertSchoolSource(schoolId, institutionCode, config.sourceName);
+        await upsertSchoolSource(schoolId, schoolName, institutionCode, config.sourceName);
 
         // 4. Batch Process All Courses
         const sourceCoursesMap = new Map<string, any>();
@@ -83,7 +83,6 @@ export async function processSchool(stateCode: string, schoolName: string, insti
         let errors = 0;
 
         for (const group of groups) {
-            const groupId = crypto.randomUUID();
             let hasMissingIds = false;
 
             const sourceIds = group.sources.map(s => {
@@ -102,6 +101,12 @@ export async function processSchool(stateCode: string, schoolName: string, insti
                 errors++;
                 continue; // Can't confidently build relation
             }
+
+            // Create deterministic group UUID hash to maintain idempotency natively in Postgres
+            const sortedSources = group.sources.map(s => normalizeCourseCode(s.course_raw)).sort().join('|');
+            const sortedTargets = group.targets.map(t => normalizeCourseCode(t.course_raw)).sort().join('|');
+            const hash = crypto.createHash('md5').update(`${schoolId}:${sortedSources}:${sortedTargets}`).digest('hex');
+            const groupId = `${hash.substring(0, 8)}-${hash.substring(8, 12)}-${hash.substring(12, 16)}-${hash.substring(16, 20)}-${hash.substring(20, 32)}`;
 
             sourceIds.forEach(sourceId => {
                 targetTargets.forEach(target => {
