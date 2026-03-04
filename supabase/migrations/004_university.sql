@@ -36,6 +36,25 @@ on public.schools (name_normalized);
 create index if not exists schools_is_supported_idx
 on public.schools (is_supported);
 
+-- =========================
+-- COLLEGE SCORECARD COLUMNS
+-- =========================
+
+alter table public.schools add column if not exists tuition_in_state integer;
+alter table public.schools add column if not exists tuition_out_of_state integer;
+alter table public.schools add column if not exists cost_per_credit_in_state numeric(10,2);
+alter table public.schools add column if not exists cost_per_credit_out_of_state numeric(10,2);
+alter table public.schools add column if not exists latitude double precision;
+alter table public.schools add column if not exists longitude double precision;
+alter table public.schools add column if not exists ipeds_unit_id text;
+alter table public.schools add column if not exists scorecard_updated_at timestamptz;
+alter table public.schools add column if not exists website text;
+alter table public.schools add column if not exists online_only boolean;
+alter table public.schools add column if not exists institution_level integer;
+alter table public.schools add column if not exists student_size integer;
+alter table public.schools add column if not exists admission_rate numeric(5,4);
+alter table public.schools add column if not exists locale integer;
+
 alter table public.schools enable row level security;
 
 drop policy if exists schools_public_read on public.schools;

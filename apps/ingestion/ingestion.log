@@ -1,0 +1,1612 @@
+[2026-03-03T23:59:45.643Z] [INFO] Starting ingestion for ud_transfer_matrix
+[2026-03-03T23:59:56.552Z] [INFO] Found 51 states to process.
+[2026-03-04T00:02:25.532Z] [INFO] Finished processing State AR. Processed 10 requirement groups.
+[2026-03-04T00:02:27.342Z] [INFO] Finished processing State AL. Processed 97 requirement groups.
+[2026-03-04T00:02:50.451Z] [WARN] [0050830] Server error on attempt 1/3 — retrying in 2s
+[2026-03-04T00:02:50.453Z] [WARN] [0044710] Server error on attempt 1/3 — retrying in 2s
+[2026-03-04T00:02:50.453Z] [WARN] [0044785] Server error on attempt 1/3 — retrying in 2s
+[2026-03-04T00:03:08.909Z] [WARN] [Scorecard] Name "California State Polytechnic University-Pomona" already exists in CA — updating without rename
+[2026-03-04T00:03:23.476Z] [INFO] Finished processing State AZ. Processed 230 requirement groups.
+[2026-03-04T00:03:51.094Z] [WARN] [Scorecard] Name "Colorado State University Pueblo" already exists in CO — updating without rename
+[2026-03-04T00:03:57.742Z] [INFO] Finished processing State CO. Processed 133 requirement groups.
+[2026-03-04T00:04:47.486Z] [INFO] Finished processing State CA. Processed 588 requirement groups.
+[2026-03-04T00:04:55.785Z] [WARN] [Scorecard] Name "University of New Haven" already exists in CT — updating without rename
+[2026-03-04T00:04:56.877Z] [INFO] Finished processing State CT. Processed 806 requirement groups.
+[2026-03-04T00:05:06.467Z] [WARN] [Scorecard] Name "American University" already exists in DC — updating without rename
+[2026-03-04T00:05:06.715Z] [INFO] Finished processing State DC. Processed 161 requirement groups.
+[2026-03-04T00:05:17.193Z] [INFO] Finished processing State DE. Processed 881 requirement groups.
+[2026-03-04T00:05:27.125Z] [WARN] [Scorecard] Name "Embry-Riddle Aeronautical University-Worldwide" already exists in FL — updating without rename
+[2026-03-04T00:05:56.454Z] [WARN] [0045526] Server error on attempt 1/3 — retrying in 2s
+[2026-03-04T00:06:16.319Z] [INFO] Finished processing State GA. Processed 139 requirement groups.
+[2026-03-04T00:06:35.575Z] [INFO] Finished processing State HI. Processed 13 requirement groups.
+[2026-03-04T00:06:36.391Z] [INFO] Finished processing State FL. Processed 654 requirement groups.
+[2026-03-04T00:06:54.875Z] [INFO] Finished processing State ID. Processed 3 requirement groups.
+[2026-03-04T00:06:56.727Z] [INFO] Finished processing State IA. Processed 89 requirement groups.
+[2026-03-04T00:07:26.648Z] [INFO] Finished processing State IN. Processed 148 requirement groups.
+[2026-03-04T00:07:46.119Z] [INFO] Finished processing State IL. Processed 210 requirement groups.
+[2026-03-04T00:07:48.268Z] [INFO] Finished processing State KS. Processed 31 requirement groups.
+[2026-03-04T00:08:06.699Z] [INFO] Finished processing State KY. Processed 72 requirement groups.
+[2026-03-04T00:08:09.594Z] [INFO] Finished processing State LA. Processed 165 requirement groups.
+[2026-03-04T00:09:10.430Z] [WARN] [Scorecard] Name "Stevenson University" already exists in MD — updating without rename
+[2026-03-04T00:09:10.724Z] [INFO] Finished processing State MD. Processed 1489 requirement groups.
+[2026-03-04T00:09:30.609Z] [INFO] Finished processing State MA. Processed 589 requirement groups.
+[2026-03-04T00:09:41.515Z] [INFO] Finished processing State ME. Processed 112 requirement groups.
+[2026-03-04T00:09:50.216Z] [INFO] Finished processing State MI. Processed 45 requirement groups.
+[2026-03-04T00:10:15.041Z] [WARN] [Scorecard] Name "University of Minnesota-Duluth" already exists in MN — updating without rename
+[2026-03-04T00:10:15.763Z] [INFO] Finished processing State MN. Processed 237 requirement groups.
+[2026-03-04T00:10:24.696Z] [INFO] Finished processing State MO. Processed 48 requirement groups.
+[2026-03-04T00:10:36.915Z] [INFO] Finished processing State MS. Processed 65 requirement groups.
+[2026-03-04T00:10:45.479Z] [INFO] Finished processing State MT. Processed 25 requirement groups.
+[2026-03-04T00:11:07.553Z] [INFO] Finished processing State ND. Processed 23 requirement groups.
+[2026-03-04T00:11:28.840Z] [WARN] [Scorecard] Name "Southeast Community College Area" already exists in NE — updating without rename
+[2026-03-04T00:11:30.777Z] [INFO] Finished processing State NE. Processed 57 requirement groups.
+[2026-03-04T00:11:41.715Z] [INFO] Finished processing State NC. Processed 491 requirement groups.
+[2026-03-04T00:11:50.366Z] [WARN] [Scorecard] Name "Southern New Hampshire University" already exists in NH — updating without rename
+[2026-03-04T00:11:50.912Z] [INFO] Finished processing State NH. Processed 100 requirement groups.
+[2026-03-04T00:12:11.605Z] [INFO] Finished processing State NM. Processed 28 requirement groups.
+[2026-03-04T00:12:32.252Z] [INFO] Finished processing State NV. Processed 22 requirement groups.
+[2026-03-04T00:12:45.008Z] [INFO] Finished processing State NJ. Processed 1811 requirement groups.
+[2026-03-04T00:12:53.593Z] [WARN] [Scorecard] Low-confidence match (score: 38.33) for "Adirondack CC" → "SUNY Adirondack" — skipping enrichment
+[2026-03-04T00:12:54.043Z] [WARN] [0043331] Deadlock on attempt 1/3 — retrying in 2s
+[2026-03-04T00:13:46.717Z] [INFO] Finished processing State OH. Processed 309 requirement groups.
+[2026-03-04T00:14:04.155Z] [WARN] [Scorecard] Name "Marymount Manhattan College" already exists in NY — updating without rename
+[2026-03-04T00:14:06.691Z] [WARN] [Scorecard] Name "Long Island University" already exists in NY — updating without rename
+[2026-03-04T00:14:07.476Z] [WARN] [Scorecard] Name "Oklahoma Christian University" already exists in OK — updating without rename
+[2026-03-04T00:14:07.643Z] [INFO] Finished processing State OK. Processed 26 requirement groups.
+[2026-03-04T00:14:15.963Z] [WARN] [Scorecard] Name "Monroe Community College" already exists in NY — updating without rename
+[2026-03-04T00:14:27.168Z] [INFO] Finished processing State OR. Processed 64 requirement groups.
+[2026-03-04T00:14:27.791Z] [WARN] [Scorecard] Name "Pace University" already exists in NY — updating without rename
+[2026-03-04T00:15:15.710Z] [WARN] [Scorecard] Name "Saint Joseph's University - Philadelphia" already exists in NY — updating without rename
+[2026-03-04T00:15:48.147Z] [INFO] Finished processing State NY. Processed 2332 requirement groups.
+[2026-03-04T00:16:07.750Z] [INFO] Finished processing State PR. Processed 2 requirement groups.
+[2026-03-04T00:16:30.255Z] [INFO] Finished processing State RI. Processed 212 requirement groups.
+[2026-03-04T00:16:33.832Z] [WARN] [Scorecard] Name "Pennsylvania Highlands Community College" already exists in PA — updating without rename
+[2026-03-04T00:16:50.057Z] [WARN] [0045398] Server error on attempt 1/3 — retrying in 2s
+[2026-03-04T00:17:22.237Z] [INFO] Finished processing State SC. Processed 343 requirement groups.
+[2026-03-04T00:17:23.721Z] [WARN] [Scorecard] Name "West Chester University of Pennsylvania" already exists in PA — updating without rename
+[2026-03-04T00:17:27.383Z] [INFO] Finished processing State PA. Processed 3145 requirement groups.
+[2026-03-04T00:17:41.910Z] [INFO] Finished processing State SD. Processed 1 requirement groups.
+[2026-03-04T00:17:55.976Z] [INFO] Finished processing State TN. Processed 139 requirement groups.
+[2026-03-04T00:18:20.487Z] [INFO] Finished processing State UT. Processed 40 requirement groups.
+[2026-03-04T00:18:39.673Z] [WARN] [Scorecard] Name "The University of Texas at Austin" already exists in TX — updating without rename
+[2026-03-04T00:18:51.759Z] [INFO] Finished processing State TX. Processed 262 requirement groups.
+[2026-03-04T00:19:13.717Z] [INFO] Finished processing State VT. Processed 99 requirement groups.
+[2026-03-04T00:19:29.419Z] [INFO] Finished processing State VA. Processed 964 requirement groups.
+[2026-03-04T00:19:48.215Z] [WARN] [Scorecard] Name "Western Washington University" already exists in WA — updating without rename
+[2026-03-04T00:19:48.367Z] [INFO] Finished processing State WA. Processed 101 requirement groups.
+[2026-03-04T00:20:03.897Z] [INFO] Finished processing State WI. Processed 96 requirement groups.
+[2026-03-04T00:20:16.634Z] [INFO] Finished processing State WV. Processed 163 requirement groups.
+[2026-03-04T00:20:23.689Z] [INFO] Finished processing State WY. Processed 7 requirement groups.
+[2026-03-04T00:20:23.689Z] [INFO] Ingestion Complete! Total groups processed: 17877 | Duration: 1238.0s (20.6m)
+[2026-03-04T00:20:23.689Z] [INFO] 
+========================================
+[2026-03-04T00:20:23.690Z] [INFO]    ENRICHMENT SUMMARY REPORT
+[2026-03-04T00:20:23.690Z] [INFO] ========================================
+[2026-03-04T00:20:23.690Z] [INFO]    Enriched:        970
+[2026-03-04T00:20:23.690Z] [INFO]    Skipped:          107
+[2026-03-04T00:20:23.690Z] [INFO]    API Errors:       0
+[2026-03-04T00:20:23.690Z] [INFO]    AI Failures:      0
+[2026-03-04T00:20:23.690Z] [INFO]    Low Confidence:   1
+[2026-03-04T00:20:23.690Z] [INFO]    Name Conflicts:   19
+[2026-03-04T00:20:23.690Z] [INFO] 
+--- LOW CONFIDENCE MATCHES (review these!) ---
+[2026-03-04T00:20:23.691Z] [INFO]    [NY] Score 38.33: "Adirondack CC" → "SUNY Adirondack"
+[2026-03-04T00:20:23.691Z] [INFO] 
+--- NAME CONFLICTS ---
+[2026-03-04T00:20:23.691Z] [INFO]    [CA] "California State Polytechnic University-Pomona" already exists in CA
+[2026-03-04T00:20:23.691Z] [INFO]    [CO] "Colorado State University Pueblo" already exists in CO
+[2026-03-04T00:20:23.691Z] [INFO]    [CT] "University of New Haven" already exists in CT
+[2026-03-04T00:20:23.691Z] [INFO]    [DC] "American University" already exists in DC
+[2026-03-04T00:20:23.691Z] [INFO]    [FL] "Embry-Riddle Aeronautical University-Worldwide" already exists in FL
+[2026-03-04T00:20:23.691Z] [INFO]    [MD] "Stevenson University" already exists in MD
+[2026-03-04T00:20:23.691Z] [INFO]    [MN] "University of Minnesota-Duluth" already exists in MN
+[2026-03-04T00:20:23.691Z] [INFO]    [NE] "Southeast Community College Area" already exists in NE
+[2026-03-04T00:20:23.691Z] [INFO]    [NH] "Southern New Hampshire University" already exists in NH
+[2026-03-04T00:20:23.691Z] [INFO]    [NY] "Marymount Manhattan College" already exists in NY
+[2026-03-04T00:20:23.691Z] [INFO]    [NY] "Long Island University" already exists in NY
+[2026-03-04T00:20:23.691Z] [INFO]    [OK] "Oklahoma Christian University" already exists in OK
+[2026-03-04T00:20:23.692Z] [INFO]    [NY] "Monroe Community College" already exists in NY
+[2026-03-04T00:20:23.692Z] [INFO]    [NY] "Pace University" already exists in NY
+[2026-03-04T00:20:23.692Z] [INFO]    [NY] "Saint Joseph's University - Philadelphia" already exists in NY
+[2026-03-04T00:20:23.692Z] [INFO]    [PA] "Pennsylvania Highlands Community College" already exists in PA
+[2026-03-04T00:20:23.692Z] [INFO]    [PA] "West Chester University of Pennsylvania" already exists in PA
+[2026-03-04T00:20:23.692Z] [INFO]    [TX] "The University of Texas at Austin" already exists in TX
+[2026-03-04T00:20:23.692Z] [INFO]    [WA] "Western Washington University" already exists in WA
+[2026-03-04T00:20:23.692Z] [INFO] 
+--- ALL ENRICHMENTS ---
+[2026-03-04T00:20:23.692Z] [INFO]    [DE] "University of Delaware" → "University of Delaware" (Newark) [score: 200]
+[2026-03-04T00:20:23.692Z] [INFO]    [AL] "Oakwood College" → "Oakwood University" (Huntsville) [score: 200]
+[2026-03-04T00:20:23.692Z] [INFO]    [AL] "Southern Union State CC" → "Southern Union State Community College" (Wadley) [score: 200]
+[2026-03-04T00:20:23.692Z] [INFO]    [AL] "Snead State CC" → "Snead State Community College" (Boaz) [score: 200]
+[2026-03-04T00:20:23.692Z] [INFO]    [AL] "Troy State University Troy" → "Troy University" (Troy) [score: 200]
+[2026-03-04T00:20:23.692Z] [INFO]    [AR] "Univ of Arkansas Arkansa" → "University of Arkansas" (Fayetteville) [score: 200]
+[2026-03-04T00:20:23.692Z] [INFO]    [AR] "Northwest Arkansas CC" → "NorthWest Arkansas Community College" (Bentonville) [score: 200]
+[2026-03-04T00:20:23.692Z] [INFO]    [AR] "Harding University Arkansas" → "Harding University" (Searcy) [score: 200]
+[2026-03-04T00:20:23.692Z] [INFO]    [AR] "John Brown University" → "John Brown University" (Siloam Springs) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [AL] "Auburn University" → "Auburn University" (Auburn) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [AL] "Bishop State CC" → "Bishop State Community College" (Mobile) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [AL] "University of South Alabama" → "University of South Alabama" (Mobile) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [AZ] "Embry-Riddle Aero Univ Arizona" → "Embry-Riddle Aeronautical University-Prescott" (Prescott) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [CA] "Barstow Community College" → "Barstow Community College" (Barstow) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [CA] "American Jewish University" → "American Jewish University" (Los Angeles) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [AZ] "Arizona State University" → "Arizona State University - Northeastern Arizona" (Show Low) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [AZ] "Arizona Western College" → "Arizona Western College" (Yuma) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [CA] "American River College" → "American River College" (Sacramento) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [AZ] "Central Arizona College" → "Central Arizona College" (Coolidge) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [CA] "Calif State Polytechnic Univ P" → "California State Polytechnic University-Pomona" (Pomona) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [CA] "California State Univ Long Bea" → "California State University-Long Beach" (Long Beach) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [CA] "Cabrillo College" → "Cabrillo College" (Aptos) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [AZ] "Cochise College" → "Cochise County Community College District" (Sierra Vista) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [CA] "Allan Hancock College" → "Allan Hancock College" (Santa Maria) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [CA] "Butte College" → "Butte College" (Oroville) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [AZ] "Glendale CC Ari" → "Arizona College-Glendale" (Glendale) [score: 200]
+[2026-03-04T00:20:23.693Z] [INFO]    [AZ] "Mesa CC" → "Mesa Community College" (Mesa) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [CA] "California State Univ Sacramen" → "California State University-Sacramento" (Sacramento) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [CA] "California State Univ Northrid" → "California State University-Northridge" (Northridge) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [CA] "California Baptist University" → "California Baptist University" (Riverside) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [CA] "California Polytechnic State U" → "California State Polytechnic University-Pomona" (Pomona) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [AZ] "Estrella Mountain CC" → "Estrella Mountain Community College" (Avondale) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [AZ] "Chandler-Gilbert CC" → "Chandler-Gilbert Community College" (Chandler) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [AZ] "Grand Canyon University" → "Grand Canyon University" (Phoenix) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [AZ] "Northern Arizona University" → "Northern Arizona University" (Flagstaff) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [AZ] "Pima CC" → "Pima Community College" (Tucson) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [AZ] "Northern Arizona University" → "Northern Arizona University" (Flagstaff) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [CA] "Chabot College California" → "Chabot College" (Hayward) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [CA] "California State Univ San Bern" → "California State University-San Bernardino" (San Bernardino) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [AZ] "Rio Salado CC" → "Rio Salado College" (Tempe) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [CA] "Chaffey College California" → "Chaffey College" (Rancho Cucamonga) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [CA] "Citrus College" → "Citrus College" (Glendora) [score: 200]
+[2026-03-04T00:20:23.694Z] [INFO]    [AZ] "Scottsdale CC" → "Scottsdale Community College" (Scottsdale) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "Chapman University" → "Chapman University" (Orange) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [AZ] "Univ of Arizona" → "University of Arizona" (Tucson) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "College of the Canyons" → "College of the Canyons" (Santa Clarita) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [AZ] "Univ of Phoenix" → "University of Phoenix-Arizona" (Phoenix) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "City College of San Francisco" → "City College of San Francisco" (San Francisco) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "Coastline CC" → "Coastline Community College" (Fountain Valley) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "Crafton Hills College" → "Crafton Hills College" (Yucaipa) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "Cuyamaca College California" → "Cuyamaca College" (El Cajon) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "Deanza College" → "De Anza College" (Cupertino) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "East Los Angeles College" → "East Los Angeles College" (Monterey Park) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "Fashion Inst Design Merchandis" → "FIDM-Fashion Institute of Design & Merchandising" (Los Angeles) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "Foothill College" → "Foothill College" (Los Altos Hills) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "Glendale CC Cal" → "Glendale Community College" (Glendale) [score: 200]
+[2026-03-04T00:20:23.695Z] [INFO]    [CA] "Harvey Mudd College" → "Harvey Mudd College" (Claremont) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CA] "Golden Gate University" → "Golden Gate University" (San Francisco) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CA] "Golden West College" → "Golden West College" (Huntington Beach) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CA] "Las Positas College" → "Las Positas College" (Livermore) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CA] "Los Angeles City College" → "Los Angeles City College" (Los Angeles) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CA] "Los Angeles Mission College" → "Los Angeles Mission College" (Sylmar) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CA] "Los Angeles Pierce College" → "Los Angeles Pierce College" (Woodland Hills) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CA] "Mendocino College" → "Mendocino College" (Ukiah) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CO] "Colorado Mountain Coll Glenwoo" → "Colorado Mountain College" (Glenwood Springs) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CO] "Regis University" → "Regis University" (Denver) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CO] "Arapahoe CC" → "Arapahoe Community College" (Littleton) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CA] "Mission College" → "Mission College" (Santa Clara) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CO] "Colorado State University-Pueb" → "Colorado State University Pueblo" (Pueblo) [score: 200]
+[2026-03-04T00:20:23.696Z] [INFO]    [CO] "United States Air Force Academ" → "United States Air Force Academy" (USAF Academy) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "National University California" → "National University" (San Diego) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "Mira Costa College" → "MiraCosta College" (Oceanside) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CO] "Colorado College" → "Colorado College" (Colorado Springs) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CO] "Pikes Peak State College" → "Pikes Peak State College" (Colorado Springs) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CO] "Front Range CC" → "Front Range Community College" (Westminster) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CO] "Metropolitan State Univ Denver" → "Metropolitan State University of Denver" (Denver) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CO] "Colorado State University" → "Colorado State University Pueblo" (Pueblo) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "Orange Coast College" → "Orange Coast College" (Costa Mesa) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "Ohlone College" → "Ohlone College" (Fremont) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "Point Loma Nazarene University" → "Point Loma Nazarene University" (San Diego) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "Reedley College" → "Reedley College" (Reedley) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "Palomar College" → "Palomar College" (San Marcos) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "Pomona College" → "Pomona College" (Claremont) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CO] "Univ Denver" → "University of Denver" (Denver) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CO] "Univ of Colorado Boulder" → "University of Colorado Boulder" (Boulder) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CO] "Univ of Colorado at Colorado S" → "University of Colorado Colorado Springs" (Colorado Springs) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "Sacramento City College" → "Sacramento City College" (Sacramento) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "Riverside CC" → "Riverside City College" (Riverside) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "Saddleback College" → "Saddleback College" (Mission Viejo) [score: 200]
+[2026-03-04T00:20:23.697Z] [INFO]    [CA] "San Diego City College" → "San Diego City College" (San Diego) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "San Diego Mesa College" → "San Diego Mesa College" (San Diego) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "San Francisco State University" → "San Francisco State University" (San Francisco) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "San Joaquin Delta College" → "San Joaquin Delta College" (Stockton) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "San Diego Miramar College" → "San Diego Miramar College" (San Diego) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "San Diego State University" → "San Diego State University" (San Diego) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "San Jose City College" → "San Jose City College" (San Jose) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "San Jose State University" → "San Jose State University" (San Jose) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "Santiago Canyon College" → "Santiago Canyon College" (Orange) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "Santa Monica College" → "Santa Monica College" (Santa Monica) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "Santa Barbara City College" → "Santa Barbara City College" (Santa Barbara) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "Solano CC" → "Solano Community College" (Fairfield) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "Sonoma State University" → "Sonoma State University" (Rohnert Park) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "So. CA Univ of Health Sciences" → "California Health Sciences University" (Clovis) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "Univ Of Laverne" → "University of La Verne" (La Verne) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "Stanford University" → "Stanford University" (Stanford) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CT] "Connecticut College" → "Connecticut College" (New London) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CT] "Albertus Magnus College" → "Albertus Magnus College" (New Haven) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CA] "Univ San Francisco" → "University of San Francisco" (San Francisco) [score: 200]
+[2026-03-04T00:20:23.698Z] [INFO]    [CT] "Fairfield University" → "Fairfield University" (Fairfield) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CT] "Connecticut State Community Co" → "Connecticut State Community College" (New Britain) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CT] "Central Connecticut State Univ" → "Central Connecticut State University" (New Britain) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CA] "Univ of Calif Berkeley" → "University of California-Berkeley" (Berkeley) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CA] "Univ of Calif Irvin" → "University of California-Irvine" (Irvine) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CA] "Univ of Calif Riverside" → "University of California-Riverside" (Riverside) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CA] "Univ of Calif Santa Barb" → "University of California-Santa Barbara" (Santa Barbara) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CT] "Goodwin University" → "Goodwin University" (East Hartford) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CA] "Univ of Calif San Diego" → "University of California-San Diego" (La Jolla) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CT] "Mitchell College" → "Mitchell College" (New London) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CT] "Quinnipiac University" → "Quinnipiac University" (Hamden) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CT] "Sacred Heart University" → "Sacred Heart University" (Fairfield) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CA] "Univ of San Diego" → "University of San Diego" (San Diego) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CA] "Univ of the Pacific" → "University of the Pacific" (Stockton) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CA] "Univ of Southern Califor" → "University of Southern California" (Los Angeles) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CA] "University of Massachusetts Gl" → "University of Massachusetts Global" (Aliso Viejo) [score: 200]
+[2026-03-04T00:20:23.699Z] [INFO]    [CA] "Ventura College" → "Ventura College" (Ventura) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [CT] "Southern Connecticut State Uni" → "Southern Connecticut State University" (New Haven) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [CA] "University of the People" → "University of the People" (Pasadena) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [CT] "Trinity College Connecticut" → "Trinity College" (Hartford) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [CT] "United States Coast Guard Acad" → "United States Coast Guard Academy" (New London) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [CT] "Univ of Hartford" → "University of Hartford" (West Hartford) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [CT] "Univ of Connecticut" → "University of Connecticut" (Storrs) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [CT] "Univ of Bridgeport" → "University of Bridgeport" (Bridgeport) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [CT] "Univ of New Haven" → "University of New Haven" (West Haven) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [CA] "West Valley College" → "West Valley College" (Saratoga) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [CT] "Univ of New Haven-CEA Other" → "University of New Haven" (West Haven) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [CT] "Western Connecticut State Univ" → "Western Connecticut State University" (Danbury) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [DC] "Howard University" → "Howard University" (Washington) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [DC] "Strayer University" → "Strayer University-District of Columbia" (Washington) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [DC] "American University" → "American University" (Washington) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [DC] "George Washington University" → "George Washington University" (Washington) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [DC] "Univ  District of Columbia" → "University of the District of Columbia" (Washington) [score: 200]
+[2026-03-04T00:20:23.700Z] [INFO]    [DC] "American University DE in DC" → "American University" (Washington) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [DC] "Trinity Washington University" → "Trinity Washington University" (Washington) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [DC] "Catholic University of America" → "The Catholic University of America" (Washington) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [DC] "Georgetown University" → "Georgetown University" (Washington) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [DE] "Delaware State University" → "Delaware State University" (Dover) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [DE] "Delaware College Art and Desig" → "Delaware College of Art and Design" (Wilmington) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [DE] "Wilmington University" → "Wilmington University" (New Castle) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [DE] "Goldey-Beacom College" → "Goldey-Beacom College" (Wilmington) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [DE] "Delaware Technical/CC" → "Delaware Technical Community College-Terry" (Dover) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [FL] "Broward College-Ft. Lauderdale" → "Broward College" (Fort Lauderdale) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [FL] "Eckerd College" → "Eckerd College" (Saint Petersburg) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [FL] "Embry-Riddle Aero Uni Worldwid" → "Embry-Riddle Aeronautical University-Worldwide" (Daytona Beach) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [FL] "Eastern Florida State College" → "Eastern Florida State College" (Melbourne) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [FL] "Embry-Riddle Aero Univ Florida" → "Embry-Riddle Aeronautical University-Worldwide" (Daytona Beach) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [FL] "Flagler College" → "Flagler College" (Saint Augustine) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [FL] "College of Central Florida" → "College of Central Florida" (Ocala) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [FL] "Daytona State College" → "Daytona State College" (Daytona Beach) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [FL] "Barry University" → "Barry University" (Miami) [score: 200]
+[2026-03-04T00:20:23.701Z] [INFO]    [FL] "Bethune-Cookman College" → "Bethune-Cookman University" (Daytona Beach) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [FL] "Florida Gulf Coast University" → "Florida Gulf Coast University" (Fort Myers) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [FL] "Florida Southern College" → "Florida Southern College" (Lakeland) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [FL] "Hillsborough CC" → "Hillsborough Community College" (Tampa) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [FL] "Florida Southwestern State Col" → "Florida SouthWestern State College" (Fort Myers) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [FL] "Florida Polytechnic University" → "Florida Polytechnic University" (Lakeland) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [FL] "Gulf Coast State College" → "Gulf Coast State College" (Panama City) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [FL] "Florida Atlantic University" → "Florida Atlantic University" (Boca Raton) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [FL] "Florida Institute of Technolog" → "Florida Institute of Technology" (Melbourne) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [GA] "Georgia Military College" → "Georgia Military College" (Milledgeville) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [GA] "Georgia Institute Technology" → "Georgia Institute of Technology-Main Campus" (Atlanta) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [GA] "Agnes Scott College" → "Agnes Scott College" (Decatur) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [FL] "Florida International Universi" → "Florida International University" (Miami) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [GA] "Coastal PInes Technical Clg" → "Coastal Pines Technical College" (Waycross) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [GA] "Georgia College & State Univer" → "Georgia College & State University" (Milledgeville) [score: 200]
+[2026-03-04T00:20:23.702Z] [INFO]    [GA] "Clayton State University" → "Clayton  State University" (Morrow) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [FL] "Florida State University" → "Florida State University" (Tallahassee) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [GA] "Atlanta Metropolitan College" → "Atlanta Metropolitan State College" (Atlanta) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [GA] "Georgia Perimeter College" → "Georgia State University-Perimeter College" (Atlanta) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [GA] "Darton College" → "Georgia Southwestern State University" (Americus) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [GA] "Clark Atlanta University" → "Clark Atlanta University" (Atlanta) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [FL] "Jacksonville University" → "Jacksonville University" (Jacksonville) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [FL] "Miami-Dade College-Miami" → "Miami Dade College" (Miami) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [GA] "Georgia State University" → "Georgia State University" (Atlanta) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [GA] "Univ of Georgia Athens" → "University of Georgia" (Athens) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [FL] "Lake-Sumter State College" → "Lake-Sumter State College" (Leesburg) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [GA] "Point University" → "Point University" (West Point) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [GA] "Spelman College" → "Spelman College" (Atlanta) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [GA] "Kennesaw State University" → "Kennesaw State University" (Kennesaw) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [FL] "Nova Southeastern University" → "Nova Southeastern University" (Fort Lauderdale) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [FL] "Palm Beach State College" → "Palm Beach State College" (Lake Worth) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [GA] "University of West Georgia" → "University of West Georgia" (Carrollton) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [GA] "Georgia Southern University" → "Georgia Southern University" (Statesboro) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [FL] "Hodges University" → "Hodges University" (Fort Myers) [score: 200]
+[2026-03-04T00:20:23.703Z] [INFO]    [FL] "Northwest Florida State Colleg" → "Northwest Florida State College" (Niceville) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [GA] "Mercer University" → "Mercer University" (Macon) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Lynn University" → "Lynn University" (Boca Raton) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Pensacola State College" → "Pensacola State College" (Pensacola) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [GA] "Valdosta State University" → "Valdosta State University" (Valdosta) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [GA] "Savannah College Art & Design" → "Savannah College of Art and Design" (Savannah) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [GA] "Lanier Technical College" → "Lanier Technical College" (Gainesville) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Polk State College" → "Polk State College" (Winter Haven) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Palm Beach Atlantic University" → "Palm Beach Atlantic University" (West Palm Beach) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Ringling School of Art & Desig" → "Ringling College of Art and Design" (Sarasota) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Rollins College Winter Park Ca" → "Rollins College" (Winter Park) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Saint Leo University" → "Saint Leo University" (Saint Leo) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Santa Fe College" → "Santa Fe College" (Gainesville) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Saint Petersburg College" → "St Petersburg College" (St. Petersburg) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "State College Fl-Sarasota-Mana" → "State College of Florida-Manatee-Sarasota" (Bradenton) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Stetson University" → "Stetson University" (DeLand) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Southeastern University" → "Southeastern University" (Lakeland) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Tallahassee CC" → "Tallahassee State College" (Tallahassee) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Univ of Central Florida" → "University of Central Florida" (Orlando) [score: 200]
+[2026-03-04T00:20:23.704Z] [INFO]    [FL] "Univ of Florida" → "University of Florida" (Gainesville) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [FL] "Univ of Miami" → "University of Miami" (Coral Gables) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [FL] "Univ of Florida" → "University of Florida" (Gainesville) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [HI] "Univ of Hawaii at Manoa" → "University of Hawaii at Manoa" (Honolulu) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [FL] "Univ of South Florida" → "University of South Florida" (Tampa) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [FL] "Univ of Tampa" → "The University of Tampa" (Tampa) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [HI] "Univ of Hawaii West Oahu" → "University of Hawaii-West Oahu" (Kapolei) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [HI] "Honolulu CC" → "Honolulu Community College" (Honolulu) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [HI] "Hawaii Pacific University" → "Hawaii Pacific University" (Honolulu) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [FL] "Univ of North Florida" → "University of North Florida" (Jacksonville) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [FL] "Valencia College" → "Valencia College" (Orlando) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IA] "Eastern Iowa Comm. Coll. Dist." → "Eastern Iowa Community College District" (Davenport) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IA] "Waldorf University" → "Waldorf University" (Forest City) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IA] "Univ of Iowa" → "University of Iowa" (Iowa City) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IA] "Iowa Central Cmty Coll Webster" → "Iowa Central Community College" (Fort Dodge) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [ID] "College of Western Idaho" → "College of Western Idaho" (Nampa) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IA] "Univ of Northern Iowa" → "University of Northern Iowa" (Cedar Falls) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IA] "Iowa Western CC" → "Iowa Western Community College" (Council Bluffs) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IA] "Indian Hills CC" → "Indian Hills Community College" (Ottumwa) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IA] "Des Moines Area CC" → "Des Moines Area Community College" (Ankeny) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [ID] "Univ of Idaho" → "University of Idaho" (Moscow) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IA] "Iowa State University" → "Iowa State University" (Ames) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IL] "Elgin CC" → "Elgin Community College" (Elgin) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IL] "Columbia College Chicago" → "Columbia College Chicago" (Chicago) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IL] "Greenville College" → "Greenville University" (Greenville) [score: 200]
+[2026-03-04T00:20:23.705Z] [INFO]    [IL] "College of Lake County" → "College of Lake County" (Grayslake) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IL] "DePaul University" → "DePaul University" (Chicago) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IL] "Illinois Central College" → "Illinois Central College" (East Peoria) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IN] "Univ of Notre Dame" → "University of Notre Dame" (Notre Dame) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IN] "Butler University" → "Butler University" (Indianapolis) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IN] "Purdue University" → "Purdue University Northwest" (Hammond) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IL] "Illinois Institute of Technolo" → "Illinois Institute of Technology" (Chicago) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IN] "Indiana Univ-Purdue University" → "Purdue University - Purdue Polytechnic Indianapolis" (Indianapolis) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IL] "Harold Washington College" → "City Colleges of Chicago-Harold Washington College" (Chicago) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IN] "Indiana University Bloomington" → "Indiana University-Bloomington" (Bloomington) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IL] "College of DuPage" → "College of DuPage" (Glen Ellyn) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IN] "Taylor University" → "Taylor University" (Upland) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IN] "Univ of Evansville" → "University of Evansville" (Evansville) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IN] "IvyTech Community Coll-Indiana" → "Ivy Tech Community College-Indianapolis" (Indianapolis) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IN] "Trine University" → "Trine University" (Angola) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IN] "Ball State University" → "Ball State University" (Muncie) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IL] "Joliet Junior College" → "Joliet Junior College" (Joliet) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IN] "Valparaiso University" → "Valparaiso University" (Valparaiso) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IL] "Moraine Valley CC" → "Moraine Valley Community College" (Palos Hills) [score: 200]
+[2026-03-04T00:20:23.706Z] [INFO]    [IL] "Lewis University" → "Lewis University" (Romeoville) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "Loyola University Chicago" → "Loyola University Chicago" (Chicago) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IN] "Vincennes University" → "Vincennes University" (Vincennes) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "McHenry County College" → "McHenry County College" (Crystal Lake) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "North Park University" → "North Park University" (Chicago) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "North Central College" → "North Central College" (Naperville) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "Oakton CC" → "Oakton College" (Des Plaines) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "Rend Lake College" → "Rend Lake College" (Ina) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "Southern Illinois Univ - Edwar" → "Southern Illinois University Edwardsville" (Edwardsville) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "Triton College" → "Triton College" (River Grove) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "Univ Illinois Urbana-Champaign" → "University of Illinois Urbana-Champaign" (Champaign) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "Univ Illinois at Chicago" → "University of Illinois Chicago" (Chicago) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "Univ of Chicago" → "University of Chicago" (Chicago) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "Western Illinois University" → "Western Illinois University" (Macomb) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "University of Illinois at Spri" → "University of Illinois Springfield" (Springfield) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "Wheaton College" → "Wheaton College" (Wheaton) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "Wilbur Wright College" → "City Colleges of Chicago-Wilbur Wright College" (Chicago) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [IL] "William Rainey Harper College" → "William Rainey Harper College" (Palatine) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [KS] "Independence CC" → "Independence Community College" (Independence) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [KS] "Wichita State University" → "Wichita State University" (Wichita) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [KS] "Johnson County CC" → "Johnson County Community College" (Overland Park) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [KS] "Univ of Kansas" → "University of Kansas" (Lawrence) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [KS] "Washburn University" → "Washburn University" (Topeka) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [KS] "Fort Hays State University" → "Fort Hays State University" (Hays) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [KS] "Kansas State University" → "Kansas State University" (Manhattan) [score: 200]
+[2026-03-04T00:20:23.707Z] [INFO]    [KY] "Transylvania University" → "Transylvania University" (Lexington) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [KY] "Hopkinsville CC" → "Hopkinsville Community College" (Hopkinsville) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [KY] "Eastern Kentucky University" → "Eastern Kentucky University" (Richmond) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [KY] "Southern Baptist Theological S" → "The Southern Baptist Theological Seminary" (Louisville) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [KY] "Kentucky State University" → "Kentucky State University" (Frankfort) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [KY] "Northern Kentucky University" → "Northern Kentucky University" (Highland Heights) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [KY] "University of the Cumberlands" → "University of the Cumberlands" (Williamsburg) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [KY] "Univ of Kentucky" → "University of Kentucky" (Lexington) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [KY] "Univ of Louisville" → "University of Louisville" (Louisville) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [LA] "Univof Louisiana Monroe" → "University of Louisiana at Monroe" (Monroe) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [LA] "Bossier Parish CC" → "Bossier Parish Community College" (Bossier City) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [LA] "Xavier University Louisiana" → "Xavier University of Louisiana" (New Orleans) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [LA] "Louisiana State Univ. Baton Ro" → "Louisiana State University and Agricultural & Mechanical College" (Baton Rouge) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [LA] "Tulane University of Louisiana" → "Tulane University of Louisiana" (New Orleans) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [LA] "Univ of Louisiana at Lafayette" → "University of Louisiana at Lafayette" (Lafayette) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [LA] "Louisiana Tech University" → "Louisiana Tech University" (Ruston) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [LA] "Centenary College Louisiana" → "Centenary College of Louisiana" (Shreveport) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [LA] "Univ of New Orleans" → "University of New Orleans" (New Orleans) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [LA] "Loyola University Louisiana" → "Loyola University New Orleans" (New Orleans) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [MA] "Boston University" → "Boston University" (Boston) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [MA] "American International College" → "American International College" (Springfield) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [MA] "Bard College at Simon's Rock" → "Bard College at Simon's Rock" (Great Barrington) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [MA] "Berkshire CC" → "Berkshire Community College" (Pittsfield) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [MA] "Berklee College of Music" → "Berklee College of Music" (Boston) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [MA] "Anna Maria College" → "Anna Maria College" (Paxton) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [MA] "Bentley University" → "Bentley University" (Waltham) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [MA] "Brandeis University" → "Brandeis University" (Waltham) [score: 200]
+[2026-03-04T00:20:23.708Z] [INFO]    [MD] "Chesapeake College" → "Chesapeake College" (Wye Mills) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MA] "Boston College" → "Boston College" (Chestnut Hill) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "College of S. Maryland-LaPlata" → "College of Southern Maryland" (La Plata) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Anne Arundel CC" → "Anne Arundel Community College" (Arnold) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Coppin State University" → "Coppin State University" (Baltimore) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Bowie State University" → "Bowie State University" (Bowie) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Community Col Baltimore County" → "Community College of Baltimore County" (Baltimore) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Cecil College" → "Cecil College" (North East) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Baltimore City CC Liber" → "Baltimore City Community College" (Baltimore) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Carroll CC" → "Carroll Community College" (Westminster) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Capitol Technology University" → "Capitol Technology University" (Laurel) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MA] "Bunker Hill CC" → "Bunker Hill Community College" (Boston) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MA] "Clark University Massachusetts" → "Clark University" (Worcester) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MA] "Bristol CC" → "Bristol Community College" (Fall River) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MA] "Bridgewater State University" → "Bridgewater State University" (Bridgewater) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MA] "Cape Cod CC" → "Cape Cod Community College" (West Barnstable) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MA] "Endicott College" → "Endicott College" (Beverly) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MA] "Curry College" → "Curry College" (Milton) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MA] "Dean College" → "Dean College" (Franklin) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MA] "Emerson College Massachusetts" → "Emerson College" (Boston) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Frostburg State University" → "Frostburg State University" (Frostburg) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Goucher College" → "Goucher College" (Baltimore) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MA] "Framingham State University" → "Framingham State University" (Framingham) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Maryland Institute Coll of Art" → "Maryland Institute College of Art" (Baltimore) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Johns Hopkins University" → "Johns Hopkins University" (Baltimore) [score: 200]
+[2026-03-04T00:20:23.709Z] [INFO]    [MD] "Frederick CC" → "Frederick Community College" (Frederick) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Howard CC" → "Howard Community College" (Columbia) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Loyola University College" → "Loyola University Maryland" (Baltimore) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Harford CC" → "Harford Community College" (Bel Air) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Hagerstown CC" → "Hagerstown Community College" (Hagerstown) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "McDaniel College" → "McDaniel College" (Westminster) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Gordon College Massachusetts" → "Gordon College" (Wenham) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Greenfield CC" → "Greenfield Community College" (Greenfield) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Holyoke CC" → "Holyoke Community College" (Holyoke) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Lasell College" → "Lasell University" (Newton) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Harvard University" → "Harvard University" (Cambridge) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Massachusetts Bay CC" → "Massachusetts Bay Community College" (Wellesley Hills) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Lesley University" → "Lesley University" (Cambridge) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Hebrew College" → "Hebrew College" (Newton) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Mount Saint Mary's University" → "Mount St. Mary's University" (Emmitsburg) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Montgomery College Germantown" → "Montgomery College" (Rockville) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Notre Dame of Maryland Univers" → "Notre Dame of Maryland University" (Baltimore) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Prince Georges CC" → "Prince George's Community College" (Largo) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Stevenson University" → "Stevenson University" (Owings Mills) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Morgan State University" → "Morgan State University" (Baltimore) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Salisbury University" → "Salisbury University" (Salisbury) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Massachusetts Coll Liberal Art" → "Massachusetts College of Liberal Arts" (North Adams) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Towson University" → "Towson University" (Towson) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Middlesex CC Mass" → "Middlesex Community College" (Bedford) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Mount Holyoke College" → "Mount Holyoke College" (South Hadley) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Massasoit CC" → "Massasoit Community College" (Brockton) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Mount Wachusett CC" → "Mount Wachusett Community College" (Gardner) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Merrimack College" → "Merrimack College" (North Andover) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "North Shore CC" → "North Shore Community College" (Danvers) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Nichols College" → "Nichols College" (Dudley) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Northeastern University" → "Northeastern University" (Boston) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Univ of Maryland Eastern Shore" → "University of Maryland Eastern Shore" (Princess Anne) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MA] "Northern Essex CC" → "Northern Essex Community College" (Haverhill) [score: 200]
+[2026-03-04T00:20:23.710Z] [INFO]    [MD] "Univ of Maryland Baltimore Co" → "University of Maryland-Baltimore County" (Baltimore) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MD] "University Of Maryland Global" → "University of Maryland Global Campus" (Adelphi) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MD] "United States Naval Academy" → "United States Naval Academy" (Annapolis) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MD] "Washington College Maryland" → "Washington College" (Chestertown) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MD] "Wor-Wic CC" → "Wor-Wic Community College" (Salisbury) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MD] "Villa Julie College" → "Stevenson University" (Owings Mills) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MD] "Univ of Maryland Coll Pa" → "University of Maryland-College Park" (College Park) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Quincy College Massachusetts" → "Quincy College" (Quincy) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Quinsigamond CC" → "Quinsigamond Community College" (Worcester) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Salem State University" → "Salem State University" (Salem) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Smith College" → "Smith College" (Northampton) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Springfield College Massachuse" → "Springfield College" (Springfield) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Suffolk University" → "Suffolk University" (Boston) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Stonehill College" → "Stonehill College" (Easton) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Springfield Technical CC" → "Springfield Technical Community College" (Springfield) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Tufts University" → "Tufts University" (Medford) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Univ of Massachusetts Amherst" → "University of Massachusetts-Amherst" (Amherst) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Univ of Massachusetts Dartmout" → "University of Massachusetts-Dartmouth" (North Dartmouth) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Univ of Massachusetts/Lowell" → "University of Massachusetts-Lowell" (Lowell) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Western New England University" → "Western New England University" (Springfield) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Univ of Massachusetts Bo" → "University of Massachusetts-Boston" (Boston) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Worcester Polytechnic Institut" → "Worcester Polytechnic Institute" (Worcester) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Wellesley College" → "Wellesley College" (Wellesley) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Westfield State University" → "Westfield State University" (Westfield) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [ME] "Kennebec Valley CC" → "Kennebec Valley Community College" (Fairfield) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [MA] "Worcester State University" → "Worcester State University" (Worcester) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [ME] "Univ of Maine at Machias" → "University of Maine - Machias" (Machias) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [ME] "Husson University" → "Husson University" (Bangor) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [ME] "Southern Maine CC" → "Southern Maine Community College" (South Portland) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [ME] "Colby College" → "Colby College" (Waterville) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [ME] "Maine Maritime Academy" → "Maine Maritime Academy" (Castine) [score: 200]
+[2026-03-04T00:20:23.711Z] [INFO]    [ME] "College of the Atlantic" → "College of the Atlantic" (Bar Harbor) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [ME] "Thomas College Maine" → "Thomas College" (Waterville) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [ME] "Saint Joseph's College Maine" → "Saint Joseph's College of Maine" (Standish) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [ME] "Univ of Maine Augusta" → "University of Maine at Augusta" (Augusta) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [ME] "Univ of Maine at Orono" → "University of Maine" (Orono) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [ME] "Univ of Southern Maine" → "University of Southern Maine" (Portland) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [ME] "Univ of New England" → "University of New England" (Biddeford) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [ME] "York County CC" → "York County Community College" (Wells) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [ME] "Univof Maine at Fort Ke" → "University of Maine at Fort Kent" (Fort Kent) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [MI] "Northwood University Michigan" → "Northwood University" (Midland) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [MI] "Delta College" → "Delta College" (University Center) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [MI] "Michigan Technological Univers" → "Michigan Technological University" (Houghton) [score: 200]
+[2026-03-04T00:20:23.712Z] [INFO]    [MI] "Wayne County CC" → "Wayne County Community College District" (Detroit) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MI] "Hope College" → "Hope College" (Holland) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MI] "Michigan State University" → "Michigan State University" (East Lansing) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MI] "Univ of Michigan Ann Arb" → "University of Michigan-Ann Arbor" (Ann Arbor) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MI] "Oakland University" → "Oakland University" (Rochester Hills) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MI] "Univ of Detroit Mercy" → "University of Detroit Mercy" (Detroit) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MN] "Saint Paul Coll-Cmty & Tech Co" → "Saint Paul College" (Saint Paul) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MN] "Saint Mary's University Minnes" → "Saint Mary's University of Minnesota" (Winona) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MN] "Century College" → "Century College" (White Bear Lake) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MN] "Anoka-Ramsey CC" → "Anoka-Ramsey Community College" (Coon Rapids) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MN] "Bethel College Minnesota" → "Bethel University" (Saint Paul) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MN] "Concordia University Minnesota" → "Concordia University-Saint Paul" (Saint Paul) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MN] "Minnesota North College" → "Minnesota North College" (Hibbing) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MO] "Metropolitan Community College" → "Metropolitan Community College-Kansas City" (Kansas City) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MO] "Fontbonne University" → "Fontbonne University" (Saint Louis) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MO] "Southeast Missouri State Unive" → "Southeast Missouri State University" (Cape Girardeau) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MO] "Saint Louis University Missour" → "Saint Louis University" (Saint Louis) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MN] "Univ of Minnesota-Duluth" → "University of Minnesota-Duluth" (Duluth) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MO] "Univ of Missouri Columbi" → "University of Missouri-Columbia" (Columbia) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MN] "Univ of Minnesota-Morris" → "University of Minnesota-Morris" (Morris) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MO] "Missouri Univ. Science/Tech" → "Missouri University of Science and Technology" (Rolla) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MO] "Missouri State Univ -Springfie" → "Missouri State University-Springfield" (Springfield) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MO] "Northwest Missouri State Unive" → "Northwest Missouri State University" (Maryville) [score: 200]
+[2026-03-04T00:20:23.713Z] [INFO]    [MN] "Univ of Minnesota-DIS" → "University of Minnesota-Duluth" (Duluth) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MN] "University of Northwestern" → "University of Northwestern-St Paul" (Saint Paul) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MN] "Winona State University" → "Winona State University" (Winona) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MN] "Walden University" → "Walden University" (Minneapolis) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MO] "Univ of Missouri St Loui" → "University of Missouri-St Louis" (Saint Louis) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MO] "Webster University" → "Webster University" (Saint Louis) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MS] "Univ of Mississippi" → "University of Mississippi" (University) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MS] "Mississippi State University" → "Mississippi State University" (Mississippi State) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MS] "Northwest Mississippi CC" → "Northwest Mississippi Community College" (Senatobia) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MS] "Itawamba CC" → "Itawamba Community College" (Fulton) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MS] "Jackson State University" → "Jackson State University" (Jackson) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MT] "Univ of Montana-Missoula" → "The University of Montana" (Missoula) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [MT] "Montana State University Billi" → "Montana State University Billings" (Billings) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Catawba College" → "Catawba College" (Salisbury) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Central Piedmont CC" → "Central Piedmont Community College" (Charlotte) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Davidson College" → "Davidson College" (Davidson) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Asheville-Buncombe Tech CC" → "Asheville-Buncombe Technical Community College" (Asheville) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Brunswick CC" → "Brunswick Community College" (Bolivia) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Campbell University" → "Campbell University" (Buies Creek) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Cape Fear CC" → "Cape Fear Community College" (Wilmington) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Cleveland CC" → "Cleveland Community College" (Shelby) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Appalachian State University" → "Appalachian State University" (Boone) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Coastal Carolina CC" → "Coastal Carolina Community College" (Jacksonville) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [ND] "Univ of North Dakota Grand For" → "University of North Dakota" (Grand Forks) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [ND] "North Dakota St Coll of Scienc" → "North Dakota State College of Science" (Wahpeton) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [ND] "Williston State College" → "Williston State College" (Williston) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Duke University" → "Duke University" (Durham) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Fayetteville Technical CC" → "Fayetteville Technical Community College" (Fayetteville) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "East Carolina University" → "East Carolina University" (Greenville) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Elizabeth City State Universit" → "Elizabeth City State University" (Elizabeth City) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Guilford Technical CC" → "Guilford Technical Community College" (Jamestown) [score: 200]
+[2026-03-04T00:20:23.714Z] [INFO]    [NC] "Forsyth Technical CC" → "Forsyth Technical Community College" (Winston-Salem) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Durham Technical CC" → "Durham Technical Community College" (Durham) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Elon University" → "Elon University" (Elon) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Gardner-Webb University" → "Gardner-Webb University" (Boiling Springs) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Gaston College" → "Gaston College" (Dallas) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "High Point University" → "High Point University" (High Point) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Louisburg College" → "Louisburg College" (Louisburg) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Isothermal CC" → "Isothermal Community College" (Spindale) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Queens University of Charlotte" → "Queens University of Charlotte" (Charlotte) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Meredith College" → "Meredith College" (Raleigh) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "North Carolina Central Univers" → "North Carolina Central University" (Durham) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "North Carolina State Univ Rale" → "North Carolina State University at Raleigh" (Raleigh) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Saint Augustine's College" → "Saint Augustine's University" (Raleigh) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NE] "Univ of Nebraska at Omah" → "University of Nebraska at Omaha" (Omaha) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NE] "Southeast CC Li" → "Southeast Community College Area" (Lincoln) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NE] "Univ of Nebraska at Kearney" → "University of Nebraska at Kearney" (Kearney) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NE] "Univ of Nebraska-Lincoln" → "University of Nebraska-Lincoln" (Lincoln) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NE] "Doane College" → "Doane University" (Crete) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NE] "Southeast Community College Be" → "Southeast Community College Area" (Lincoln) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Sandhills CC" → "Sandhills Community College" (Pinehurst) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Univ of North Carolina Charlot" → "University of North Carolina at Charlotte" (Charlotte) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Univ of North Carolina Pemb" → "University of North Carolina at Pembroke" (Pembroke) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Sampson CC" → "Sampson Community College" (Clinton) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Univ North Carolina Greensboro" → "University of North Carolina at Greensboro" (Greensboro) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Univ North Carolina Chapel Hil" → "University of North Carolina at Chapel Hill" (Chapel Hill) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Univ North Carolina at Ashevil" → "University of North Carolina Asheville" (Asheville) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Univ North Carolina Wilmington" → "University of North Carolina Wilmington" (Wilmington) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Wake Forest University" → "Wake Forest University" (Winston-Salem) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Wake Technical CC" → "Wake Technical Community College" (Raleigh) [score: 200]
+[2026-03-04T00:20:23.715Z] [INFO]    [NC] "Wingate University" → "Wingate University" (Wingate) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NC] "Western Carolina University" → "Western Carolina University" (Cullowhee) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NH] "Great Bay Community College" → "Great Bay Community College" (Portsmouth) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NH] "Manchester Community College" → "Manchester Community College" (Manchester) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NH] "Southern New Hampshire Univ" → "Southern New Hampshire University" (Manchester) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NH] "NHTI Concord's Community Coll" → "NHTI-Concord's Community College" (Concord) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NH] "Dartmouth College" → "Dartmouth College" (Hanover) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NH] "Nashua Community College" → "Nashua Community College" (Nashua) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NH] "Univ of New Hampshire" → "Southern New Hampshire University" (Manchester) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NH] "Saint Anselm College" → "Saint Anselm College" (Manchester) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NH] "Keene State College" → "Keene State College" (Keene) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NH] "Franklin Pierce College" → "Franklin Pierce University" (Rindge) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Caldwell University" → "Caldwell University" (Caldwell) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Berkeley College" → "Berkeley College-Woodland Park" (Woodland Park) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Bloomfield College" → "Bloomfield College of Montclair State University" (Bloomfield) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Atlantic Cape CC" → "Atlantic Cape Community College" (Mays Landing) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Centenary Universtiy" → "Centenary University" (Hackettstown) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "County College of Morris" → "County College of Morris" (Randolph) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Camden County College" → "Camden County College" (Blackwood) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "College of New Jersey" → "Ramapo College of New Jersey" (Mahwah) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Brookdale CC" → "Brookdale Community College" (Lincroft) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Bergen CC" → "Bergen Community College" (Paramus) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NM] "Central New Mexico Community C" → "Central New Mexico Community College" (Albuquerque) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NM] "Santa Fe CC Nm" → "Santa Fe Community College" (Santa Fe) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NM] "Univ of New Mexico" → "New Mexico Highlands University" (Las Vegas) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NM] "New Mexico State Univ Las Cruc" → "New Mexico State University-Alamogordo" (Alamogordo) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Georgian Court University" → "Georgian Court University" (Lakewood) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Drew University" → "Drew University" (Madison) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Kean University" → "Kean University" (Union) [score: 200]
+[2026-03-04T00:20:23.716Z] [INFO]    [NJ] "Essex County College" → "Essex County College" (Newark) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Felician University" → "Felician University" (Lodi) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Monmouth University New Jersey" → "Monmouth University" (West Long Branch) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Fairleigh Dickinson Univ Teane" → "Fairleigh Dickinson University-Metropolitan Campus" (Teaneck) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Hudson County CC" → "Hudson County Community College" (Jersey City) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Mercer County CC" → "Mercer County Community College" (West Windsor) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Middlesex College" → "Middlesex College" (Edison) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "New Jersey Institute of Techno" → "New Jersey Institute of Technology" (Newark) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Montclair State University" → "Montclair State University" (Montclair) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "New Jersey City University" → "New Jersey City University" (Jersey City) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Passaic County CC" → "Passaic County Community College" (Paterson) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Raritan Valley Community Colle" → "Raritan Valley Community College" (Branchburg) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Ocean County College" → "Ocean County College" (Toms River) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Rowan College SJ Cumberland" → "Rowan College of South Jersey-Cumberland Campus" (Vineland) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Rowan College SJ Gloucester C" → "Rowan College of South Jersey-Gloucester Campus" (Sewell) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Rider University" → "Rider University" (Lawrenceville) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NV] "College of Southern Nevada" → "College of Southern Nevada" (Las Vegas) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NV] "Univ of Nevada-Las Vegas" → "University of Nevada-Las Vegas" (Las Vegas) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NV] "Carrington College" → "Carrington College-Reno" (Reno) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NV] "Univ of Nevada-Reno" → "University of Nevada-Reno" (Reno) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Rowan College at Burlington Co" → "Rowan College at Burlington County" (Mount Laurel) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Rowan University" → "Rowan University" (Glassboro) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Rutgers University The State U" → "Rutgers University-New Brunswick" (New Brunswick) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Saint Peter's University" → "Saint Peter's University" (Jersey City) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Seton Hall University" → "Seton Hall University" (South Orange) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Salem CC" → "Salem Community College" (Carneys Point) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Sussex County CC" → "Sussex County Community College" (Newton) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Thomas A Edison State Universi" → "Thomas Edison State University" (Trenton) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Stevens Institute of Technolog" → "Stevens Institute of Technology" (Hoboken) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Stockton University" → "Stockton University" (Galloway) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Warren County CC" → "Warren County Community College" (Washington) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "Union County College" → "UCNJ Union College of Union County New Jersey" (Cranford) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NJ] "William Paterson Univ of New J" → "William Paterson University of New Jersey" (Wayne) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NY] "Baruch College" → "CUNY Bernard M Baruch College" (New York) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NY] "Borough of Manhattan CC" → "CUNY Borough of Manhattan Community College" (New York) [score: 200]
+[2026-03-04T00:20:23.717Z] [INFO]    [NY] "Albany College of Pharmacy" → "Albany College of Pharmacy and Health Sciences" (Albany) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Alfred University" → "Alfred University" (Alfred) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Brooklyn College" → "CUNY Brooklyn College" (Brooklyn) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Bard College" → "Bard College" (Annandale-On-Hudson) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Bronx CC" → "CUNY Bronx Community College" (Bronx) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Adelphi University" → "Adelphi University" (Garden City) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Central State University Ohio" → "Central State University" (Wilberforce) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Kent State University" → "Kent State University at Kent" (Kent) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Bowling Green State University" → "Bowling Green State University-Firelands" (Huron) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "College of Mount St. Joseph OH" → "Mount St. Joseph University" (Cincinnati) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "CUNY Laguardia CC" → "CUNY LaGuardia Community College" (Long Island City) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Cayuga County CC" → "Cayuga County Community College" (Auburn) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "CUNY Lehman College" → "CUNY Lehman College" (Bronx) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Columbus State CC" → "Columbus State Community College" (Columbus) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Cleveland State University" → "Cleveland State University" (Cleveland) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Broome CC" → "SUNY Broome Community College" (Binghamton) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "CUNY New York City ColTechnolo" → "CUNY New York City College of Technology" (Brooklyn) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Davis College" → "Davis College" (Toledo) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Kenyon College" → "Kenyon College" (Gambier) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "CUNY College of Staten Island" → "College of Staten Island CUNY" (Staten Island) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Cuyahoga CC Metropolita" → "Cuyahoga Community College District" (Cleveland) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Eastern Gateway CC" → "Eastern Gateway Community College" (Steubenville) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Case Western Reserve Universit" → "Case Western Reserve University" (Cleveland) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Lakeland CC" → "Lakeland Community College" (Kirtland) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Colgate University" → "Colgate University" (Hamilton) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Miami University Oxford Ohio" → "Miami University-Oxford" (Oxford) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Lorain County CC" → "Lorain County Community College" (Elyria) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Columbia-Greene CC" → "Columbia-Greene Community College" (Hudson) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "College of Saint Rose" → "The College of Saint Rose" (Albany) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Notre Dame College Ohio" → "Notre Dame College" (Cleveland) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Clarkson University" → "Clarkson University" (Potsdam) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Ohio Christian University" → "Ohio Christian University" (Circleville) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Oberlin College" → "Oberlin College" (Oberlin) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Cornell University New York" → "Cornell University" (Ithaca) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Ohio State University" → "Ohio State University-Lima Campus" (Lima) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Ohio University" → "DeVry University-Ohio" (Columbus) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [NY] "Dutchess CC" → "Dutchess Community College" (Poughkeepsie) [score: 200]
+[2026-03-04T00:20:23.718Z] [INFO]    [OH] "Ohio Northern University" → "Ohio Northern University" (Ada) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OH] "Ohio Wesleyan University" → "Ohio Wesleyan University" (Delaware) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Elmira College" → "Elmira College" (Elmira) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OH] "Otterbein University" → "Otterbein University" (Westerville) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Fashion Institute of Technolog" → "Fashion Institute of Technology" (New York) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Farmingdale State College" → "Farmingdale State College" (Farmingdale) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OH] "Tiffin University" → "Tiffin University" (Tiffin) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OH] "Univ of Cincinnati Ohio" → "University of Cincinnati-Main Campus" (Cincinnati) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Fordham University" → "Fordham University" (Bronx) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OH] "Univ of Dayton" → "University of Dayton" (Dayton) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Finger Lakes CC" → "Finger Lakes Community College" (Canandaigua) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Fulton-Montgomery CC" → "Fulton-Montgomery Community College" (Johnstown) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Genesee CC" → "Genesee Community College" (Batavia) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OH] "Univ of Akron" → "Herzing University-Akron" (Akron) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Hamilton College New York" → "Hamilton College" (Clinton) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Herkimer County CC" → "Herkimer County Community College" (Herkimer) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OH] "Xavier University Ohio" → "Xavier University" (Cincinnati) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Hofstra University" → "Hofstra University" (Hempstead) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Hostos CC" → "CUNY Hostos Community College" (Bronx) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Hudson Valley CC" → "Hudson Valley Community College" (Troy) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Hunter College" → "CUNY Hunter College" (New York) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Iona University" → "Iona University" (New Rochelle) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Jefferson CC NY" → "Jefferson Community College" (Watertown) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Ithaca College" → "Ithaca College" (Ithaca) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "John Jay Coll Criminal Justice" → "CUNY John Jay College of Criminal Justice" (New York) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Kingsborough CC" → "CUNY Kingsborough Community College" (Brooklyn) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "LIM College" → "LIM College" (New York) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Lemoyne College" → "Le Moyne College" (Syracuse) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Long Island University" → "Long Island University" (Brookville) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Manhattan College" → "Marymount Manhattan College" (New York) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Marymount Manhattan College" → "Marymount Manhattan College" (New York) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Long lsland Univ. Dual Enrollm" → "Long Island University" (Brookville) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OK] "Univ of Tulsa" → "University of Tulsa" (Tulsa) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OK] "Mid-America Christian Universi" → "Mid-America Christian University" (Oklahoma City) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OK] "Univ of Central Oklahoma" → "University of Central Oklahoma" (Edmond) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OK] "Oklahoma Christian University" → "Oklahoma Christian University" (Edmond) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Marist University" → "Marist University" (Poughkeepsie) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [OK] "Univ of Oklahoma" → "Oklahoma Christian University" (Edmond) [score: 200]
+[2026-03-04T00:20:23.719Z] [INFO]    [NY] "Medgar Evers College" → "CUNY Medgar Evers College" (Brooklyn) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Mohawk Valley CC" → "Mohawk Valley Community College" (Utica) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Molloy University" → "Molloy University" (Rockville Centre) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Monroe CC" → "Monroe Community College" (Rochester) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Mount Saint Mary College NY" → "Mount Saint Mary College" (Newburgh) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Monroe College Bronx New York" → "Monroe Community College" (Rochester) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Nassau CC" → "Nassau Community College" (Garden City) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "New York Institute of Technolo" → "New York Institute of Technology" (Old Westbury) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "New School University" → "The New School" (New York) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "New York University" → "New York University" (New York) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Niagara County CC" → "Niagara County Community College" (Sanborn) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Orange County CC" → "Orange County Community College" (Middletown) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Niagara University" → "Niagara University" (Niagara University) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Onondaga CC" → "Onondaga Community College" (Syracuse) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [OR] "Lewis and Clark College" → "Lewis & Clark College" (Portland) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [OR] "Oregon State University" → "Oregon State University" (Corvallis) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [OR] "Portland CC" → "Portland Community College" (Portland) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [OR] "Clackamas CC" → "Clackamas Community College" (Oregon City) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [OR] "Univ of Oregon" → "University of Oregon" (Eugene) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [OR] "American College of Healthcare" → "American College of Healthcare Sciences" (Portland) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Pace Univ at Pleasantville/Bri" → "Pace University" (New York) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Pace University New York City" → "Pace University" (New York) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Queens College Cuny" → "CUNY Queens College" (Queens) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Pratt Institute" → "Pratt Institute-Main" (Brooklyn) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Queensborough CC" → "CUNY Queensborough Community College" (Bayside) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Rensselaer Polytechnic Institu" → "Rensselaer Polytechnic Institute" (Troy) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Rochester Institute of Technol" → "Rochester Institute of Technology" (Rochester) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Rockland CC" → "Rockland Community College" (Suffern) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "Russell Sage College" → "Russell Sage College" (Troy) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "SUNY Buffalo State" → "SUNY Buffalo State University" (Buffalo) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "SUNY Coll Agric Tech Cobleskil" → "SUNY College of Agriculture and Technology at Cobleskill" (Cobleskill) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "SUNY Binghamton" → "Binghamton University" (Vestal) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "SUNY Coll Technology Delhi" → "SUNY College of Technology at Delhi" (Delhi) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "SUNY College Technology Canton" → "SUNY College of Technology at Canton" (Canton) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [PA] "Albright College" → "Albright College" (Reading) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [PA] "Bucknell University" → "Bucknell University" (Lewisburg) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [PA] "Arcadia University" → "Arcadia University" (Glenside) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [NY] "SUNY College at Geneseo" → "SUNY College at Geneseo" (Geneseo) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [PA] "Bryn Athyn Col of the New Chur" → "Bryn Athyn College of the New Church" (Bryn Athyn) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [PA] "Allegheny College" → "Allegheny College" (Meadville) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [PA] "Bucks County CC" → "Bucks County Community College" (Newtown) [score: 200]
+[2026-03-04T00:20:23.720Z] [INFO]    [PA] "Alvernia University" → "Alvernia University" (Reading) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "SUNY College at Oswego" → "State University of New York at Oswego" (Oswego) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Bryn Mawr College" → "Bryn Mawr College" (Bryn Mawr) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "SUNY College at New Paltz" → "State University of New York at New Paltz" (New Paltz) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "SUNY College at Potsdam" → "SUNY College at Potsdam" (Potsdam) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "CC Allegheny Co" → "Community College of Allegheny County" (Pittsburgh) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "SUNY Polytechnic Institute" → "SUNY Polytechnic Institute" (Utica) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "SUNY at Purchase College" → "SUNY at Purchase College" (Purchase) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Cedar Crest College" → "Cedar Crest College" (Allentown) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "SUNY State Univ at Stony Brook" → "Stony Brook University" (Stony Brook) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Butler County CC" → "Butler County Community College" (Butler) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Cabrini University" → "Cabrini University" (Radnor) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Cairn University" → "Cairn University-Langhorne" (Langhorne) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Carlow University" → "Carlow University" (Pittsburgh) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Chestnut Hill College" → "Chestnut Hill College" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Chatham University" → "Chatham University" (Pittsburgh) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Cheyney University of Penn" → "Cheyney University of Pennsylvania" (Cheyney) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "Saint John's University Jamaic" → "Saint John's University - Staten Island Campus" (Staten Island) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "Saint Joseph's University" → "Saint Joseph's University - Philadelphia" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "Schenectady County CC" → "Schenectady County Community College" (Schenectady) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "School of Visual Arts New York" → "School of Visual Arts" (New York) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Commonwealth Univ. of Penn" → "Commonwealth University of Pennsylvania" (Bloomsburg) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "Siena College New York" → "Siena College" (Loudonville) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "Suffolk County CC Selde" → "Suffolk County Community College" (Selden) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "DeSales University" → "DeSales University" (Center Valley) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Delaware Valley University" → "Delaware Valley University" (Doylestown) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Community College Beaver Count" → "Community College of Beaver County" (Monaca) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "Skidmore College" → "Skidmore College" (Saratoga Springs) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Community College of Philadelp" → "Community College of Philadelphia" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Delaware County CC" → "Delaware County Community College" (Media) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "Sullivan County CC" → "Sullivan County Community College" (Loch Sheldrake) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Drexel University" → "Drexel University" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Dickinson College" → "Dickinson College" (Carlisle) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Duquesne University" → "Duquesne University" (Pittsburgh) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "Syracuse University" → "Syracuse University" (Syracuse) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "Tompkins-Cortland CC" → "Tompkins Cortland Community College" (Dryden) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "Ulster County CC" → "Ulster County Community College" (Stone Ridge) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "East Stroudsburg Univ of Penn" → "East Stroudsburg University of Pennsylvania" (East Stroudsburg) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [PA] "Eastern University" → "Eastern University" (Saint Davids) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "Union College New York" → "Union College" (Schenectady) [score: 200]
+[2026-03-04T00:20:23.721Z] [INFO]    [NY] "United States Military Academy" → "United States Military Academy" (West  Point) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [NY] "Univ of Rochester" → "University of Rochester" (Rochester) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [NY] "University at Buffalo (SUNY)" → "University at Buffalo" (Buffalo) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Franklin and Marshall College" → "Franklin and Marshall College" (Lancaster) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Geneva College" → "Geneva College" (Beaver Falls) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Gettysburg College" → "Gettysburg College" (Gettysburg) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [NY] "Vassar College" → "Vassar College" (Poughkeepsie) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Elizabethtown College" → "Elizabethtown College" (Elizabethtown) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Gratz College" → "Gratz College" (Melrose Park) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Grove City College" → "Grove City College" (Grove City) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Gwynedd-Mercy University" → "Gwynedd Mercy University" (Gwynedd Valley) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [NY] "Westchester CC" → "SUNY Westchester Community College" (Valhalla) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [NY] "Wagner College" → "Wagner College" (Staten Island) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [NY] "Webb Institute" → "Webb Institute" (Glen Cove) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [NY] "Yeshiva University New York" → "Yeshiva University" (New York) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Harrisburg Area CC" → "Harrisburg Area Community College" (Harrisburg) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Harcum College" → "Harcum College" (Bryn Mawr) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Harrisburg Univer Sci & Tech" → "Harrisburg University of Science and Technology" (Harrisburg) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [NY] "York College New York" → "DeVry College of New York" (New York) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Haverford College" → "Haverford College" (Haverford) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Holy Family University" → "Holy Family University" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Immaculata University" → "Immaculata University" (Immaculata) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Indiana University of Penn" → "Indiana University of Pennsylvania-Main Campus" (Indiana) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Juniata College" → "Juniata College" (Huntingdon) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Keystone College" → "Keystone College" (La Plume) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "King's College" → "King's College" (Wilkes-Barre) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "La Roche University" → "La Roche University" (Pittsburgh) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Kutztown University of Penn" → "Kutztown University of Pennsylvania" (Kutztown) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "La Salle University" → "La Salle University" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Lackawanna College" → "Lackawanna College" (Scranton) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Lafayette College" → "Lafayette College" (Easton) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Lebanon Valley College" → "Lebanon Valley College" (Annville) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Lancaster Bible College" → "Lancaster Bible College" (Lancaster) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Lehigh Carbon CC" → "Lehigh Carbon Community College" (Schnecksville) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Lehigh University" → "Lehigh University" (Bethlehem) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Lincoln University" → "Lincoln University" (Lincoln University) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Luzerne County CC" → "Luzerne County Community College" (Nanticoke) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Lycoming College" → "Lycoming College" (Williamsport) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Manor College" → "Manor College" (Jenkintown) [score: 200]
+[2026-03-04T00:20:23.722Z] [INFO]    [PA] "Millersville University of Pen" → "Millersville University of Pennsylvania" (Millersville) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Marywood University" → "Marywood University" (Scranton) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Messiah College" → "Messiah University" (Mechanicsburg) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Mercyhurst University" → "Mercyhurst University" (Erie) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Misericordia University" → "Misericordia University" (Dallas) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Moore College of Art and Desig" → "Moore College of Art and Design" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Montgomery County CC" → "Montgomery County Community College" (Blue Bell) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Moravian University" → "Moravian University" (Bethlehem) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Muhlenberg College" → "Muhlenberg College" (Allentown) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Neumann University" → "Neumann University" (Aston) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Penn State World Campus" → "Pennsylvania State University-World Campus" (University Park) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [RI] "Providence College" → "Providence College" (Providence) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [RI] "CC of Rhode Isl" → "Community College of Rhode Island" (Warwick) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [RI] "Rhode Island College" → "Rhode Island College" (Providence) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [RI] "Univ of Rhode Island" → "University of Rhode Island" (Kingston) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [RI] "Johnson and Wales University R" → "Johnson & Wales University-Providence" (Providence) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Penns Highland Community C" → "Pennsylvania Highlands Community College" (Johnstown) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Pennsylvania Coll of Art/Desig" → "Pennsylvania College of Art and Design" (Lancaster) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [RI] "Bryant University" → "Bryant University" (Smithfield) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [RI] "Roger Williams University" → "Roger Williams University" (Bristol) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Northampton County Area CC" → "Northampton County Area Community College" (Bethlehem) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Pennsylvania College Technolog" → "Pennsylvania College of Technology" (Williamsport) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [RI] "Salve Regina University" → "Salve Regina University" (Newport) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Pennsylvania Highland Communit" → "Pennsylvania Highlands Community College" (Johnstown) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Philadelphia University" → "Saint Joseph's University - Philadelphia" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Pennsylvania State University" → "Pennsylvania State University-Penn State Harrisburg" (Middletown) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Point Park University" → "Point Park University" (Pittsburgh) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Reading Area CC" → "Reading Area Community College" (Reading) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Robert Morris University" → "Robert Morris University" (Moon Township) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Saint Francis University" → "Saint Francis University" (Loretto) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Rosemont College" → "Rosemont College" (Rosemont) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Saint Vincent College and Semi" → "Saint Vincent College" (Latrobe) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Univ of Pittsburgh" → "University of Pittsburgh-Pittsburgh Campus" (Pittsburgh) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Susquehanna University" → "Susquehanna University" (Selinsgrove) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [SC] "Francis Marion University" → "Francis Marion University" (Florence) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [SC] "Coastal Carolina University" → "Coastal Carolina University" (Conway) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [SC] "Midlands Technical College" → "Midlands Technical College" (West Columbia) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [SC] "Horry-Georgetown Technical Col" → "Horry-Georgetown Technical College" (Conway) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [SC] "College of Charleston" → "College of Charleston" (Charleston) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Thomas Jefferson University" → "Thomas Jefferson University" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Univ of Pittsburgh Johnstow" → "University of Pittsburgh-Johnstown" (Johnstown) [score: 200]
+[2026-03-04T00:20:23.723Z] [INFO]    [PA] "Univ of Pennsylvania" → "University of Pennsylvania" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Temple University" → "Temple University" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "Tri-County Technical College" → "Tri-County Technical College" (Pendleton) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Thaddeus Stevens Coll of Tech" → "Thaddeus Stevens College of Technology" (Lancaster) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "Greenville Technical College" → "Greenville Technical College" (Greenville) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "Clemson University" → "Clemson University" (Clemson) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "Presbyterian College" → "Presbyterian College" (Clinton) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "Furman University" → "Furman University" (Greenville) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "Univ South Carolina Upstate" → "University of South Carolina-Upstate" (Spartanburg) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Univ of Scranton" → "University of Scranton" (Scranton) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Univ of Pittsburgh Bradf" → "University of Pittsburgh-Bradford" (Bradford) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Univ of the Arts" → "University of the Arts" (Philadelphia) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "Technical College Lowcountry" → "Technical College of the Lowcountry" (Beaufort) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "Trident Technical College Nort" → "Trident Technical College" (Charleston) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Ursinus College" → "Ursinus College" (Collegeville) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "Univ of South Carolina" → "University of South Carolina Aiken" (Aiken) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Valley Forge Military College" → "Valley Forge Military College" (Wayne) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Villanova University" → "Villanova University" (Villanova) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Washington and Jefferson Colle" → "Washington & Jefferson College" (Washington) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "Winthrop University" → "Winthrop University" (Rock Hill) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "York Technical College" → "York Technical College" (Rock Hill) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "West Chester State College" → "West Chester University of Pennsylvania" (West Chester) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SC] "Wofford College" → "Wofford College" (Spartanburg) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Widener University" → "Widener University" (Chester) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "West Chester University of Pen" → "West Chester University of Pennsylvania" (West Chester) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Wilkes University" → "Wilkes University" (Wilkes-Barre) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Westmoreland County CC" → "Westmoreland County Community College" (Youngwood) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "Wilson College" → "Wilson College" (Chambersburg) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [PA] "York College of Pennsylvania" → "York College of Pennsylvania" (York) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [SD] "South Dakota State University" → "South Dakota State University" (Brookings) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [TN] "Rhodes College Tennessee" → "Rhodes College" (Memphis) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [TN] "Austin Peay State University" → "Austin Peay State University" (Clarksville) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [TN] "Belmont University" → "Belmont University" (Nashville) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [TN] "Univ of Memphis" → "University of Memphis" (Memphis) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [TN] "Columbia State CC" → "Columbia State Community College" (Columbia) [score: 200]
+[2026-03-04T00:20:23.724Z] [INFO]    [TN] "Middle Tennessee State Univers" → "Middle Tennessee State University" (Murfreesboro) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TN] "Univ of Tennessee Knoxvi" → "The University of Tennessee-Knoxville" (Knoxville) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TN] "Tennessee State University" → "Tennessee State University" (Nashville) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TN] "Nashville State CC" → "Nashville State Community College" (Nashville) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TN] "Vanderbilt University" → "Vanderbilt University" (Nashville) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TN] "Volunteer State CC" → "Volunteer State Community College" (Gallatin) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TN] "Walters State CC" → "Walters State Community College" (Morristown) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Austin College" → "Austin College" (Sherman) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Central Texas College" → "Central Texas College" (Killeen) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Clarendon College" → "Clarendon College" (Clarendon) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Austin CC Texas" → "The University of Texas at Austin" (Austin) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Dallas College" → "Dallas College" (Dallas) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Frank Phillips College" → "Frank Phillips College" (Borger) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Collin County CC" → "Collin County Community College District" (McKinney) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Baylor University" → "Baylor University" (Waco) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Houston CC" → "Houston Community College" (Houston) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Angelo State University" → "Angelo State University" (San Angelo) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Jacksonville College" → "Jacksonville College-Main Campus" (Jacksonville) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Lone Star College System" → "Lone Star College System" (The Woodlands) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Letourneau University" → "LeTourneau University" (Longview) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Odessa College" → "Odessa College" (Odessa) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Northwest Vista College" → "Northwest Vista College" (San Antonio) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [UT] "Utah State University" → "Utah State University" (Logan) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "North Central Texas College" → "North Central Texas College" (Gainesville) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "McMurry University" → "McMurry University" (Abilene) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "McLennan CC" → "McLennan Community College" (Waco) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [TX] "Northeast Lakeview College" → "Northeast Lakeview College" (Universal City) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [UT] "Univ of Utah" → "University of Utah" (Salt Lake City) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [UT] "Brigham Young University Utah" → "Brigham Young University" (Provo) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [UT] "Snow College" → "Snow College" (Ephraim) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [UT] "Salt Lake CC" → "Salt Lake Community College" (Salt Lake City) [score: 200]
+[2026-03-04T00:20:23.725Z] [INFO]    [UT] "Utah Valley University" → "Utah Valley University" (Orem) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [UT] "Weber State University" → "Weber State University" (Ogden) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Palo Alto College" → "Palo Alto College" (San Antonio) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Saint Edward's University" → "Saint Edward's University" (Austin) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "San Antonio College" → "San Antonio College" (San Antonio) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "San Jacinto College-Central Ca" → "San Jacinto Community College" (Pasadena) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "San Jacinto College-South Camp" → "San Jacinto College-South Campus" (Houston) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Tarrant County College Trinity" → "Tarrant County College District" (Fort Worth) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Texas A & M Univ College Stati" → "Texas A&M University-College Station" (College Station) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Southern Methodist University" → "Southern Methodist University" (Dallas) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Texas State University-San Mar" → "Texas State University" (San Marcos) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Texas Tech University" → "Texas Tech University" (Lubbock) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Univ of Houston-Main Cam" → "University of Houston" (Houston) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Univ of Texas at Arlingt" → "The University of Texas at Arlington" (Arlington) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Univ of Saint Thomas Tex" → "University of St Thomas" (Houston) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Texas Southern University" → "Texas Southern University" (Houston) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Victoria College" → "Victoria College" (Victoria) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Univ of Texas-San Antoni" → "The University of Texas at San Antonio" (San Antonio) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Univ of Texas at Austin" → "The University of Texas at Austin" (Austin) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "University of North Texas" → "University of North Texas" (Denton) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Bridgewater College" → "Bridgewater College" (Bridgewater) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "J Sargent Reynolds CC" → "J Sargeant Reynolds Community College" (Richmond) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Germanna CC" → "Germanna Community College" (Locust Grove) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Hampton University" → "Hampton University" (Hampton) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Christopher Newport University" → "Christopher Newport University" (Newport News) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "George Mason University" → "George Mason University" (Fairfax) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Central Virginia CC" → "Central Virginia Community College" (Lynchburg) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Blue Ridge CC V" → "Blue Ridge Community College" (Weyers Cave) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Brightpoint Community College" → "Brightpoint Community College" (Chester) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Western Texas College" → "Western Texas College" (Snyder) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [TX] "Weatherford College" → "Weatherford College" (Weatherford) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Liberty University" → "Liberty University" (Lynchburg) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "James Madison University" → "James Madison University" (Harrisonburg) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Laurel Ridge Community College" → "Laurel Ridge Community College" (Middletown) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Longwood University" → "Longwood University" (Farmville) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Mary Baldwin College" → "Mary Baldwin University" (Staunton) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Marymount University Virginia" → "Marymount University" (Arlington) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Norfolk State University" → "Norfolk State University" (Norfolk) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Northern Virginia CC Ann" → "Northern Virginia Community College" (Annandale) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Old Dominion University" → "Old Dominion University" (Norfolk) [score: 200]
+[2026-03-04T00:20:23.726Z] [INFO]    [VA] "Piedmont Virginia CC" → "Piedmont Virginia Community College" (Charlottesville) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Randolph-Macon College" → "Randolph-Macon College" (Ashland) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Randolph College" → "Randolph College" (Lynchburg) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Regent University" → "Regent University" (Virginia Beach) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Richard Bland College" → "Richard Bland College" (South Prince George) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Rappahannock CC" → "Rappahannock Community College" (Glenns) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Southern Virginia University" → "Southern Virginia University" (Buena Vista) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Southside Virginia CC" → "Southside Virginia Community College" (Alberta) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Shenandoah University" → "Shenandoah University" (Winchester) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Sweet Briar College" → "Sweet Briar College" (Sweet Briar) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Southwest Virginia CC" → "Southwest Virginia Community College" (Cedar Bluff) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VT] "Community College Of Vermont" → "Community College of Vermont" (Montpelier) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VT] "Landmark College" → "Landmark College" (Putney) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VT] "Norwich University Vermont" → "Norwich University" (Northfield) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VT] "Saint Michael's College" → "Saint Michael's College" (Colchester) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VT] "Middlebury College" → "Middlebury College" (Middlebury) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VT] "Univ of Vermont" → "University of Vermont" (Burlington) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Tidewater CC" → "Tidewater Community College" (Norfolk) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Univ of Mary Washington" → "University of Mary Washington" (Fredericksburg) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Univ of Richmond" → "University of Richmond" (University of Richmond) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Univ of Virginia" → "DeVry University-Virginia" (Arlington) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Virginia Commonwealth Univ" → "Virginia Commonwealth University" (Richmond) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Virginia Military Institute" → "Virginia Military Institute" (Lexington) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Virginia Peninsula Community C" → "Virginia Peninsula Community College" (Hampton) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "University of Lynchburg" → "University of Lynchburg" (Lynchburg) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Virginia Polytechnic Institu" → "Virginia Polytechnic Institute and State University" (Blacksburg) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Virginia Wesleyan University" → "Virginia Wesleyan University" (Virginia Beach) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Washington and Lee University" → "Washington and Lee University" (Lexington) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [VA] "Virginia State University" → "Virginia State University" (Petersburg) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Gonzaga University" → "Gonzaga University" (Spokane) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Seattle Central CC" → "Seattle Central College" (Seattle) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Clark College" → "Clark College" (Vancouver) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Olympic College" → "Olympic College" (Bremerton) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Lake Washington Technical Coll" → "Lake Washington Institute of Technology" (Kirkland) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Green River College" → "Green River College" (Auburn) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "North Seattle College" → "North Seattle College" (Seattle) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Eastern Washington University" → "Eastern Washington University" (Cheney) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Bellevue College" → "Bellevue College" (Bellevue) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Seattle University" → "Seattle University" (Seattle) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Shoreline CC" → "Shoreline Community College" (Shoreline) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Western Washington University" → "Western Washington University" (Bellingham) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "Skagit Valley College" → "Skagit Valley College" (Mount Vernon) [score: 200]
+[2026-03-04T00:20:23.727Z] [INFO]    [WA] "South Puget Sound CC" → "South Puget Sound Community College" (Olympia) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WA] "Spokane CC" → "Spokane Community College" (Spokane) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WA] "Washington State University" → "Washington State University" (Pullman) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Univ of Wisconsin-Eau Claire" → "University of Wisconsin-Eau Claire" (Eau Claire) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WA] "Univ of Washington" → "Western Washington University" (Bellingham) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Univ of Wisconsin-Green Bay" → "University of Wisconsin-Green Bay" (Green Bay) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Univ of Wisconsin-Madiso" → "University of Wisconsin-Madison" (Madison) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Madison Area Technical College" → "Madison Area Technical College" (Madison) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Marquette University" → "Marquette University" (Milwaukee) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Univ of Wisconsin-Lacrosse" → "University of Wisconsin-La Crosse" (La Crosse) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Milwaukee School of Engineerin" → "Milwaukee School of Engineering" (Milwaukee) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Southwest Wisconsin Technical" → "Southwest Wisconsin Technical College" (Fennimore) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Univ of Wisconsin-Milwau" → "University of Wisconsin-Milwaukee" (Milwaukee) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Univ of Wisconsin-Oshkos" → "University of Wisconsin-Oshkosh" (Oshkosh) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Univ of Wisconsin-Stout" → "University of Wisconsin-Stout" (Menomonie) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WI] "Univ of Wisconsin-Superior" → "University of Wisconsin-Superior" (Superior) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WV] "West Virginia Univ Inst of Tec" → "West Virginia University Institute of Technology" (Beckley) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WV] "Bethany College" → "Bethany College" (Bethany) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WV] "Potomac State Coll West Vir Un" → "Potomac State College of West Virginia University" (Keyser) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WV] "Univ of Charleston" → "University of Charleston" (Charleston) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WV] "West Virginia University" → "West Virginia University" (Morgantown) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WV] "Marshall University" → "Marshall University" (Huntington) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WV] "West Liberty University" → "West Liberty University" (West Liberty) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WV] "Fairmont State University" → "Fairmont State University" (Fairmont) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WV] "American Public University" → "American Public University System" (Charles Town) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WV] "Shepherd University" → "Shepherd University" (Shepherdstown) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WV] "West Virginia Wesleyan College" → "West Virginia Wesleyan College" (Buckhannon) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WY] "Univ of Wyoming" → "University of Wyoming" (Laramie) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WY] "Sheridan College" → "Northern Wyoming Community College District" (Sheridan) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO]    [WY] "Northwest College" → "Northwest College" (Powell) [score: 200]
+[2026-03-04T00:20:23.728Z] [INFO] 
+--- ALIASES ADDED ---
+[2026-03-04T00:20:23.728Z] [INFO]    "Oakwood College" → school 2d1103d5-8e54-44d7-98a7-9ecfb9a693fa
+[2026-03-04T00:20:23.728Z] [INFO]    "Southern Union State CC" → school 0760f61e-71c6-4dfe-9d88-61cd23f4d966
+[2026-03-04T00:20:23.728Z] [INFO]    "Snead State CC" → school c610fe15-5323-4f66-9bea-36fd5e08fca8
+[2026-03-04T00:20:23.728Z] [INFO]    "Troy State University Troy" → school f2b6c7d6-b7b0-4bdc-851c-09fafe848d90
+[2026-03-04T00:20:23.728Z] [INFO]    "Univ of Arkansas Arkansa" → school 3cb31c68-3665-4300-bccd-a82ad8b4603b
+[2026-03-04T00:20:23.728Z] [INFO]    "Northwest Arkansas CC" → school 99f5308f-0ccb-4722-b677-048a1d7758ff
+[2026-03-04T00:20:23.728Z] [INFO]    "Harding University Arkansas" → school e45e7c35-78e9-47dd-8f41-1acac49c6e66
+[2026-03-04T00:20:23.728Z] [INFO]    "Bishop State CC" → school 87a18f95-0dff-425d-979f-64087ed1824e
+[2026-03-04T00:20:23.728Z] [INFO]    "Embry-Riddle Aero Univ Arizona" → school 3e5e4cc1-84e8-40ff-b58b-aef21740b257
+[2026-03-04T00:20:23.728Z] [INFO]    "Arizona State University" → school c25da3b3-f4b1-4033-a9d7-25518a1b4e0b
+[2026-03-04T00:20:23.728Z] [INFO]    "Calif State Polytechnic Univ P" → school f9c38bd0-209b-494d-85b8-a6a51204adf5
+[2026-03-04T00:20:23.728Z] [INFO]    "California State Univ Long Bea" → school 6433c60b-0a8f-44f0-80ff-26705ba2f4b3
+[2026-03-04T00:20:23.729Z] [INFO]    "Cochise College" → school fdfadc02-f787-4626-bf1d-32c9018d90ce
+[2026-03-04T00:20:23.729Z] [INFO]    "Glendale CC Ari" → school 269d8624-e9b1-404a-8ac5-0be1619b2064
+[2026-03-04T00:20:23.729Z] [INFO]    "Mesa CC" → school d66f8c1d-a3b0-4774-a367-0a6f5af397cd
+[2026-03-04T00:20:23.729Z] [INFO]    "California State Univ Sacramen" → school 8f7fcf4b-c952-4d28-bafa-1fdb0ced2dcd
+[2026-03-04T00:20:23.729Z] [INFO]    "California Polytechnic State U" → school 112fe45b-e4ba-4fe1-ab4b-4f1a7f648fc9
+[2026-03-04T00:20:23.729Z] [INFO]    "California State Univ Northrid" → school c3a04215-f887-4716-b8c7-fa4378cc4494
+[2026-03-04T00:20:23.729Z] [INFO]    "Estrella Mountain CC" → school 37d27eac-0b5c-4076-af2a-3071470af2fb
+[2026-03-04T00:20:23.729Z] [INFO]    "Chandler-Gilbert CC" → school f6b55736-eb5f-48a5-9374-c1be01f09edc
+[2026-03-04T00:20:23.729Z] [INFO]    "Pima CC" → school c8332c73-f202-43ae-b4bb-c33f085bcd6c
+[2026-03-04T00:20:23.729Z] [INFO]    "Chabot College California" → school 718bc528-d878-426e-b23c-543babab1af3
+[2026-03-04T00:20:23.729Z] [INFO]    "California State Univ San Bern" → school 7c4fe6a1-641c-4f5c-845d-521cdbe8bf27
+[2026-03-04T00:20:23.729Z] [INFO]    "Rio Salado CC" → school cc6677e4-a50e-4389-8642-94b9bea65183
+[2026-03-04T00:20:23.729Z] [INFO]    "Chaffey College California" → school d361f0d6-5dea-4355-b81a-c1eb368ff7a1
+[2026-03-04T00:20:23.729Z] [INFO]    "Scottsdale CC" → school f9d79356-0a4d-4021-905a-5166fe665c15
+[2026-03-04T00:20:23.729Z] [INFO]    "Univ of Arizona" → school 352211c9-3dd9-44b5-991d-dedb0d5ff6f4
+[2026-03-04T00:20:23.729Z] [INFO]    "Univ of Phoenix" → school 8ffb4b37-d564-49ff-b00a-5e69aaa9f63d
+[2026-03-04T00:20:23.729Z] [INFO]    "Coastline CC" → school b9b7b365-9d02-48fc-a904-97862ccdf6f8
+[2026-03-04T00:20:23.729Z] [INFO]    "Cuyamaca College California" → school 0c71b0b3-8853-4b90-8f92-09c2c4cead41
+[2026-03-04T00:20:23.729Z] [INFO]    "Deanza College" → school a04bec5f-f837-4044-8532-35101f86195a
+[2026-03-04T00:20:23.729Z] [INFO]    "Fashion Inst Design Merchandis" → school b5adabbe-af68-492e-aa9c-096d778ea7c0
+[2026-03-04T00:20:23.729Z] [INFO]    "Glendale CC Cal" → school ad611ddd-f133-4bfb-9914-5054dcafba5e
+[2026-03-04T00:20:23.729Z] [INFO]    "Colorado Mountain Coll Glenwoo" → school 17e883f8-0408-4038-aa93-398d80d8ac55
+[2026-03-04T00:20:23.729Z] [INFO]    "Arapahoe CC" → school dcc584ff-6d13-408b-bcae-b07bfcd95cba
+[2026-03-04T00:20:23.729Z] [INFO]    "Colorado State University-Pueb" → school dfa488c2-6231-43d2-bcdf-027fd387fd0b
+[2026-03-04T00:20:23.729Z] [INFO]    "United States Air Force Academ" → school fdd2dab8-c60f-48e7-89ef-c5475f91995e
+[2026-03-04T00:20:23.729Z] [INFO]    "Mira Costa College" → school 31d92d54-c762-47a5-a5e2-29246f8aaac3
+[2026-03-04T00:20:23.729Z] [INFO]    "National University California" → school c381786d-4648-4875-8364-1c64fb3b08f9
+[2026-03-04T00:20:23.729Z] [INFO]    "Front Range CC" → school 116a476e-5dab-4b0c-8cae-52835a30d31f
+[2026-03-04T00:20:23.729Z] [INFO]    "Metropolitan State Univ Denver" → school d5d8944c-7a91-4543-a039-d87186f856aa
+[2026-03-04T00:20:23.729Z] [INFO]    "Colorado State University" → school 3af47752-2d25-4bbb-9c77-4aeb1dd06cd4
+[2026-03-04T00:20:23.729Z] [INFO]    "Univ Denver" → school e3d65d48-8d8d-4479-8c27-9a3101a437d4
+[2026-03-04T00:20:23.729Z] [INFO]    "Univ of Colorado Boulder" → school 93551ca7-1524-43f5-98d9-edc6951676c6
+[2026-03-04T00:20:23.729Z] [INFO]    "Univ of Colorado at Colorado S" → school 72f1cea5-84b9-4791-98e0-3a2626f5fc6c
+[2026-03-04T00:20:23.729Z] [INFO]    "Riverside CC" → school f48099eb-0905-4bc1-94da-dea43f5a480c
+[2026-03-04T00:20:23.729Z] [INFO]    "Solano CC" → school 7afd764a-432b-4b7d-9b6f-05ed97937a9d
+[2026-03-04T00:20:23.730Z] [INFO]    "So. CA Univ of Health Sciences" → school fd90dad1-7d51-4682-8be4-91ecc14a381a
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ Of Laverne" → school a94f676a-4184-4f59-833b-cf7cf69aa5df
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ San Francisco" → school 9bf9a333-4bb1-43e6-a515-e59a799b051d
+[2026-03-04T00:20:23.730Z] [INFO]    "Connecticut State Community Co" → school 9eb30516-879a-4d0e-81d1-c561a0841eda
+[2026-03-04T00:20:23.730Z] [INFO]    "Central Connecticut State Univ" → school 57a25d0d-62ce-4516-a4e0-cceb462210de
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of Calif Berkeley" → school f864230a-848a-4f0b-b6b5-1d91d31172eb
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of Calif Irvin" → school aef83bcd-6a4b-4ea5-bbef-c081e36d12b9
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of Calif Riverside" → school 7f12ce43-7be9-4bd2-af76-0aed23c7c50f
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of Calif Santa Barb" → school 6c58832f-e9b5-4ce0-978d-ac709aa9adac
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of Calif San Diego" → school 05bde9fb-8e88-4f28-9c91-f5cbc45b47a9
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of San Diego" → school 36163428-bbaa-4063-b36a-4328770cd1a3
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of the Pacific" → school 905e6d5a-dc13-4be5-825d-edcb168dc287
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of Southern Califor" → school 789b5740-5a2e-4c86-aa7e-5b51d7b76b24
+[2026-03-04T00:20:23.730Z] [INFO]    "University of Massachusetts Gl" → school c5110e81-1635-4826-b21b-cf740f4eff76
+[2026-03-04T00:20:23.730Z] [INFO]    "Southern Connecticut State Uni" → school 0c05a7c0-17e9-4671-8fc0-55c22e7ac387
+[2026-03-04T00:20:23.730Z] [INFO]    "Trinity College Connecticut" → school 7b1d1797-aaeb-4978-9280-d5ef0fc9255b
+[2026-03-04T00:20:23.730Z] [INFO]    "United States Coast Guard Acad" → school 5c22acdd-ad20-46b0-bde6-9a61ce641744
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of Hartford" → school fd5547a1-4dd0-40a7-95e8-b7ec7222f760
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of Connecticut" → school 43a0606f-e4ad-45e1-b599-c0c3c9d6a370
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of Bridgeport" → school 4602f8ab-c066-423a-a8d9-999129166210
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of New Haven" → school 8cce6cde-4644-44c1-801e-71554c8eb655
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ of New Haven-CEA Other" → school a66a9b7d-5b7f-4f4d-bf5f-f153cfd6170b
+[2026-03-04T00:20:23.730Z] [INFO]    "Western Connecticut State Univ" → school 28682e34-5eef-4cfc-9dc8-891081888655
+[2026-03-04T00:20:23.730Z] [INFO]    "Strayer University" → school 04d52677-2e15-41fc-b707-f3f32668e2d5
+[2026-03-04T00:20:23.730Z] [INFO]    "Univ  District of Columbia" → school d0e456b9-9782-4e76-8688-389deded2dfe
+[2026-03-04T00:20:23.730Z] [INFO]    "American University DE in DC" → school 8cd2a1d9-c989-4fce-8a39-2cabff5f8533
+[2026-03-04T00:20:23.730Z] [INFO]    "Catholic University of America" → school e5f5388a-7393-4e98-8d5f-0cb8e0e76350
+[2026-03-04T00:20:23.730Z] [INFO]    "Delaware College Art and Desig" → school 6fc081ee-e95c-4181-9782-eb7f3b3152a5
+[2026-03-04T00:20:23.730Z] [INFO]    "Delaware Technical/CC" → school 1a8a1563-1aca-4e66-b662-8de5ea4df431
+[2026-03-04T00:20:23.730Z] [INFO]    "Broward College-Ft. Lauderdale" → school c64111cf-58b0-4382-96ad-699023a97ca9
+[2026-03-04T00:20:23.730Z] [INFO]    "Embry-Riddle Aero Uni Worldwid" → school 3863703f-aa0f-403a-ab45-995d5257e1c2
+[2026-03-04T00:20:23.730Z] [INFO]    "Embry-Riddle Aero Univ Florida" → school 20e84096-69cc-4d16-b880-e7d6aea08e88
+[2026-03-04T00:20:23.730Z] [INFO]    "Bethune-Cookman College" → school 6b1c77ff-d8cd-4d24-8cf3-561fede9c345
+[2026-03-04T00:20:23.730Z] [INFO]    "Hillsborough CC" → school aab420aa-936b-4029-a0ef-3ee55b1ba987
+[2026-03-04T00:20:23.730Z] [INFO]    "Florida Southwestern State Col" → school 7ff17a26-dc25-4b82-ab92-49695a037f46
+[2026-03-04T00:20:23.730Z] [INFO]    "Florida Institute of Technolog" → school cbc6e554-350a-4f2c-ac4b-204c28b0eda1
+[2026-03-04T00:20:23.730Z] [INFO]    "Georgia Institute Technology" → school f48f4255-ce95-4a56-ab7b-c21bce2a095b
+[2026-03-04T00:20:23.730Z] [INFO]    "Florida International Universi" → school 1200fd75-6d66-4a3c-9d50-767f641ecfb6
+[2026-03-04T00:20:23.730Z] [INFO]    "Coastal PInes Technical Clg" → school 9cd7b3cc-a41c-4474-aec8-5eb9f24cf8ee
+[2026-03-04T00:20:23.731Z] [INFO]    "Georgia College & State Univer" → school a0eed04a-4833-4d36-bd7c-2c14ceb069ed
+[2026-03-04T00:20:23.731Z] [INFO]    "Clayton State University" → school 718e33c4-f712-4e42-b6ae-5cb72afe41d5
+[2026-03-04T00:20:23.731Z] [INFO]    "Atlanta Metropolitan College" → school 776cf275-698c-4e77-a60b-985cead4c54e
+[2026-03-04T00:20:23.731Z] [INFO]    "Georgia Perimeter College" → school 57c6e3d7-cbcf-4ea6-b59c-a82597345224
+[2026-03-04T00:20:23.731Z] [INFO]    "Darton College" → school 2e3e4461-c921-4b1c-a0cc-a230bd958df0
+[2026-03-04T00:20:23.731Z] [INFO]    "Miami-Dade College-Miami" → school db47938e-43fa-4374-8a96-51c178644da6
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Georgia Athens" → school 52cefe07-7623-4129-8e69-5fb06beec2f3
+[2026-03-04T00:20:23.731Z] [INFO]    "Northwest Florida State Colleg" → school 5122f399-9da3-4224-8a89-2c52c9adcf99
+[2026-03-04T00:20:23.731Z] [INFO]    "Savannah College Art & Design" → school 54d276f4-652c-4551-8920-ca7629f6f50f
+[2026-03-04T00:20:23.731Z] [INFO]    "Ringling School of Art & Desig" → school 9d68c969-d3b8-4c57-b02e-a92bf691fa12
+[2026-03-04T00:20:23.731Z] [INFO]    "Rollins College Winter Park Ca" → school eb7fcbac-9588-406f-b1d0-b88f442c84f6
+[2026-03-04T00:20:23.731Z] [INFO]    "Saint Petersburg College" → school 8ff4df88-6182-4df7-9b00-f4fbc09810ae
+[2026-03-04T00:20:23.731Z] [INFO]    "State College Fl-Sarasota-Mana" → school 6ce92fd4-15eb-4088-9afc-e3088268ba0d
+[2026-03-04T00:20:23.731Z] [INFO]    "Tallahassee CC" → school 9922047b-aacf-4252-9656-ec45d48bb103
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Central Florida" → school 2bb2d39c-5f9f-4ed5-914d-b718fc80ef8d
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Florida" → school 8eb71dba-edbd-42e7-917e-e17fc2891b7c
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Miami" → school 2b7a54ae-3b2e-46e9-b091-508ff92ff527
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Florida" → school 8eb71dba-edbd-42e7-917e-e17fc2891b7c
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Hawaii at Manoa" → school d26de03f-d8c4-477d-bc37-4dfefdb6d5f7
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of South Florida" → school ee48db9d-f69f-4ce6-8c80-7db57e9cf67e
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Tampa" → school 17f9f9ca-f6b0-496e-9fb3-10184df8285f
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Hawaii West Oahu" → school 4385f68d-ce97-4409-953b-040b3b4f089f
+[2026-03-04T00:20:23.731Z] [INFO]    "Honolulu CC" → school 2548749b-b848-4c8a-aca1-cdcc0e4f710a
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of North Florida" → school 5131f679-ade5-422d-a56c-442357a7d6fd
+[2026-03-04T00:20:23.731Z] [INFO]    "Eastern Iowa Comm. Coll. Dist." → school b846f985-26f6-46dd-8048-ff070ac72118
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Iowa" → school 786f33ee-288c-4007-87bb-34ef39738646
+[2026-03-04T00:20:23.731Z] [INFO]    "Iowa Central Cmty Coll Webster" → school 02507a17-8997-4708-a60c-d7b70c87b81f
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Northern Iowa" → school 5906032b-6820-4f55-8300-0a0655e238ef
+[2026-03-04T00:20:23.731Z] [INFO]    "Iowa Western CC" → school f0ee0efe-651b-48c1-b37b-50ed1d0e96a2
+[2026-03-04T00:20:23.731Z] [INFO]    "Indian Hills CC" → school e7d829b4-0a46-44d2-8a9e-52a55ac8f191
+[2026-03-04T00:20:23.731Z] [INFO]    "Des Moines Area CC" → school 5a43326b-6a09-498a-9c9b-fcf0c436a074
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Idaho" → school 0f4372ef-05ab-4592-b62e-642812fbbb14
+[2026-03-04T00:20:23.731Z] [INFO]    "Elgin CC" → school 9dbed1f3-fdfd-48c5-93c0-7e5e825443a1
+[2026-03-04T00:20:23.731Z] [INFO]    "Greenville College" → school 4e444a18-d8d0-47ff-a2bf-05cd02788dee
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Notre Dame" → school 3d7b0ad6-cb65-4c3d-ac97-fe920f028577
+[2026-03-04T00:20:23.731Z] [INFO]    "Purdue University" → school d190164f-0f13-4e92-9dfe-10f065247de2
+[2026-03-04T00:20:23.731Z] [INFO]    "Illinois Institute of Technolo" → school 864e87b3-8a9a-4d7d-a836-57ad5d8141b2
+[2026-03-04T00:20:23.731Z] [INFO]    "Harold Washington College" → school 8611244e-c65f-4329-bd43-ab04d99bdae2
+[2026-03-04T00:20:23.731Z] [INFO]    "Indiana Univ-Purdue University" → school 0c642ad3-630f-480c-b13a-b37b848ab4f6
+[2026-03-04T00:20:23.731Z] [INFO]    "Indiana University Bloomington" → school 739c2dc6-f223-47d8-b36e-f0f9d2ba826a
+[2026-03-04T00:20:23.731Z] [INFO]    "IvyTech Community Coll-Indiana" → school 4369e146-3ea8-474e-bcb5-e908eb5f1fa9
+[2026-03-04T00:20:23.731Z] [INFO]    "Univ of Evansville" → school 0bacbdfc-937a-4028-a43e-cc10110d8049
+[2026-03-04T00:20:23.731Z] [INFO]    "Moraine Valley CC" → school 102f3807-6f71-483e-96e2-7ddb61588367
+[2026-03-04T00:20:23.731Z] [INFO]    "Oakton CC" → school cb1f68e6-84ba-4d81-971e-9d9f94a31eba
+[2026-03-04T00:20:23.732Z] [INFO]    "Southern Illinois Univ - Edwar" → school 5b8133f5-3826-4896-94be-5abb59f805fd
+[2026-03-04T00:20:23.732Z] [INFO]    "Univ Illinois Urbana-Champaign" → school 4559d44b-a028-4f5d-8cba-fc5b1cc9612c
+[2026-03-04T00:20:23.732Z] [INFO]    "Univ Illinois at Chicago" → school 5281c312-0c6a-43df-a603-ebdb9c7b3a2e
+[2026-03-04T00:20:23.732Z] [INFO]    "Univ of Chicago" → school b6f224ed-4fe6-4ac5-b7d1-2b265d3b9a36
+[2026-03-04T00:20:23.732Z] [INFO]    "University of Illinois at Spri" → school 92b3922c-cf39-4fd9-931f-3582587efa67
+[2026-03-04T00:20:23.732Z] [INFO]    "Wilbur Wright College" → school 02a07425-047e-4759-8ca7-d571bd63164e
+[2026-03-04T00:20:23.732Z] [INFO]    "Independence CC" → school ed0cf610-1f71-4168-b1f5-661074d94bd3
+[2026-03-04T00:20:23.732Z] [INFO]    "Johnson County CC" → school 4da43e9e-40ad-4d9d-a9df-bb74f2f80b84
+[2026-03-04T00:20:23.732Z] [INFO]    "Univ of Kansas" → school 39d1f5e6-a1f3-47e9-a939-a515e7e1afda
+[2026-03-04T00:20:23.732Z] [INFO]    "Hopkinsville CC" → school 37af5d02-67ad-451c-b85d-94b4bfacef1d
+[2026-03-04T00:20:23.732Z] [INFO]    "Southern Baptist Theological S" → school bf55343b-5860-4f25-9b88-1b8141b0ffad
+[2026-03-04T00:20:23.732Z] [INFO]    "Univ of Kentucky" → school e68d1854-b445-493a-a93b-b5e9deb47c72
+[2026-03-04T00:20:23.732Z] [INFO]    "Univ of Louisville" → school 07883234-1b45-44ee-9637-e7da94e42cbc
+[2026-03-04T00:20:23.732Z] [INFO]    "Univof Louisiana Monroe" → school f81de44c-8b47-4909-811a-44cef67736e0
+[2026-03-04T00:20:23.732Z] [INFO]    "Bossier Parish CC" → school f1f75304-1f38-4f3e-b2d0-890d75b23208
+[2026-03-04T00:20:23.732Z] [INFO]    "Xavier University Louisiana" → school 6de6aa5e-9c97-45b6-8b63-f899944b74c8
+[2026-03-04T00:20:23.732Z] [INFO]    "Louisiana State Univ. Baton Ro" → school a07c6a08-d760-4263-b16c-8788415e3c44
+[2026-03-04T00:20:23.732Z] [INFO]    "Univ of Louisiana at Lafayette" → school 25df3fe7-26cf-42a9-823a-29a927ec944a
+[2026-03-04T00:20:23.732Z] [INFO]    "Univ of New Orleans" → school b58380b3-8dd6-4ddf-8cc6-4e245822fabb
+[2026-03-04T00:20:23.732Z] [INFO]    "Centenary College Louisiana" → school 5e6019dd-20aa-4b68-b1c5-b06e3a73d250
+[2026-03-04T00:20:23.732Z] [INFO]    "Loyola University Louisiana" → school f470a92f-b6c8-4467-b4fe-322f8cc67d61
+[2026-03-04T00:20:23.732Z] [INFO]    "Berkshire CC" → school f611f9f2-45c6-4ae4-b146-0f1a30ae7fca
+[2026-03-04T00:20:23.732Z] [INFO]    "College of S. Maryland-LaPlata" → school 56498130-ef3c-48f3-9865-730efc0e52eb
+[2026-03-04T00:20:23.732Z] [INFO]    "Anne Arundel CC" → school 2ac1cf7b-bdd1-48d5-91e7-18dbe186cf23
+[2026-03-04T00:20:23.732Z] [INFO]    "Community Col Baltimore County" → school 4ca6f8f1-3753-4b3e-a8b7-667c78a0de3d
+[2026-03-04T00:20:23.732Z] [INFO]    "Carroll CC" → school 4c581c4e-357e-43f2-a6a4-37affb53cde9
+[2026-03-04T00:20:23.732Z] [INFO]    "Baltimore City CC Liber" → school cbb67439-ae35-49e0-b1fd-2faf8b283dd4
+[2026-03-04T00:20:23.732Z] [INFO]    "Bunker Hill CC" → school 9860378f-985c-4024-a13c-cbecd8ed528f
+[2026-03-04T00:20:23.732Z] [INFO]    "Clark University Massachusetts" → school e5bcd138-36d4-480d-899a-90c0abfe0c74
+[2026-03-04T00:20:23.732Z] [INFO]    "Bristol CC" → school 7db398b6-f505-45e8-ae62-eb633c192958
+[2026-03-04T00:20:23.732Z] [INFO]    "Cape Cod CC" → school 1b24c7cc-8d91-4e93-a8e3-c6301210beec
+[2026-03-04T00:20:23.732Z] [INFO]    "Emerson College Massachusetts" → school 6413a000-ac07-4f2e-9f24-acb1d1255ab0
+[2026-03-04T00:20:23.732Z] [INFO]    "Maryland Institute Coll of Art" → school 269e21e5-bbcf-458d-be05-6f1f7ad693c3
+[2026-03-04T00:20:23.732Z] [INFO]    "Frederick CC" → school 19bcf0c2-ee8d-48d2-9ded-abf84cd8bc33
+[2026-03-04T00:20:23.732Z] [INFO]    "Howard CC" → school f0748c4b-c5e3-4ac3-9c9c-918f9be4cb13
+[2026-03-04T00:20:23.732Z] [INFO]    "Loyola University College" → school f4c81869-4d72-47a4-a117-48faeb09678b
+[2026-03-04T00:20:23.732Z] [INFO]    "Harford CC" → school c819fc62-74ca-4a5c-a57a-5e01a25b2eb2
+[2026-03-04T00:20:23.732Z] [INFO]    "Hagerstown CC" → school 012589ed-7c1f-4623-9e2b-a7bdd5ca6682
+[2026-03-04T00:20:23.732Z] [INFO]    "Gordon College Massachusetts" → school f2ce823b-e6b8-4952-81fc-30c3c5ce1b8d
+[2026-03-04T00:20:23.732Z] [INFO]    "Greenfield CC" → school 35f521ab-db9d-4a0d-97cb-1f26ba22c0a6
+[2026-03-04T00:20:23.732Z] [INFO]    "Holyoke CC" → school c4283224-0b33-48c6-b923-f52a30cf96cd
+[2026-03-04T00:20:23.732Z] [INFO]    "Lasell College" → school 74c1b25f-2025-49e4-972b-cf7fff843033
+[2026-03-04T00:20:23.732Z] [INFO]    "Massachusetts Bay CC" → school 6ffb8984-afbf-472f-a524-3b0b14bd59c8
+[2026-03-04T00:20:23.732Z] [INFO]    "Mount Saint Mary's University" → school f2d22463-9c5b-4201-b759-a2fc33624439
+[2026-03-04T00:20:23.733Z] [INFO]    "Montgomery College Germantown" → school 6abff8a8-c8f2-4051-ad3c-b6a3a856f3f8
+[2026-03-04T00:20:23.733Z] [INFO]    "Notre Dame of Maryland Univers" → school 4dec635b-514b-4834-92ac-e1abf5e80188
+[2026-03-04T00:20:23.733Z] [INFO]    "Prince Georges CC" → school 16185fb3-fcb0-4c19-9990-277e197d0862
+[2026-03-04T00:20:23.733Z] [INFO]    "Massachusetts Coll Liberal Art" → school 5a2c5180-219e-4222-876d-1441d2cd37ce
+[2026-03-04T00:20:23.733Z] [INFO]    "Middlesex CC Mass" → school 63eb2b7e-0606-4a73-803f-14b55dad5cea
+[2026-03-04T00:20:23.733Z] [INFO]    "Massasoit CC" → school ec2b8633-7974-45cc-8933-35563297b265
+[2026-03-04T00:20:23.733Z] [INFO]    "Mount Wachusett CC" → school 8fc4ec58-783d-49ea-b3a9-405bc50f4cee
+[2026-03-04T00:20:23.733Z] [INFO]    "North Shore CC" → school 7407977c-5c5f-45f2-8c6c-01ae1de6b4a9
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Maryland Eastern Shore" → school 1296ef8c-a646-41c8-a2d5-c4abba6c7337
+[2026-03-04T00:20:23.733Z] [INFO]    "Northern Essex CC" → school 9648dd10-f017-47d0-baf7-752a0b1a5695
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Maryland Baltimore Co" → school 7fdd8e5a-ed74-4358-b8de-7816644a630b
+[2026-03-04T00:20:23.733Z] [INFO]    "University Of Maryland Global" → school d8c8d578-dd01-4152-9845-50f4a68dda84
+[2026-03-04T00:20:23.733Z] [INFO]    "Washington College Maryland" → school 107f8569-6ab7-4e33-804e-6fa3e0e952b0
+[2026-03-04T00:20:23.733Z] [INFO]    "Wor-Wic CC" → school 7085938b-1ea3-4011-9bf3-06f8bbb4389f
+[2026-03-04T00:20:23.733Z] [INFO]    "Villa Julie College" → school 39cbc215-c294-4095-9eb1-1ee5ba31d5f1
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Maryland Coll Pa" → school 1f01e373-4cd7-4efd-907f-04ff5b2db96e
+[2026-03-04T00:20:23.733Z] [INFO]    "Quincy College Massachusetts" → school 92c30dcc-c9e2-49dc-9041-1c2fb223ee9a
+[2026-03-04T00:20:23.733Z] [INFO]    "Quinsigamond CC" → school daea01bd-0e89-4058-8e12-92359ea9d02e
+[2026-03-04T00:20:23.733Z] [INFO]    "Springfield College Massachuse" → school 76b626f5-353b-4d03-81d2-db96fbf1f60a
+[2026-03-04T00:20:23.733Z] [INFO]    "Springfield Technical CC" → school 44c1f699-3de1-41d1-b2eb-582564bd0ea9
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Massachusetts Amherst" → school 9ad9174a-d745-4845-90d8-4437d605444d
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Massachusetts Dartmout" → school d8bef6be-6515-4bfb-be50-5173862378b0
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Massachusetts/Lowell" → school b115a613-3e6f-44e9-844d-114277147773
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Massachusetts Bo" → school c101e541-a2b7-4690-8598-2d74d0882f5e
+[2026-03-04T00:20:23.733Z] [INFO]    "Worcester Polytechnic Institut" → school 9bba9371-adb1-4f60-9263-5d1699297d18
+[2026-03-04T00:20:23.733Z] [INFO]    "Kennebec Valley CC" → school 43a3c75d-cfba-4016-8ba1-2d3be7f5ab97
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Maine at Machias" → school 6836aa97-e1cf-4a43-9d54-fd028fe24823
+[2026-03-04T00:20:23.733Z] [INFO]    "Southern Maine CC" → school 0ddc814a-9097-4f24-8705-e558e232ae45
+[2026-03-04T00:20:23.733Z] [INFO]    "Thomas College Maine" → school 19a0f5c2-a6f2-4788-9eab-4e58322a02e9
+[2026-03-04T00:20:23.733Z] [INFO]    "Saint Joseph's College Maine" → school a955d655-8db3-4624-b78a-c4c63faa8611
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Maine Augusta" → school 76cb2529-a57d-4682-a7ff-822f7fbabac8
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Maine at Orono" → school ed046cdc-7ade-462e-b135-ff1f7aa7b511
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Southern Maine" → school 8a8c3595-d80e-4335-8f7e-6c96ed18d0c5
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of New England" → school 9d21f0d3-2873-4d08-b14c-d848ac1e908e
+[2026-03-04T00:20:23.733Z] [INFO]    "York County CC" → school 22f7b6bb-1114-49c1-a2ff-0e62344c289c
+[2026-03-04T00:20:23.733Z] [INFO]    "Univof Maine at Fort Ke" → school e7829353-df9d-40c4-bcbb-7cc520b2d14b
+[2026-03-04T00:20:23.733Z] [INFO]    "Northwood University Michigan" → school 88afa386-45ac-4991-9ab7-38e129266899
+[2026-03-04T00:20:23.733Z] [INFO]    "Michigan Technological Univers" → school 5a118ef0-8e21-405a-a371-8e8f1dc1d2d0
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Michigan Ann Arb" → school 4d84596d-8fc5-4329-8466-f7524017a629
+[2026-03-04T00:20:23.733Z] [INFO]    "Wayne County CC" → school 5f54bde3-1fe4-428e-a75a-3c50faaec9fb
+[2026-03-04T00:20:23.733Z] [INFO]    "Univ of Detroit Mercy" → school 5ca38907-0e32-4905-bf4a-f86b3db40ae2
+[2026-03-04T00:20:23.733Z] [INFO]    "Saint Paul Coll-Cmty & Tech Co" → school f21c0b8f-aea8-482a-90a1-fa923eee9ae1
+[2026-03-04T00:20:23.734Z] [INFO]    "Saint Mary's University Minnes" → school 7f51a3b9-0af8-4393-894b-df694adeaa00
+[2026-03-04T00:20:23.734Z] [INFO]    "Anoka-Ramsey CC" → school ce89f30e-1ea5-49cb-8bcd-a0cbfb7ff4bd
+[2026-03-04T00:20:23.734Z] [INFO]    "Bethel College Minnesota" → school fc8cf357-66ac-4e07-914c-d9a6a3362916
+[2026-03-04T00:20:23.734Z] [INFO]    "Concordia University Minnesota" → school 1693749a-12db-4059-8470-40291a04f945
+[2026-03-04T00:20:23.734Z] [INFO]    "Metropolitan Community College" → school 982fd93f-184d-4bab-a36a-34c2caf68b9e
+[2026-03-04T00:20:23.734Z] [INFO]    "Southeast Missouri State Unive" → school d52221b0-a23b-4f7a-8b5d-8ac2545c0479
+[2026-03-04T00:20:23.734Z] [INFO]    "Saint Louis University Missour" → school 7b933000-310c-48f8-ba16-3ea1b299683a
+[2026-03-04T00:20:23.734Z] [INFO]    "Univ of Minnesota-Duluth" → school d3f6ae70-bc38-4b56-aae2-4c5d89bc6eac
+[2026-03-04T00:20:23.734Z] [INFO]    "Univ of Missouri Columbi" → school e3419d09-a88a-4eb8-9203-b0391a6a790b
+[2026-03-04T00:20:23.734Z] [INFO]    "Univ of Minnesota-Morris" → school 16ee6c02-73bd-4be8-aaef-fbfe34bef084
+[2026-03-04T00:20:23.734Z] [INFO]    "Missouri Univ. Science/Tech" → school 5bb13099-0164-40bf-b6a8-360a937d9d68
+[2026-03-04T00:20:23.734Z] [INFO]    "Missouri State Univ -Springfie" → school 41b4fcbc-694c-4807-9eaa-15b0ff6aee8a
+[2026-03-04T00:20:23.734Z] [INFO]    "Northwest Missouri State Unive" → school 795f3948-c4b3-4557-8cde-388e148d5406
+[2026-03-04T00:20:23.734Z] [INFO]    "Univ of Minnesota-DIS" → school 8c25384a-1ec7-4d9c-86ee-73418cc05b36
+[2026-03-04T00:20:23.734Z] [INFO]    "University of Northwestern" → school 9a63c2a7-72bd-4268-b5a2-a392138e7994
+[2026-03-04T00:20:23.734Z] [INFO]    "Univ of Missouri St Loui" → school 355c9d8b-20ef-40a8-912f-4135b30f2f78
+[2026-03-04T00:20:23.734Z] [INFO]    "Univ of Mississippi" → school 4a849384-429a-4a96-b2eb-cef78f092185
+[2026-03-04T00:20:23.734Z] [INFO]    "Northwest Mississippi CC" → school 1d008afe-2a63-4c35-9d73-2507d6412480
+[2026-03-04T00:20:23.734Z] [INFO]    "Itawamba CC" → school 4e1ee73b-2b9f-4947-9236-a1f979b50ec1
+[2026-03-04T00:20:23.734Z] [INFO]    "Univ of Montana-Missoula" → school de890c9a-974c-420f-bdcb-3488bdb880f9
+[2026-03-04T00:20:23.734Z] [INFO]    "Montana State University Billi" → school 9c8febd2-fb23-47a5-b51a-be924e8f25f9
+[2026-03-04T00:20:23.734Z] [INFO]    "Central Piedmont CC" → school fabc548f-fbf1-4615-983a-3c9d26888035
+[2026-03-04T00:20:23.734Z] [INFO]    "Asheville-Buncombe Tech CC" → school ded89a72-d2f5-4ed5-aaf1-890e7998fc77
+[2026-03-04T00:20:23.734Z] [INFO]    "Brunswick CC" → school 83a5d423-1e43-4356-a74a-5fa774546537
+[2026-03-04T00:20:23.734Z] [INFO]    "Cape Fear CC" → school 8bd807bd-5cb0-4e40-9fab-25ea79553b7e
+[2026-03-04T00:20:23.734Z] [INFO]    "Coastal Carolina CC" → school 7bcd5302-97f9-44da-a6be-762529537a50
+[2026-03-04T00:20:23.734Z] [INFO]    "Cleveland CC" → school 898d4801-d4db-4e2c-a10d-dc51c5105222
+[2026-03-04T00:20:23.734Z] [INFO]    "Univ of North Dakota Grand For" → school d89f8867-3e42-4109-8b7d-317db4ee3c7c
+[2026-03-04T00:20:23.734Z] [INFO]    "North Dakota St Coll of Scienc" → school a911aa52-7acb-4a16-8918-ed5a42bed79a
+[2026-03-04T00:20:23.734Z] [INFO]    "Fayetteville Technical CC" → school b653017e-f481-43af-a1bb-442fe012879c
+[2026-03-04T00:20:23.734Z] [INFO]    "Elizabeth City State Universit" → school d1d2af34-4ad9-478c-8354-06a4b41a13da
+[2026-03-04T00:20:23.734Z] [INFO]    "Guilford Technical CC" → school c0d2ae13-7a25-46b5-a83a-43654a81662a
+[2026-03-04T00:20:23.734Z] [INFO]    "Forsyth Technical CC" → school 0d8516ee-c93c-4361-bb79-b536a965b9cf
+[2026-03-04T00:20:23.734Z] [INFO]    "Durham Technical CC" → school f0f48436-17b3-47f0-8a80-f68e65752618
+[2026-03-04T00:20:23.734Z] [INFO]    "Isothermal CC" → school 8b3bfdbd-7dd0-4e69-ad46-7e7dc2d7b179
+[2026-03-04T00:20:23.734Z] [INFO]    "North Carolina Central Univers" → school 52f7744d-58f9-4f07-97da-4a4d1f1704ac
+[2026-03-04T00:20:23.734Z] [INFO]    "North Carolina State Univ Rale" → school 72e01254-26a0-4de9-a787-d195f371f396
+[2026-03-04T00:20:23.734Z] [INFO]    "Saint Augustine's College" → school 7d03b230-a740-424d-bc06-ef345b55278d
+[2026-03-04T00:20:23.734Z] [INFO]    "Univ of Nebraska at Omah" → school 7330c5a2-57f7-423b-a39a-42e75a9eee85
+[2026-03-04T00:20:23.734Z] [INFO]    "Southeast CC Li" → school 39fa2c3b-60e4-485a-8afa-2ace50fede5f
+[2026-03-04T00:20:23.735Z] [INFO]    "Univ of Nebraska at Kearney" → school d3ac5993-d3c8-46d9-9013-ba14ca5869df
+[2026-03-04T00:20:23.735Z] [INFO]    "Univ of Nebraska-Lincoln" → school 3b23ed44-f356-4123-9d5e-d292588bcd7b
+[2026-03-04T00:20:23.735Z] [INFO]    "Doane College" → school b29cd046-2779-43d6-ba61-9b058a74e80e
+[2026-03-04T00:20:23.735Z] [INFO]    "Southeast Community College Be" → school da060bb2-70e8-4a65-a0e4-0c3a7847d739
+[2026-03-04T00:20:23.735Z] [INFO]    "Sandhills CC" → school debe3af1-3a31-4b93-b534-546e8ffc8bab
+[2026-03-04T00:20:23.735Z] [INFO]    "Univ of North Carolina Charlot" → school 4c3a8043-de1e-46d3-8fb8-c094cb59e240
+[2026-03-04T00:20:23.735Z] [INFO]    "Univ of North Carolina Pemb" → school c092b47b-3b25-47b1-bdcb-20953f48fe7e
+[2026-03-04T00:20:23.735Z] [INFO]    "Sampson CC" → school a8064f56-b54b-4c17-ae8b-2c1e82acbb37
+[2026-03-04T00:20:23.735Z] [INFO]    "Univ North Carolina Chapel Hil" → school 47733ac7-4901-40a5-b67c-c05ddc74df13
+[2026-03-04T00:20:23.735Z] [INFO]    "Univ North Carolina Greensboro" → school 11b1ba58-0808-4edd-a9ce-00268bb3fc04
+[2026-03-04T00:20:23.735Z] [INFO]    "Univ North Carolina at Ashevil" → school ae1d740e-1a0e-436d-921d-62def13ea899
+[2026-03-04T00:20:23.735Z] [INFO]    "Univ North Carolina Wilmington" → school 07733279-5d72-416a-aa66-7842abee5ff2
+[2026-03-04T00:20:23.735Z] [INFO]    "Wake Technical CC" → school 01651b49-dabc-447d-a0b6-0e4420ae802e
+[2026-03-04T00:20:23.735Z] [INFO]    "Southern New Hampshire Univ" → school 84d67bb2-f786-4882-91ae-c73356d5198d
+[2026-03-04T00:20:23.735Z] [INFO]    "NHTI Concord's Community Coll" → school 40f44dee-1194-4d32-915f-4d76c4479ed1
+[2026-03-04T00:20:23.735Z] [INFO]    "Univ of New Hampshire" → school 3d5b9ed2-cd56-418a-8b87-3d3fdb7d093d
+[2026-03-04T00:20:23.735Z] [INFO]    "Franklin Pierce College" → school 5cb2c4c4-2563-485d-98c6-31b4f6076c6e
+[2026-03-04T00:20:23.735Z] [INFO]    "Bloomfield College" → school 6800d455-ddc5-4836-960e-1997f6a2d6b7
+[2026-03-04T00:20:23.735Z] [INFO]    "Berkeley College" → school bf0d6e82-04da-4fb7-a9ed-8b2f5895cc43
+[2026-03-04T00:20:23.735Z] [INFO]    "Centenary Universtiy" → school b638c986-2d36-4eae-9645-6883e85a8144
+[2026-03-04T00:20:23.735Z] [INFO]    "Atlantic Cape CC" → school aa8be8ac-73b3-4fab-96b3-4bb8d2071f88
+[2026-03-04T00:20:23.735Z] [INFO]    "Brookdale CC" → school 2b7e1c39-6c63-4d36-8100-baef87393014
+[2026-03-04T00:20:23.735Z] [INFO]    "Bergen CC" → school 25e33071-6f2e-4c2f-b6d6-54659de41f62
+[2026-03-04T00:20:23.735Z] [INFO]    "College of New Jersey" → school 2094a612-bc08-499e-b579-60d7de191d07
+[2026-03-04T00:20:23.735Z] [INFO]    "Central New Mexico Community C" → school 7d3a2938-c086-4758-9e14-34325e04b448
+[2026-03-04T00:20:23.735Z] [INFO]    "Santa Fe CC Nm" → school acd8b1d1-541f-4635-9d3c-05d9517178c4
+[2026-03-04T00:20:23.735Z] [INFO]    "Univ of New Mexico" → school 38318ef2-cee8-4a47-80b1-1acee9aa26f2
+[2026-03-04T00:20:23.735Z] [INFO]    "New Mexico State Univ Las Cruc" → school 05947188-1392-4776-9857-8870f35efee5
+[2026-03-04T00:20:23.735Z] [INFO]    "Monmouth University New Jersey" → school d2269139-2b5f-4419-ab6d-d316276b384e
+[2026-03-04T00:20:23.735Z] [INFO]    "Fairleigh Dickinson Univ Teane" → school 84cf114b-497f-43e4-8110-6a41f84958a1
+[2026-03-04T00:20:23.735Z] [INFO]    "Hudson County CC" → school b5ce061a-d88e-4a98-ad14-f47e4d2473c7
+[2026-03-04T00:20:23.735Z] [INFO]    "Mercer County CC" → school 751d9f93-a6eb-4dd1-b5f8-b0385bb9b997
+[2026-03-04T00:20:23.735Z] [INFO]    "New Jersey Institute of Techno" → school 6e4fff41-342e-4c4c-a459-7f7d6a3d84d5
+[2026-03-04T00:20:23.735Z] [INFO]    "Passaic County CC" → school 2c7d0231-4960-4b7c-a9b8-cc89ec780de3
+[2026-03-04T00:20:23.736Z] [INFO]    "Raritan Valley Community Colle" → school 0d421575-753b-4003-9d64-4399abf63665
+[2026-03-04T00:20:23.736Z] [INFO]    "Rowan College SJ Cumberland" → school 19419792-83c3-44ec-a4f9-637b346d48bf
+[2026-03-04T00:20:23.736Z] [INFO]    "Rowan College SJ Gloucester C" → school 0cf9503c-9a36-49bb-a663-8039d7866251
+[2026-03-04T00:20:23.736Z] [INFO]    "Univ of Nevada-Las Vegas" → school abbd26c7-fbce-47bb-a227-8cac5e59e051
+[2026-03-04T00:20:23.736Z] [INFO]    "Carrington College" → school 6c7a06c5-22c8-48a7-b3b8-0203b0930f44
+[2026-03-04T00:20:23.736Z] [INFO]    "Univ of Nevada-Reno" → school 7f71072e-a4f8-4241-96ca-a4ccc25dd6fa
+[2026-03-04T00:20:23.736Z] [INFO]    "Rowan College at Burlington Co" → school 39a41c37-db27-48d8-83f2-6aede84de36d
+[2026-03-04T00:20:23.736Z] [INFO]    "Rutgers University The State U" → school d984ef35-4fef-4e30-b739-0e4fcc08c83a
+[2026-03-04T00:20:23.736Z] [INFO]    "Salem CC" → school b90d8ba1-73fa-44a3-95b3-e3787fce152f
+[2026-03-04T00:20:23.736Z] [INFO]    "Sussex County CC" → school e5231870-154f-4ada-843f-77a4b2f0e313
+[2026-03-04T00:20:23.736Z] [INFO]    "Thomas A Edison State Universi" → school f22356f2-ab66-4f2d-8a58-683b9833a349
+[2026-03-04T00:20:23.736Z] [INFO]    "Stevens Institute of Technolog" → school 7548bf82-49bd-4443-bdc7-34374c518882
+[2026-03-04T00:20:23.736Z] [INFO]    "Warren County CC" → school 0bc0f994-cbd6-4032-a9a0-1c0b43c9bf38
+[2026-03-04T00:20:23.736Z] [INFO]    "Union County College" → school 1b99f313-c449-4402-b6c7-9cbbda232209
+[2026-03-04T00:20:23.736Z] [INFO]    "William Paterson Univ of New J" → school cde12613-4cf9-4c7e-bc6c-41fa5847894d
+[2026-03-04T00:20:23.736Z] [INFO]    "Baruch College" → school 4bd14a9f-7683-4bbe-9e0e-df6968b2ff8c
+[2026-03-04T00:20:23.736Z] [INFO]    "Borough of Manhattan CC" → school 9dfbf416-2c44-442a-975c-604b631c7788
+[2026-03-04T00:20:23.736Z] [INFO]    "Albany College of Pharmacy" → school 1eb128df-9d9b-477b-826c-a35b25184826
+[2026-03-04T00:20:23.736Z] [INFO]    "Brooklyn College" → school bce21a48-8e3d-4014-8a42-f3dad8377e97
+[2026-03-04T00:20:23.736Z] [INFO]    "Bronx CC" → school 88f37615-eca1-4116-b104-929088ad4c92
+[2026-03-04T00:20:23.736Z] [INFO]    "Central State University Ohio" → school 127a5c1f-5d80-4ed6-bc78-f1abb9949fea
+[2026-03-04T00:20:23.736Z] [INFO]    "Kent State University" → school 1debeec4-38b9-44b1-9c95-df0368e51ada
+[2026-03-04T00:20:23.736Z] [INFO]    "Bowling Green State University" → school 8f0d790e-28c4-46f6-a5a9-cdd7a4de7f19
+[2026-03-04T00:20:23.736Z] [INFO]    "College of Mount St. Joseph OH" → school e6ea4d39-4976-4645-b6d9-6d47089bf576
+[2026-03-04T00:20:23.736Z] [INFO]    "CUNY Laguardia CC" → school 31f515b7-b1d2-41f8-95b0-b8112094a8c9
+[2026-03-04T00:20:23.736Z] [INFO]    "Cayuga County CC" → school 72b56df3-f9bb-4039-84a1-33908f6f1fab
+[2026-03-04T00:20:23.736Z] [INFO]    "Columbus State CC" → school ec9a33a7-5035-4914-a214-6b0769410b86
+[2026-03-04T00:20:23.736Z] [INFO]    "Broome CC" → school 80358bf1-7194-4820-9c2b-171b72cc17d7
+[2026-03-04T00:20:23.736Z] [INFO]    "CUNY New York City ColTechnolo" → school 7c7edfcd-0c62-49c5-b6b0-799a0f692512
+[2026-03-04T00:20:23.736Z] [INFO]    "CUNY College of Staten Island" → school 9d85de35-abe9-48cd-86a1-eb89f5b76444
+[2026-03-04T00:20:23.736Z] [INFO]    "Cuyahoga CC Metropolita" → school 656000ed-2d4a-42db-93f0-23113f8269ad
+[2026-03-04T00:20:23.736Z] [INFO]    "Eastern Gateway CC" → school d3dc8afc-3c72-4062-9fe2-255fb4a84645
+[2026-03-04T00:20:23.736Z] [INFO]    "Case Western Reserve Universit" → school b5852b83-4a90-43ab-8104-45a007af9608
+[2026-03-04T00:20:23.736Z] [INFO]    "Lakeland CC" → school f8bb9b07-1dae-4792-8594-1636b6cc46b1
+[2026-03-04T00:20:23.736Z] [INFO]    "Miami University Oxford Ohio" → school 01d1c080-9465-4a44-aac5-58056d48f7a7
+[2026-03-04T00:20:23.736Z] [INFO]    "Lorain County CC" → school 6665a56c-37b5-48cd-aa2e-98e162f956cc
+[2026-03-04T00:20:23.736Z] [INFO]    "Columbia-Greene CC" → school 89492bf4-5d7f-4d17-89e6-54efad82b461
+[2026-03-04T00:20:23.736Z] [INFO]    "College of Saint Rose" → school 2a459911-19ae-455e-ad7f-5be3b0fdf0bb
+[2026-03-04T00:20:23.736Z] [INFO]    "Notre Dame College Ohio" → school f90083fb-3db8-4a0c-8179-181a8705239f
+[2026-03-04T00:20:23.737Z] [INFO]    "Cornell University New York" → school 48d6ced8-d9c3-4def-a999-18cd69edff85
+[2026-03-04T00:20:23.737Z] [INFO]    "Ohio State University" → school c115b197-0e56-41df-992f-a5f0fae953bb
+[2026-03-04T00:20:23.737Z] [INFO]    "Ohio University" → school 37dbad51-f3b2-4743-972a-eb002ab30638
+[2026-03-04T00:20:23.737Z] [INFO]    "Dutchess CC" → school b1bd496c-6b36-4622-b2d4-1e2a47110b85
+[2026-03-04T00:20:23.737Z] [INFO]    "Fashion Institute of Technolog" → school e85c643a-dfe4-47be-b538-2a6cd4ab95c6
+[2026-03-04T00:20:23.737Z] [INFO]    "Univ of Cincinnati Ohio" → school adec9d97-bc01-4abc-987d-b58aec7934dd
+[2026-03-04T00:20:23.737Z] [INFO]    "Univ of Dayton" → school 306552af-6eff-4f07-9638-58a1c5765b1b
+[2026-03-04T00:20:23.737Z] [INFO]    "Finger Lakes CC" → school c351240e-0f2c-4a0f-b8f3-5f990fe99e99
+[2026-03-04T00:20:23.737Z] [INFO]    "Fulton-Montgomery CC" → school 13c8b702-732f-4a0c-9180-8195a7461db4
+[2026-03-04T00:20:23.737Z] [INFO]    "Genesee CC" → school 429ff9d6-a574-49b5-bc4b-85413f683991
+[2026-03-04T00:20:23.737Z] [INFO]    "Univ of Akron" → school 3545e555-955e-4e8b-a397-720a4e2db593
+[2026-03-04T00:20:23.737Z] [INFO]    "Hamilton College New York" → school c65055d5-4d37-4ce3-b06b-74836b2165dd
+[2026-03-04T00:20:23.737Z] [INFO]    "Herkimer County CC" → school 18f68fc7-5aeb-4c94-b4db-52bc20265c91
+[2026-03-04T00:20:23.737Z] [INFO]    "Xavier University Ohio" → school 8b77181c-6b01-42b5-9958-1da502f66d0c
+[2026-03-04T00:20:23.737Z] [INFO]    "Hostos CC" → school ca865bd2-7d1f-4211-b4ed-b717ab511afe
+[2026-03-04T00:20:23.737Z] [INFO]    "Hudson Valley CC" → school cee567af-8de3-489c-87e0-46bac44d7f8b
+[2026-03-04T00:20:23.737Z] [INFO]    "Hunter College" → school dfeb76f3-8814-48b6-81fe-1d14517f63ab
+[2026-03-04T00:20:23.737Z] [INFO]    "Jefferson CC NY" → school 69a791d1-715a-41e1-87c0-826d3402ae7d
+[2026-03-04T00:20:23.737Z] [INFO]    "John Jay Coll Criminal Justice" → school 9bd0227e-7e6c-40fc-8fcb-6509ccd6dfdb
+[2026-03-04T00:20:23.737Z] [INFO]    "Kingsborough CC" → school abf1ac8d-6416-4857-8f5e-52668f618b9a
+[2026-03-04T00:20:23.737Z] [INFO]    "Lemoyne College" → school a1e9eb91-5aba-4fe9-a944-4115b0b65fb2
+[2026-03-04T00:20:23.737Z] [INFO]    "Manhattan College" → school e2ba8245-ec71-49a4-8b1b-6374c21ebd1e
+[2026-03-04T00:20:23.737Z] [INFO]    "Long lsland Univ. Dual Enrollm" → school 4bbb9d3b-55e9-4232-bbb8-326a5d711b3c
+[2026-03-04T00:20:23.737Z] [INFO]    "Univ of Tulsa" → school ebc8e8f2-b891-4556-abbb-5d61b4cfb3ae
+[2026-03-04T00:20:23.737Z] [INFO]    "Mid-America Christian Universi" → school cf374f36-13d5-4809-a743-101f8c6a787d
+[2026-03-04T00:20:23.737Z] [INFO]    "Univ of Central Oklahoma" → school 2cf768e4-396d-4b64-bca5-79050c3d107c
+[2026-03-04T00:20:23.737Z] [INFO]    "Univ of Oklahoma" → school 2788902d-f424-4e27-a5f9-f06ba1e1a283
+[2026-03-04T00:20:23.737Z] [INFO]    "Medgar Evers College" → school 0c400f4d-550b-4b1b-8527-a3aa5f642962
+[2026-03-04T00:20:23.737Z] [INFO]    "Mohawk Valley CC" → school f67f74d2-2cc0-4fb7-8bfd-49ea0b31370e
+[2026-03-04T00:20:23.737Z] [INFO]    "Monroe CC" → school b2a59937-0865-4f66-b277-8db2cb18ccf7
+[2026-03-04T00:20:23.737Z] [INFO]    "Mount Saint Mary College NY" → school 50f8043d-5a3c-4097-8876-e2a111e4e20b
+[2026-03-04T00:20:23.737Z] [INFO]    "Monroe College Bronx New York" → school e233f9bd-c57a-4115-a2db-6618d5f0fc47
+[2026-03-04T00:20:23.737Z] [INFO]    "Nassau CC" → school 0431b7ef-bdde-42ef-af48-afa88f5e556a
+[2026-03-04T00:20:23.737Z] [INFO]    "New York Institute of Technolo" → school 7efe56f5-b105-441f-9848-7243416cc0b4
+[2026-03-04T00:20:23.737Z] [INFO]    "New School University" → school 41f09d2f-d6b1-412a-9b22-fa91a8818994
+[2026-03-04T00:20:23.737Z] [INFO]    "Niagara County CC" → school 14df8d6f-62a6-4857-af51-9bf14d9fb64e
+[2026-03-04T00:20:23.737Z] [INFO]    "Orange County CC" → school 64ede31f-38a2-48e9-834d-5a20f3528286
+[2026-03-04T00:20:23.737Z] [INFO]    "Onondaga CC" → school 761d56b7-7ecc-418d-899c-6696c5f916c1
+[2026-03-04T00:20:23.737Z] [INFO]    "Lewis and Clark College" → school 682c55bf-0e55-42bf-839e-61f79f1417d8
+[2026-03-04T00:20:23.737Z] [INFO]    "Portland CC" → school ca721d6a-86ff-4733-856a-0de496d33bd4
+[2026-03-04T00:20:23.737Z] [INFO]    "Clackamas CC" → school 2a2fa067-a4ea-4e98-b178-48a4e7c48f30
+[2026-03-04T00:20:23.737Z] [INFO]    "Univ of Oregon" → school c4c3fd27-6bcc-4f17-b75d-58a7df644938
+[2026-03-04T00:20:23.737Z] [INFO]    "American College of Healthcare" → school 1fd832f7-a435-439a-9936-7457858c98e9
+[2026-03-04T00:20:23.737Z] [INFO]    "Pace Univ at Pleasantville/Bri" → school 2dd2beaf-273d-4ba6-9484-53650a430938
+[2026-03-04T00:20:23.737Z] [INFO]    "Pace University New York City" → school 4b4be956-7a86-428f-8cab-69af47655d00
+[2026-03-04T00:20:23.737Z] [INFO]    "Queens College Cuny" → school 3fd567f4-e163-494c-a447-78a5b3ffd312
+[2026-03-04T00:20:23.737Z] [INFO]    "Pratt Institute" → school f2366d4d-32cf-4e35-8a59-842b0095f38f
+[2026-03-04T00:20:23.738Z] [INFO]    "Queensborough CC" → school 0206b0a4-c9a8-4366-8ecd-60fa6757e450
+[2026-03-04T00:20:23.738Z] [INFO]    "Rensselaer Polytechnic Institu" → school a54b7eea-3b9e-4020-a52a-2eea0a815fd6
+[2026-03-04T00:20:23.738Z] [INFO]    "Rochester Institute of Technol" → school 8bd1ccd6-fe44-4397-8fdb-159c9e679c59
+[2026-03-04T00:20:23.738Z] [INFO]    "Rockland CC" → school fc3a7b33-2cb6-48c0-8157-6f9a34eb9b75
+[2026-03-04T00:20:23.738Z] [INFO]    "SUNY Buffalo State" → school f2b55ee9-5934-45b8-be1d-fa3df792a344
+[2026-03-04T00:20:23.738Z] [INFO]    "SUNY Coll Agric Tech Cobleskil" → school bf6d8fca-2500-4e04-95a1-801e4e6319fd
+[2026-03-04T00:20:23.738Z] [INFO]    "SUNY Binghamton" → school c0704620-6169-4c11-b869-18154568db51
+[2026-03-04T00:20:23.738Z] [INFO]    "SUNY Coll Technology Delhi" → school e363486b-2855-4ba0-99d5-c2e15866c320
+[2026-03-04T00:20:23.738Z] [INFO]    "SUNY College Technology Canton" → school 1e93d942-3832-4b0a-9779-13c52642b0f3
+[2026-03-04T00:20:23.738Z] [INFO]    "Bryn Athyn Col of the New Chur" → school 2bb021d0-1326-4bcd-acac-86f882e4eabe
+[2026-03-04T00:20:23.738Z] [INFO]    "Bucks County CC" → school 20b94fea-2bb0-4c11-aa49-9e847b1bfd45
+[2026-03-04T00:20:23.738Z] [INFO]    "SUNY College at Oswego" → school 922baf59-51a6-49b9-a15a-ef812b9f6dae
+[2026-03-04T00:20:23.738Z] [INFO]    "SUNY College at New Paltz" → school 1d6225ea-df15-4aab-aaa7-96df93249789
+[2026-03-04T00:20:23.738Z] [INFO]    "CC Allegheny Co" → school 2d380cf8-af0d-4152-b9af-7588acaf09f7
+[2026-03-04T00:20:23.738Z] [INFO]    "SUNY State Univ at Stony Brook" → school 123db60f-e8b8-478f-b10b-89f8cf9f8af1
+[2026-03-04T00:20:23.738Z] [INFO]    "Butler County CC" → school 4da8ea41-b4aa-44e1-b084-80445781d163
+[2026-03-04T00:20:23.738Z] [INFO]    "Cairn University" → school 8857c9d6-02f7-4665-bca4-8b055b08b261
+[2026-03-04T00:20:23.738Z] [INFO]    "Cheyney University of Penn" → school 13f4da22-bece-4b2c-8b67-f0f36a7ef436
+[2026-03-04T00:20:23.738Z] [INFO]    "Saint John's University Jamaic" → school 13042538-3691-4dbb-a56a-42a8f6aa7cbe
+[2026-03-04T00:20:23.738Z] [INFO]    "Saint Joseph's University" → school 1bc68036-4d7b-47ef-8eb3-681136c3ac04
+[2026-03-04T00:20:23.738Z] [INFO]    "Schenectady County CC" → school 051012c3-c2dc-413c-83b3-1343485961b0
+[2026-03-04T00:20:23.738Z] [INFO]    "School of Visual Arts New York" → school 28d16440-0707-4337-89f7-8035eb91363d
+[2026-03-04T00:20:23.738Z] [INFO]    "Commonwealth Univ. of Penn" → school 2f300c26-2b98-4e7f-b869-50634c032b59
+[2026-03-04T00:20:23.738Z] [INFO]    "Siena College New York" → school c3af5796-fd65-4af8-8568-e73563fe7d66
+[2026-03-04T00:20:23.738Z] [INFO]    "Suffolk County CC Selde" → school 8ae4a9d2-2aab-4c2f-bffb-4ac45366d6d8
+[2026-03-04T00:20:23.738Z] [INFO]    "Community College Beaver Count" → school 3738f82b-caf0-4674-9412-11046077a47b
+[2026-03-04T00:20:23.738Z] [INFO]    "Community College of Philadelp" → school a04953f7-c68f-4345-aba4-9721e64ac994
+[2026-03-04T00:20:23.738Z] [INFO]    "Delaware County CC" → school e537a41a-65b5-4f4e-88fe-af4579c9caa2
+[2026-03-04T00:20:23.738Z] [INFO]    "Sullivan County CC" → school ba1d6f0d-69ac-4c15-a201-d487a81f78f9
+[2026-03-04T00:20:23.738Z] [INFO]    "Tompkins-Cortland CC" → school 4b497642-88a4-401c-ab1e-504629441702
+[2026-03-04T00:20:23.738Z] [INFO]    "Ulster County CC" → school 816b3e29-a266-4ebb-93df-a01a5da4c31d
+[2026-03-04T00:20:23.738Z] [INFO]    "East Stroudsburg Univ of Penn" → school 98328378-7273-44e3-be89-b6ec1e20bc04
+[2026-03-04T00:20:23.738Z] [INFO]    "Union College New York" → school c8f7d742-1800-471e-87e3-35a813331f92
+[2026-03-04T00:20:23.738Z] [INFO]    "Univ of Rochester" → school e12c9b5d-b5eb-4b08-9083-bebc3587836e
+[2026-03-04T00:20:23.738Z] [INFO]    "University at Buffalo (SUNY)" → school c51133d5-69ef-4024-9218-ae139d2d5f9c
+[2026-03-04T00:20:23.738Z] [INFO]    "Gwynedd-Mercy University" → school 84621bf7-d67b-46fb-86e0-a86b8f72c399
+[2026-03-04T00:20:23.738Z] [INFO]    "Westchester CC" → school 475d9ea5-5a9c-4b98-9d9c-2542ac072ca7
+[2026-03-04T00:20:23.738Z] [INFO]    "Yeshiva University New York" → school 6b053231-e90d-4b94-8cab-a287581b171a
+[2026-03-04T00:20:23.738Z] [INFO]    "Harrisburg Area CC" → school d8a69d74-c447-49fc-ac1f-7930357e5351
+[2026-03-04T00:20:23.738Z] [INFO]    "Harrisburg Univer Sci & Tech" → school da124b95-b747-4555-8ea6-4c940d046003
+[2026-03-04T00:20:23.738Z] [INFO]    "York College New York" → school cd8b4a15-799a-418d-b8bb-2c9c76d928b6
+[2026-03-04T00:20:23.738Z] [INFO]    "Indiana University of Penn" → school 2bd082a4-4149-400c-a5f7-be1ab22f771a
+[2026-03-04T00:20:23.739Z] [INFO]    "Kutztown University of Penn" → school 61ca03b6-fa38-4ccc-893c-c04a2f3bbf7c
+[2026-03-04T00:20:23.739Z] [INFO]    "Lehigh Carbon CC" → school 89fe009c-ba6b-49d0-bc79-ced2f5edddd5
+[2026-03-04T00:20:23.739Z] [INFO]    "Luzerne County CC" → school e4a6c2a7-cb38-479d-b619-d11ec4f15286
+[2026-03-04T00:20:23.739Z] [INFO]    "Millersville University of Pen" → school 9007e3ab-d72a-4713-b2b2-b3ba8154d317
+[2026-03-04T00:20:23.739Z] [INFO]    "Messiah College" → school 8292cee6-c569-4daf-8a99-cd97c20b2213
+[2026-03-04T00:20:23.739Z] [INFO]    "Moore College of Art and Desig" → school 1323d66e-b0d9-4573-a910-a01951644105
+[2026-03-04T00:20:23.739Z] [INFO]    "Montgomery County CC" → school 76f4d73c-00ce-4816-95d1-266de1505c97
+[2026-03-04T00:20:23.739Z] [INFO]    "Penn State World Campus" → school ed7a6574-b097-4ade-8c28-2bdd43c8d4b3
+[2026-03-04T00:20:23.739Z] [INFO]    "CC of Rhode Isl" → school c8600e2e-7cc8-4d62-8b11-57f7ecc52bad
+[2026-03-04T00:20:23.739Z] [INFO]    "Univ of Rhode Island" → school 6659b544-772d-4bb3-bec1-a7d1316c2a37
+[2026-03-04T00:20:23.739Z] [INFO]    "Johnson and Wales University R" → school 3fefe06d-dc8e-44d6-a9b0-c36219fd51e2
+[2026-03-04T00:20:23.739Z] [INFO]    "Penns Highland Community C" → school 3ac1b5d7-10e7-4252-aa31-4dd4d135a0aa
+[2026-03-04T00:20:23.739Z] [INFO]    "Pennsylvania Coll of Art/Desig" → school 86de514b-29c2-4094-b323-68d39d9ce7cc
+[2026-03-04T00:20:23.739Z] [INFO]    "Northampton County Area CC" → school 8fe00949-8bd0-4731-8e26-d68d475826b4
+[2026-03-04T00:20:23.739Z] [INFO]    "Pennsylvania College Technolog" → school 1d02e414-0408-4a3a-a9d0-2b3fc6b2e51e
+[2026-03-04T00:20:23.739Z] [INFO]    "Pennsylvania Highland Communit" → school b4db7e74-d83f-4a6a-ba48-1b4e4795649b
+[2026-03-04T00:20:23.739Z] [INFO]    "Philadelphia University" → school a40d4d8b-2732-47e8-a796-747de792f808
+[2026-03-04T00:20:23.739Z] [INFO]    "Pennsylvania State University" → school e4dd7fcc-e05b-4db4-b937-ab2c73b65034
+[2026-03-04T00:20:23.739Z] [INFO]    "Reading Area CC" → school 946641d9-c5f3-4839-9159-11f7d2ac4a9a
+[2026-03-04T00:20:23.739Z] [INFO]    "Saint Vincent College and Semi" → school 9511ec5e-d3ad-4d75-b648-51ab12c87aea
+[2026-03-04T00:20:23.739Z] [INFO]    "Univ of Pittsburgh" → school 401d2a1d-e48a-4adc-b808-89726d210da8
+[2026-03-04T00:20:23.739Z] [INFO]    "Horry-Georgetown Technical Col" → school 49ad057f-0444-41ba-94f1-88d81bbde6c1
+[2026-03-04T00:20:23.739Z] [INFO]    "Univ of Pittsburgh Johnstow" → school 2e7f95cf-2f09-4cfe-a57a-8ff2b281c08e
+[2026-03-04T00:20:23.739Z] [INFO]    "Univ of Pennsylvania" → school e5887fdf-c0e6-4b98-afd2-9dae753af072
+[2026-03-04T00:20:23.739Z] [INFO]    "Thaddeus Stevens Coll of Tech" → school 9cf8684b-fc99-4995-88dd-f9d3db4fbbd9
+[2026-03-04T00:20:23.739Z] [INFO]    "Univ South Carolina Upstate" → school 1aff0f81-f884-4627-a7c1-78ae4f1d31da
+[2026-03-04T00:20:23.739Z] [INFO]    "Univ of Scranton" → school a476b3ea-38c9-4fa9-a400-323d917303bf
+[2026-03-04T00:20:23.739Z] [INFO]    "Univ of Pittsburgh Bradf" → school 928d7142-b294-4593-9d50-da7582109ed0
+[2026-03-04T00:20:23.739Z] [INFO]    "Univ of the Arts" → school 98e60256-cfa3-40e0-86cf-c8e736bb4241
+[2026-03-04T00:20:23.739Z] [INFO]    "Technical College Lowcountry" → school 075b1b7a-4139-48ac-8f01-5d93b7efce66
+[2026-03-04T00:20:23.739Z] [INFO]    "Trident Technical College Nort" → school ed76439f-2b7b-422b-a803-a79d96ee6434
+[2026-03-04T00:20:23.739Z] [INFO]    "Univ of South Carolina" → school 3f4f88db-0619-46eb-aadc-131be4fdc3ba
+[2026-03-04T00:20:23.739Z] [INFO]    "Washington and Jefferson Colle" → school 81983aa5-471d-426d-a712-ca90b0867426
+[2026-03-04T00:20:23.739Z] [INFO]    "West Chester State College" → school 530977e2-6770-49fd-96ba-5b2c53032461
+[2026-03-04T00:20:23.739Z] [INFO]    "West Chester University of Pen" → school dfee4f2b-51e3-4ffb-bbb6-4db467d10426
+[2026-03-04T00:20:23.739Z] [INFO]    "Westmoreland County CC" → school a6ed1e06-d216-4a85-b441-eaca2b5eee57
+[2026-03-04T00:20:23.739Z] [INFO]    "Rhodes College Tennessee" → school 39376852-01ce-4d32-96f9-aad3adbd249b
+[2026-03-04T00:20:23.739Z] [INFO]    "Univ of Memphis" → school 191edb88-4e8e-4800-8768-115921edb5dd
+[2026-03-04T00:20:23.739Z] [INFO]    "Columbia State CC" → school 408cf11f-67dc-4bf0-a8cc-5c06c17be716
+[2026-03-04T00:20:23.739Z] [INFO]    "Middle Tennessee State Univers" → school c87a1f6c-494a-4027-991a-e90c731f5e8d
+[2026-03-04T00:20:23.739Z] [INFO]    "Univ of Tennessee Knoxvi" → school 879fb9db-1f92-4d2f-ad67-ec6dacfcc512
+[2026-03-04T00:20:23.739Z] [INFO]    "Nashville State CC" → school c890cfb6-4b1a-405b-8901-290991c11aff
+[2026-03-04T00:20:23.739Z] [INFO]    "Volunteer State CC" → school aa5ea6ba-9cdf-4690-86af-f520d48d2cf9
+[2026-03-04T00:20:23.739Z] [INFO]    "Walters State CC" → school 83143f46-a1b9-4df1-9eaa-845d5987d618
+[2026-03-04T00:20:23.739Z] [INFO]    "Austin CC Texas" → school f2d08004-d36f-4238-b7a6-d69fccf3d9f7
+[2026-03-04T00:20:23.739Z] [INFO]    "Collin County CC" → school 33019449-e59e-46bf-abe4-d37a8af76978
+[2026-03-04T00:20:23.740Z] [INFO]    "Houston CC" → school c96efd48-619c-4537-b90d-de3e6c34a075
+[2026-03-04T00:20:23.740Z] [INFO]    "Jacksonville College" → school 80877ecf-4bb1-42f6-a7fb-af9b6c9f7ac0
+[2026-03-04T00:20:23.740Z] [INFO]    "McLennan CC" → school b88f057c-ff75-44f2-bf09-5cb5cacddcb9
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Utah" → school aa3430be-6da5-48c4-bc3f-dd4edf4309c9
+[2026-03-04T00:20:23.740Z] [INFO]    "Brigham Young University Utah" → school 33b6198c-b6e4-46ad-b383-c93df5808164
+[2026-03-04T00:20:23.740Z] [INFO]    "Salt Lake CC" → school 53ef03cb-60b1-4e38-9792-211471a0ffe3
+[2026-03-04T00:20:23.740Z] [INFO]    "San Jacinto College-Central Ca" → school 1dd65e5c-fc39-45be-b51b-861908430f58
+[2026-03-04T00:20:23.740Z] [INFO]    "San Jacinto College-South Camp" → school ea929cb9-f868-4620-a5df-b273ca8732b8
+[2026-03-04T00:20:23.740Z] [INFO]    "Tarrant County College Trinity" → school 0eccd957-f641-4aa6-9202-101226c3022f
+[2026-03-04T00:20:23.740Z] [INFO]    "Texas A & M Univ College Stati" → school e906113f-f680-479d-a2c5-2002fc9ab2c2
+[2026-03-04T00:20:23.740Z] [INFO]    "Texas State University-San Mar" → school 8681e544-7a27-47af-9559-4bac84ddfefc
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Texas at Arlingt" → school 1c2fa27b-4e5e-432a-8fb8-34cfd0408c25
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Houston-Main Cam" → school f4189509-2fc8-4f81-872a-fd2bba60bbea
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Saint Thomas Tex" → school c3fd2234-244c-4b6c-bce7-579fe05ad54a
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Texas-San Antoni" → school 0cb71b02-8434-4772-8e5f-68bc0eafae01
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Texas at Austin" → school 973aeb6b-5aa4-4b3d-9b7a-67df2ea62fe7
+[2026-03-04T00:20:23.740Z] [INFO]    "J Sargent Reynolds CC" → school bdc2b2ce-510c-4515-a3bc-47470736d79d
+[2026-03-04T00:20:23.740Z] [INFO]    "Germanna CC" → school 1f214672-a368-4cd1-91a4-04b1e7068f96
+[2026-03-04T00:20:23.740Z] [INFO]    "Central Virginia CC" → school 1d5e7f1b-e36d-44a1-8652-a0773791c6a3
+[2026-03-04T00:20:23.740Z] [INFO]    "Blue Ridge CC V" → school cb805a28-43c4-45ae-b553-6b19abe01b43
+[2026-03-04T00:20:23.740Z] [INFO]    "Mary Baldwin College" → school bcace8fc-b485-4b50-b1da-0c1427d21c32
+[2026-03-04T00:20:23.740Z] [INFO]    "Marymount University Virginia" → school d4d5d5a8-265d-4efe-b571-55317238ea7e
+[2026-03-04T00:20:23.740Z] [INFO]    "Northern Virginia CC Ann" → school b4203191-b541-41fa-a012-07f3056cf318
+[2026-03-04T00:20:23.740Z] [INFO]    "Piedmont Virginia CC" → school 18f8594f-93de-463a-8036-21fa7174574c
+[2026-03-04T00:20:23.740Z] [INFO]    "Rappahannock CC" → school 6416de2e-2eb8-4124-a930-2ed94718f482
+[2026-03-04T00:20:23.740Z] [INFO]    "Southside Virginia CC" → school 44f7646e-563a-45ac-a915-74663b49f222
+[2026-03-04T00:20:23.740Z] [INFO]    "Southwest Virginia CC" → school 245a9f61-8289-4f9b-9927-bdb5b443f5cb
+[2026-03-04T00:20:23.740Z] [INFO]    "Norwich University Vermont" → school 0b22ef68-d219-4ead-a7a6-9924067bef60
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Vermont" → school 20538992-5171-4dce-8505-bcb5db45b523
+[2026-03-04T00:20:23.740Z] [INFO]    "Tidewater CC" → school 6c04d7d4-3326-4247-99f4-27de9456b048
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Mary Washington" → school c04d2d24-6645-488f-8f84-4a4fa6e6e1a7
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Richmond" → school 79f1e566-f5af-4564-a59d-fd2c9e7c16b7
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Virginia" → school 80923d9f-d7b8-4578-a31d-37cf781598c0
+[2026-03-04T00:20:23.740Z] [INFO]    "Virginia Commonwealth Univ" → school b4685a22-249e-42cd-ba43-36f8ecc26f6c
+[2026-03-04T00:20:23.740Z] [INFO]    "Virginia Peninsula Community C" → school a9c6d145-11b8-4d30-9ec5-bdd09801a406
+[2026-03-04T00:20:23.740Z] [INFO]    "Virginia Polytechnic Institu" → school 898db7c7-055b-469f-81bd-e8dc886353af
+[2026-03-04T00:20:23.740Z] [INFO]    "Seattle Central CC" → school 573b56e5-1a47-44f1-86c7-f995a29dc261
+[2026-03-04T00:20:23.740Z] [INFO]    "Lake Washington Technical Coll" → school 5d1d23df-4b23-443e-b42d-c5e6575c6d17
+[2026-03-04T00:20:23.740Z] [INFO]    "Shoreline CC" → school c0e54d4a-f377-4000-ae1d-d762e250f067
+[2026-03-04T00:20:23.740Z] [INFO]    "South Puget Sound CC" → school dcf6fdbf-ffed-42e6-9d65-30db1ebfaa6d
+[2026-03-04T00:20:23.740Z] [INFO]    "Spokane CC" → school 83ac2756-332c-4525-b831-b142689b0343
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Wisconsin-Eau Claire" → school 03e6b1a9-2f3e-4aab-92a6-56a97ac78469
+[2026-03-04T00:20:23.740Z] [INFO]    "Univ of Washington" → school 9cd70002-6a37-47ec-aa8d-aa99f3250e9c
+[2026-03-04T00:20:23.741Z] [INFO]    "Univ of Wisconsin-Green Bay" → school 5e037f31-d3c5-4023-bca5-0d0e6f4cfff7
+[2026-03-04T00:20:23.741Z] [INFO]    "Univ of Wisconsin-Madiso" → school 0b06b437-a68c-4191-adc2-21355c72b888
+[2026-03-04T00:20:23.741Z] [INFO]    "Univ of Wisconsin-Lacrosse" → school e20ee67d-278e-4853-b6de-56f6c875315b
+[2026-03-04T00:20:23.741Z] [INFO]    "Milwaukee School of Engineerin" → school c6c5bb8c-2701-4664-a7c0-2443d851caf2
+[2026-03-04T00:20:23.741Z] [INFO]    "Southwest Wisconsin Technical" → school 3e591c9e-f8e2-4a00-94b9-5993ea876956
+[2026-03-04T00:20:23.741Z] [INFO]    "Univ of Wisconsin-Milwau" → school bfd6f8e3-e688-42d0-a64d-07f5cbea086e
+[2026-03-04T00:20:23.741Z] [INFO]    "Univ of Wisconsin-Oshkos" → school 6fb818e9-1861-4f46-8f8a-7718c65cb054
+[2026-03-04T00:20:23.741Z] [INFO]    "Univ of Wisconsin-Stout" → school f2f12046-eb39-4858-a50a-ccdd6de578e8
+[2026-03-04T00:20:23.741Z] [INFO]    "Univ of Wisconsin-Superior" → school 001a32b8-38a0-45fa-8f75-13adf0d802dd
+[2026-03-04T00:20:23.741Z] [INFO]    "West Virginia Univ Inst of Tec" → school 2ffecd78-b524-4b00-9b19-33d47c4bd6cc
+[2026-03-04T00:20:23.741Z] [INFO]    "Potomac State Coll West Vir Un" → school e68b7449-896a-43df-9fea-9a6f20b75c4c
+[2026-03-04T00:20:23.741Z] [INFO]    "Univ of Charleston" → school 8703fa7c-097c-4577-884f-70ed4bed615f
+[2026-03-04T00:20:23.741Z] [INFO]    "American Public University" → school 0d31eaf8-8779-4375-83c2-42f723106133
+[2026-03-04T00:20:23.741Z] [INFO]    "Univ of Wyoming" → school a12b57a9-3132-4c0b-b6e5-d161b4c7f525
+[2026-03-04T00:20:23.741Z] [INFO]    "Sheridan College" → school 6291d216-e62b-4f6b-b685-4eebb9c92fb1
+[2026-03-04T00:20:23.741Z] [INFO] ========================================
+
