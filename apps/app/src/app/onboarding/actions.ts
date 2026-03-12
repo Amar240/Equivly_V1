@@ -7,7 +7,7 @@ import { redirect } from "next/navigation";
 
 // Validation Schemas
 const basicsSchema = z.object({
-  first_name: z.string().min(2, "Name must be at least 2 characters"),
+  full_name: z.string().min(2, "Name must be at least 2 characters"),
   home_state: z.string().length(2, "State must be 2 characters").regex(/^[A-Z]{2}$/, "Invalid state code"),
 });
 
@@ -41,18 +41,11 @@ export async function updateOnboardingProfile(step: number, data: any) {
       parsed = basicsSchema.parse(data);
       updates = { ...updates, ...parsed };
     } else if (step === 2) {
-      // Custom validation logic for school IDs vs Unmatched names
-      // We expect data to contain school IDs if they are valid UUIDs, or raw names if not
-      // actually, the UI should send:
-      // current_school_id (uuid | null)
-      // unmatched_current_school_name (text | null)
-      // etc.
-      // But the schema above is loose. Let's refine the updates manually.
-
-      const { student_type, graduation_date, major, current_school_id, unmatched_current_school_name, target_school_id, unmatched_target_school_name } = data;
+      const { student_type, graduation_date, major, use_case, current_school_id, unmatched_current_school_name, target_school_id, unmatched_target_school_name } = data;
 
       updates.student_type = student_type;
       updates.graduation_date = graduation_date;
+      updates.use_case = use_case;
 
       if (student_type === "COLLEGE") {
         updates.current_school_id = current_school_id || null;
@@ -60,12 +53,14 @@ export async function updateOnboardingProfile(step: number, data: any) {
         updates.major = major;
       }
 
-      // Target school applies to both (HS target, or College target if transferring?)
-      // Requirement: "If High School: Target College. Optional."
-      // "If College: ... (implied no target? or maybe transfer target?)"
-      // Let's assume target is mostly for HS or College looking to transfer.
-      updates.target_school_id = target_school_id || null;
-      updates.unmatched_target_school_name = unmatched_target_school_name || null;
+      // For SAVE_MONEY, target = current (ensure consistency)
+      if (use_case === "SAVE_MONEY") {
+        updates.target_school_id = current_school_id || null;
+        updates.unmatched_target_school_name = unmatched_current_school_name || null;
+      } else {
+        updates.target_school_id = target_school_id || null;
+        updates.unmatched_target_school_name = unmatched_target_school_name || null;
+      }
 
     } else if (step === 3) {
       parsed = intentSchema.parse(data);

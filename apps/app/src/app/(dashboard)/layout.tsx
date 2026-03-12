@@ -1,5 +1,7 @@
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
+import TopNav from "@/components/dashboard/TopNav";
+import MobileNav from "@/components/dashboard/MobileNav";
 
 export default async function DashboardLayout({
   children,
@@ -16,10 +18,10 @@ export default async function DashboardLayout({
     redirect("/login");
   }
 
-  // Check profile for onboarding status
+  // Check profile for onboarding status + plan
   const { data: profile } = await supabase
     .from("profiles")
-    .select("onboarding_completed")
+    .select("onboarding_completed, full_name, plan")
     .eq("id", user.id)
     .single();
 
@@ -27,17 +29,21 @@ export default async function DashboardLayout({
     redirect("/onboarding");
   }
 
+  const userName = profile?.full_name?.split(" ")[0] || "Student";
+  const userPlan = (profile?.plan === "pro" ? "pro" : "free") as "free" | "pro";
+
   return (
     <div className="min-h-screen bg-slate-50">
-      {/* Sidebar/TopNav would go here */}
-      <nav className="bg-white border-b px-4 py-3 flex justify-between items-center">
-        <span className="font-bold text-xl">Equivly</span>
-        <div className="flex gap-4">
-          {/* Account Menu */}
-          <div className="w-8 h-8 bg-primary rounded-full" />
-        </div>
-      </nav>
-      {children}
+      {/* Top Navigation */}
+      <TopNav userName={userName} userPlan={userPlan} userEmail={user.email || ""} />
+
+      {/* Main Content */}
+      <main className="min-h-[calc(100vh-4rem)] pb-20 md:pb-0">
+        {children}
+      </main>
+
+      {/* Mobile Bottom Nav */}
+      <MobileNav />
     </div>
   );
 }
