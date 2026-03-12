@@ -57,7 +57,7 @@ const INTENTS = [
 
 // --- Schemas ---
 const step1Schema = z.object({
-  first_name: z.string().min(2, "Name is required"),
+  full_name: z.string().min(2, "Name is required"),
   home_state: z.string().length(2, "Please select a state"),
 });
 
