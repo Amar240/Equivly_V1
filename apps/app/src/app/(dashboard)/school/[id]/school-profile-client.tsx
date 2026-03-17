@@ -10,13 +10,12 @@ import {
   GraduationCap,
   ArrowRight,
   ArrowLeft,
-  CheckCircle2,
-  XCircle,
+  Search,
+  X,
 } from "lucide-react";
-import { cn } from "@repo/ui";
 import Link from "next/link";
 import type { SchoolProfile, SchoolEquivalency } from "@/app/actions/school-profile";
-import { getSchoolEquivalenciesPaginated } from "@/app/actions/school-profile";
+import { getSchoolEquivalenciesPaginated, searchSchoolEquivalencies } from "@/app/actions/school-profile";
 
 interface Props {
   school: SchoolProfile;
@@ -41,8 +40,33 @@ export default function SchoolProfileClient({
   const [equivalencies, setEquivalencies] = useState<SchoolEquivalency[]>(initialEquivalencies);
   const [page, setPage] = useState(1);
   const [isPending, startTransition] = useTransition();
+  const [searchQuery, setSearchQuery] = useState("");
+  const [searchResults, setSearchResults] = useState<SchoolEquivalency[] | null>(null);
+  const [isSearching, setIsSearching] = useState(false);
+  const searchTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const hasMore = equivalencies.length < totalEquivalencies;
+  const displayedEquivalencies = searchResults !== null ? searchResults : equivalencies;
+
+  const handleSearchChange = (value: string) => {
+    setSearchQuery(value);
+    if (searchTimeoutRef.current) clearTimeout(searchTimeoutRef.current);
+
+    if (!value.trim()) {
+      setSearchResults(null);
+      setIsSearching(false);
+      return;
+    }
+
+    setIsSearching(true);
+    searchTimeoutRef.current = setTimeout(() => {
+      startTransition(async () => {
+        const result = await searchSchoolEquivalencies(school.id, value.trim());
+        setSearchResults(result.error ? [] : result.data);
+        setIsSearching(false);
+      });
+    }, 300);
+  };
 
   const handleLoadMore = () => {
     startTransition(async () => {
@@ -322,13 +346,38 @@ export default function SchoolProfileClient({
       </Card>
 
       {/* Equivalencies at this school */}
-      {equivalencies.length > 0 && (
+      {(equivalencies.length > 0 || searchQuery) && (
         <div className="space-y-3">
-          <h2 className="text-xl font-black text-slate-800">
-            Transfer Equivalencies ({totalEquivalencies})
-          </h2>
+          <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+            <h2 className="text-xl font-black text-slate-800 shrink-0">
+              Transfer Equivalencies ({totalEquivalencies})
+            </h2>
+            <div className="relative flex-1 max-w-sm">
+              <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 pointer-events-none" />
+              <input
+                type="text"
+                placeholder="Search courses..."
+                value={searchQuery}
+                onChange={(e) => handleSearchChange(e.target.value)}
+                className="w-full pl-9 pr-8 py-2 text-sm font-medium border-2 border-slate-100 rounded-xl bg-white focus:outline-none focus:border-primary/30 transition-colors"
+              />
+              {searchQuery && (
+                <button
+                  onClick={() => handleSearchChange("")}
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 transition-colors"
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              )}
+            </div>
+          </div>
+
+          {isSearching && (
+            <p className="text-sm font-bold text-slate-400">Searching...</p>
+          )}
+
           <div className="space-y-2">
-            {equivalencies.map((eq) => (
+            {displayedEquivalencies.map((eq) => (
               <Card key={eq.equivalency_id} className="border-2 border-slate-100 rounded-xl hover:border-slate-200 transition-all">
                 <CardContent className="p-4 flex items-center gap-4">
                   <div className="flex-1 min-w-0">
@@ -353,10 +402,15 @@ export default function SchoolProfileClient({
                 </CardContent>
               </Card>
             ))}
+            {searchResults !== null && searchResults.length === 0 && !isSearching && (
+              <p className="text-sm font-bold text-slate-400 py-4 text-center">
+                No courses found matching &quot;{searchQuery}&quot;
+              </p>
+            )}
           </div>
 
-          {/* Pagination */}
-          {hasMore && (
+          {/* Pagination — hidden while searching */}
+          {!searchQuery && hasMore && (
             <div className="pt-4 flex justify-center">
               <Button
                 variant="outline"

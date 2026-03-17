@@ -106,7 +106,7 @@ export default function TopNav({ userName = "Student", userPlan = "free", userEm
                 <div className="flex items-center gap-3">
                     {/* Pro Upgrade CTA (only for free users) */}
                     {userPlan === "free" && (
-                        <button onClick={() => router.push("/settings")} className="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary/5 border border-primary/10 text-primary text-xs font-extrabold hover:bg-primary/10 transition-colors">
+                        <button onClick={() => router.push("/settings?scroll=pricing")} className="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary/5 border border-primary/10 text-primary text-xs font-extrabold hover:bg-primary/10 transition-colors">
                             <Crown className="w-3.5 h-3.5" />
                             Upgrade
                         </button>
@@ -164,7 +164,7 @@ export default function TopNav({ userName = "Student", userPlan = "free", userEm
                                     </Link>
 
                                     {userPlan === "free" && (
-                                        <button onClick={() => router.push("/settings")} className="flex items-center gap-3 px-4 py-2.5 text-sm font-bold text-primary hover:bg-primary/5 transition-colors w-full text-left">
+                                        <button onClick={() => router.push("/settings?scroll=pricing")} className="flex items-center gap-3 px-4 py-2.5 text-sm font-bold text-primary hover:bg-primary/5 transition-colors w-full text-left">
                                             <Crown className="w-4 h-4" />
                                             Upgrade to Pro
                                         </button>

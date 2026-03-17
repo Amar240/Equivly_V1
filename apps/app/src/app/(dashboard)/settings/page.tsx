@@ -6,13 +6,13 @@ import SettingsClient from "./settings-client";
 export default async function SettingsPage({
   searchParams,
 }: {
-  searchParams: Promise<{ session_id?: string; upgraded?: string }>;
+  searchParams: Promise<{ session_id?: string; upgraded?: string; scroll?: string }>;
 }) {
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login");
 
-  const { session_id, upgraded } = await searchParams;
+  const { session_id, upgraded, scroll } = await searchParams;
 
   if (session_id) {
     try {
@@ -33,5 +33,5 @@ export default async function SettingsPage({
     redirect("/settings?upgraded=true");
   }
 
-  return <SettingsClient upgraded={!!upgraded} />;
+  return <SettingsClient upgraded={!!upgraded} scrollToPricing={scroll === "pricing"} />;
 }

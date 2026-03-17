@@ -14,13 +14,8 @@ import { getProfile, updateProfile, type ProfileData } from "@/app/actions/profi
 import { createCheckoutSession, createPortalSession } from "@/app/actions/stripe";
 import { PRICING_TIERS } from "@/lib/pricing";
 
-const USE_CASE_LABELS: Record<string, string> = {
-  SAVE_MONEY: "Take courses elsewhere",
-  TRANSFER: "Transfer to a new school",
-  EXPLORE: "Explore credit options",
-};
 
-export default function SettingsClient({ upgraded }: { upgraded?: boolean }) {
+export default function SettingsClient({ upgraded, scrollToPricing }: { upgraded?: boolean; scrollToPricing?: boolean }) {
   const router = useRouter();
   const [profile, setProfile] = useState<ProfileData | null>(null);
   const [isLoading, setIsLoading] = useState(true);
@@ -32,8 +27,6 @@ export default function SettingsClient({ upgraded }: { upgraded?: boolean }) {
   const [fullName, setFullName] = useState("");
   const [homeState, setHomeState] = useState("");
   const [major, setMajor] = useState("");
-  const [useCase, setUseCase] = useState("");
-  const [academicSystem, setAcademicSystem] = useState("");
 
   useEffect(() => {
     loadProfile();
@@ -52,8 +45,6 @@ export default function SettingsClient({ upgraded }: { upgraded?: boolean }) {
       setFullName(result.data.full_name || "");
       setHomeState(result.data.home_state || "");
       setMajor(result.data.major || "");
-      setUseCase(result.data.use_case || "");
-      setAcademicSystem(result.data.academic_system || "semester");
     }
     setIsLoading(false);
   }
@@ -64,8 +55,6 @@ export default function SettingsClient({ upgraded }: { upgraded?: boolean }) {
         full_name: fullName.trim() || undefined,
         home_state: homeState.trim() || undefined,
         major: major.trim() || undefined,
-        use_case: useCase || undefined,
-        academic_system: academicSystem || undefined,
       });
       if (result.error) {
         toast.error(result.error);
@@ -100,7 +89,7 @@ export default function SettingsClient({ upgraded }: { upgraded?: boolean }) {
   }
 
   const isPro = profile?.plan === "pro";
-  const displayName = fullName?.split(" ")[0] || "Student";
+  const displayName = fullName?.trim() || "Student";
   const displayEmail = profile?.email || "";
 
   if (isLoading) {
@@ -213,51 +202,6 @@ export default function SettingsClient({ upgraded }: { upgraded?: boolean }) {
             )}
           </div>
 
-          {/* Use Case Selector */}
-          <div className="space-y-2">
-            <Label className="text-xs font-black text-slate-400 uppercase tracking-wider">
-              What are you using Equivly for?
-            </Label>
-            <div className="flex flex-wrap gap-2">
-              {Object.entries(USE_CASE_LABELS).map(([value, label]) => (
-                <button
-                  key={value}
-                  onClick={() => setUseCase(value)}
-                  className={cn(
-                    "px-4 py-2 rounded-xl text-sm font-bold transition-all",
-                    useCase === value
-                      ? "bg-primary text-white shadow-md shadow-primary/20"
-                      : "bg-white border-2 border-slate-100 text-slate-500 hover:border-slate-200"
-                  )}
-                >
-                  {label}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {/* Academic System */}
-          <div className="space-y-2">
-            <Label className="text-xs font-black text-slate-400 uppercase tracking-wider">
-              Academic System
-            </Label>
-            <div className="flex gap-2">
-              {["semester", "quarter"].map((sys) => (
-                <button
-                  key={sys}
-                  onClick={() => setAcademicSystem(sys)}
-                  className={cn(
-                    "px-4 py-2 rounded-xl text-sm font-bold capitalize transition-all",
-                    academicSystem === sys
-                      ? "bg-primary text-white shadow-md shadow-primary/20"
-                      : "bg-white border-2 border-slate-100 text-slate-500 hover:border-slate-200"
-                  )}
-                >
-                  {sys}s
-                </button>
-              ))}
-            </div>
-          </div>
 
           <Button
             onClick={handleSave}
@@ -275,7 +219,7 @@ export default function SettingsClient({ upgraded }: { upgraded?: boolean }) {
       </Card>
 
       {/* Plan Section */}
-      <Card className="border-2 border-primary/20 rounded-2xl bg-gradient-to-br from-primary/5 to-accent/50 overflow-hidden">
+      <Card id="pricing" ref={scrollToPricing ? (el: HTMLDivElement | null) => { if (el) el.scrollIntoView({ behavior: "smooth" }); } : undefined} className="border-2 border-primary/20 rounded-2xl bg-gradient-to-br from-primary/5 to-accent/50 overflow-hidden">
         <CardHeader>
           <CardTitle className="text-xs font-black text-primary uppercase tracking-wider flex items-center gap-2">
             <Crown className="w-4 h-4" />
@@ -350,7 +294,7 @@ export default function SettingsClient({ upgraded }: { upgraded?: boolean }) {
           {!isPro && (
             <div className="space-y-3 pt-2">
               <p className="text-xs font-black text-slate-400 uppercase tracking-wider">Choose a plan</p>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div className="grid grid-cols-2 gap-3">
                 {PRICING_TIERS.map((tier) => (
                   <button
                     key={tier.id}

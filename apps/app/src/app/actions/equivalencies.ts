@@ -21,12 +21,17 @@ export interface EquivalencyResult {
   source_course_id: string;
   source_code: string;
   source_title: string | null;
-  source_school_id: string;
-  source_school_name: string;
+  /** Null for free-tier users — redacted server-side */
+  source_school_id: string | null;
+  /** Null for free-tier users — redacted server-side */
+  source_school_name: string | null;
   source_school_city: string | null;
   source_school_state: string;
+  /** Null for free-tier users — redacted server-side */
   source_school_website: string | null;
+  /** Null for free-tier users — redacted server-side */
   source_school_latitude: number | null;
+  /** Null for free-tier users — redacted server-side */
   source_school_longitude: number | null;
   source_cost_per_credit_in_state: number | null;
   source_cost_per_credit_out_of_state: number | null;
@@ -36,12 +41,16 @@ export interface EquivalencyResult {
   target_course_id: string;
   target_code: string;
   target_title: string | null;
-  target_school_id: string;
-  target_school_name: string;
+  /** Null for free-tier users — redacted server-side */
+  target_school_id: string | null;
+  /** Null for free-tier users — redacted server-side */
+  target_school_name: string | null;
   target_school_state: string;
   target_cost_per_credit_in_state: number | null;
   target_cost_per_credit_out_of_state: number | null;
   is_bookmarked: boolean;
+  /** True when this result has been redacted due to free-tier limits */
+  is_locked: boolean;
 }
 
 export interface SearchFilters {
@@ -145,6 +154,15 @@ export async function getCourseEquivalencies(
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) return { data: [], total: 0, error: "Unauthorized" };
+
+  // Check user plan — free users get limited, redacted results
+  const { data: profile } = await supabase
+    .from("profiles")
+    .select("plan")
+    .eq("id", user.id)
+    .single();
+  const isPro = profile?.plan === "pro";
+  const FREE_LIMIT = 3;
 
   // Get bookmarks
   const { data: bookmarks } = await supabase
@@ -250,7 +268,21 @@ export async function getCourseEquivalencies(
       return bSavings - aSavings;
     });
 
-  return { data: results, total: totalCount || 0, error: null };
+  const gatedResults = isPro
+    ? results
+    : results.slice(0, FREE_LIMIT).map((r) => ({
+        ...r,
+        source_school_id: null,
+        source_school_name: null,
+        source_school_website: null,
+        source_school_latitude: null,
+        source_school_longitude: null,
+        target_school_id: null,
+        target_school_name: null,
+        is_locked: true,
+      }));
+
+  return { data: gatedResults, total: totalCount || 0, error: null };
 }
 
 // --- Shared mapper ---
@@ -288,5 +320,6 @@ function mapEquivalency(eq: any, bookmarkedIds: Set<string>): EquivalencyResult 
     target_cost_per_credit_in_state: target.school.cost_per_credit_in_state ? Number(target.school.cost_per_credit_in_state) : null,
     target_cost_per_credit_out_of_state: target.school.cost_per_credit_out_of_state ? Number(target.school.cost_per_credit_out_of_state) : null,
     is_bookmarked: bookmarkedIds.has(eq.id),
+    is_locked: false,
   };
 }

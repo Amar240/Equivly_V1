@@ -1,13 +1,13 @@
 "use client";
 
-import { useState, useTransition, useEffect, useCallback } from "react";
-import { useRouter } from "next/navigation";
+import { useState, useTransition, useEffect, useCallback, useRef } from "react";
+import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import { Card, CardContent, Button, Input } from "@repo/ui";
 import {
   Search,
   SlidersHorizontal,
   ArrowRight,
-  ArrowLeft,
+
   Bookmark,
   BookmarkCheck,
   MapPin,
@@ -15,7 +15,7 @@ import {
   ExternalLink,
   Lock,
   Loader2,
-  X,
+
   GraduationCap,
   ArrowLeftRight,
   ChevronLeft,
@@ -68,6 +68,8 @@ export default function ExplorerClient({
   initialQuery = "",
 }: ExplorerClientProps) {
   const router = useRouter();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
 
   // --- State ---
   const [mode, setMode] = useState<"replacement" | "transfer">(
@@ -91,8 +93,10 @@ export default function ExplorerClient({
   const [showFilters, setShowFilters] = useState(false);
   const [selectedStates, setSelectedStates] = useState<string[]>([]);
   const [schoolType, setSchoolType] = useState<"all" | "college" | "community_college">("all");
+  const [schoolSearch, setSchoolSearch] = useState("");
 
   const [isPending, startTransition] = useTransition();
+  const isInitialMount = useRef(true);
 
   // --- Add to Planner ---
   const [plannerEqId, setPlannerEqId] = useState<string | null>(null);
@@ -114,7 +118,7 @@ export default function ExplorerClient({
       custom_code: eq.source_code,
       custom_title: eq.source_title || undefined,
       is_transfer: true,
-      source_school_name: eq.source_school_name,
+      source_school_name: eq.source_school_name ?? undefined,
       equivalency_id: eq.equivalency_id,
     });
     if (result.error) toast.error(result.error);
@@ -132,6 +136,19 @@ export default function ExplorerClient({
     const timer = setTimeout(() => setDebouncedQuery(searchQuery), 300);
     return () => clearTimeout(timer);
   }, [searchQuery]);
+
+  // --- Sync debouncedQuery to ?q= URL param so back navigation restores search context ---
+  useEffect(() => {
+    const params = new URLSearchParams(searchParams.toString());
+    const currentQ = params.get("q") ?? "";
+    if (debouncedQuery.trim() === currentQ) return;
+    if (debouncedQuery.trim()) {
+      params.set("q", debouncedQuery.trim());
+    } else {
+      params.delete("q");
+    }
+    router.replace(`${pathname}?${params.toString()}`, { scroll: false });
+  }, [debouncedQuery]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // --- Level 1: Fetch courses only when there's a query ---
   const fetchCourses = useCallback(async () => {
@@ -152,10 +169,22 @@ export default function ExplorerClient({
   }, [schoolId, debouncedQuery, mode]);
 
   useEffect(() => {
+    // On initial mount, preserve the ?course= param so browser back navigation restores the selection
+    if (isInitialMount.current) {
+      isInitialMount.current = false;
+      fetchCourses();
+      return;
+    }
     // Reset to level 1 when query or mode changes
     setSelectedCourse(null);
     setEquivalencies([]);
     setCurrentPage(1);
+    // Clear course param from URL without pushing a history entry
+    const params = new URLSearchParams(searchParams.toString());
+    if (params.has("course")) {
+      params.delete("course");
+      router.replace(`${pathname}?${params.toString()}`, { scroll: false });
+    }
     fetchCourses();
   }, [fetchCourses]);
 
@@ -203,18 +232,33 @@ export default function ExplorerClient({
     }
   }, [currentPage]);
 
+  // Sync selectedCourse with URL — handles browser back/forward
+  useEffect(() => {
+    const courseId = searchParams.get("course");
+    if (!courseId && selectedCourse) {
+      setSelectedCourse(null);
+      setEquivalencies([]);
+      setCurrentPage(1);
+    } else if (courseId && courses.length > 0 && selectedCourse?.course_id !== courseId) {
+      const match = courses.find((c) => c.course_id === courseId);
+      if (match) setSelectedCourse(match);
+    }
+  }, [searchParams, courses]);
+
   // --- Handlers ---
   function handleSelectCourse(course: CourseMatch) {
-    setSelectedCourse(course);
+    const params = new URLSearchParams(searchParams.toString());
+    params.set("course", course.course_id);
+    router.push(`${pathname}?${params.toString()}`, { scroll: false });
     setShowFilters(false);
     setSelectedStates([]);
     setSchoolType("all");
+    setSchoolSearch("");
   }
 
   function handleBack() {
-    setSelectedCourse(null);
-    setEquivalencies([]);
-    setCurrentPage(1);
+    router.back();
+    // State reset is handled by the searchParams useEffect above
   }
 
   const handleBookmark = async (equivalencyId: string) => {
@@ -246,8 +290,13 @@ export default function ExplorerClient({
   };
 
   const totalPages = Math.ceil(totalEquivalencies / PAGE_SIZE);
-  const visibleEquivalencies = userPlan === "free" ? equivalencies.slice(0, FREE_LIMIT) : equivalencies;
-  const hiddenCount = userPlan === "free" ? Math.max(equivalencies.length - FREE_LIMIT, 0) : 0;
+  const visibleEquivalencies = schoolSearch.trim()
+    ? equivalencies.filter((eq) => {
+        const name = (mode === "replacement" ? eq.source_school_name : eq.target_school_name) ?? "";
+        return name.toLowerCase().includes(schoolSearch.trim().toLowerCase());
+      })
+    : equivalencies;
+  const hiddenCount = userPlan === "free" ? Math.max(totalEquivalencies - FREE_LIMIT, 0) : 0;
 
   return (
     <div className="p-6 md:p-8 pt-8 md:pt-12 max-w-6xl mx-auto w-full space-y-6">
@@ -458,6 +507,15 @@ export default function ExplorerClient({
 
           {/* Search + Filters */}
           <div className="flex gap-3">
+            <div className="relative flex-1">
+              <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 pointer-events-none" />
+              <Input
+                placeholder="Search by school name..."
+                value={schoolSearch}
+                onChange={(e) => setSchoolSearch(e.target.value)}
+                className="h-10 pl-9 rounded-xl border-2 border-slate-200 font-medium focus-visible:border-primary/50 focus-visible:ring-4 focus-visible:ring-primary/10"
+              />
+            </div>
             <Button
               variant="outline"
               onClick={() => setShowFilters(!showFilters)}
@@ -565,13 +623,13 @@ export default function ExplorerClient({
                   : (eq.target_cost_per_credit_out_of_state || eq.target_cost_per_credit_in_state);
 
                 const savings = targetCost && sourceCost
-                  ? Math.max((targetCost - sourceCost) * 3, 0)
+                  ? Math.round(Math.max((targetCost - sourceCost) * 3, 0) * 100) / 100
                   : null;
 
                 return (
                   <div
                     key={eq.equivalency_id}
-                    className="group bg-white rounded-2xl border-2 border-slate-100 hover:border-slate-200 hover:shadow-lg hover:shadow-slate-100/80 transition-all overflow-hidden"
+                    className="group bg-white rounded-2xl border-2 border-slate-100 hover:border-slate-200 hover:shadow-lg hover:shadow-slate-100/80 transition-all"
                   >
                     <div className="p-5">
                       <div className="flex flex-col md:flex-row md:items-start gap-4">
@@ -593,19 +651,27 @@ export default function ExplorerClient({
                               <GraduationCap className="w-4 h-4 text-slate-400" />
                             </div>
                             <div className="min-w-0">
-                              {userPlan === "pro" ? (
-                                <Link
-                                  href={`/school/${mode === "replacement" ? eq.source_school_id : eq.target_school_id}`}
-                                  onClick={(e) => e.stopPropagation()}
-                                  className="text-sm font-bold text-primary hover:text-primary/80 hover:underline transition-colors truncate block"
-                                >
-                                  {mode === "replacement" ? eq.source_school_name : eq.target_school_name}
-                                </Link>
-                              ) : (
-                                <p className="text-sm font-bold text-slate-500 blur-sm select-none">
-                                  {mode === "replacement" ? eq.source_school_name : eq.target_school_name}
-                                </p>
-                              )}
+                              {(() => {
+                                const schoolId = mode === "replacement" ? eq.source_school_id : eq.target_school_id;
+                                const schoolName = mode === "replacement" ? eq.source_school_name : eq.target_school_name;
+                                if (schoolId && schoolName) {
+                                  return (
+                                    <Link
+                                      href={`/school/${schoolId}`}
+                                      onClick={(e) => e.stopPropagation()}
+                                      className="text-sm font-bold text-primary hover:text-primary/80 hover:underline transition-colors truncate block"
+                                    >
+                                      {schoolName}
+                                    </Link>
+                                  );
+                                }
+                                return (
+                                  <span className="inline-flex items-center gap-1 text-sm font-bold text-slate-400 blur-sm select-none">
+                                    <Lock className="w-3 h-3 shrink-0" />
+                                    Pro only
+                                  </span>
+                                );
+                              })()}
                               {eq.source_school_city && mode === "replacement" && (
                                 <p className="text-xs font-medium text-slate-400 flex items-center gap-1">
                                   <MapPin className="w-3 h-3 shrink-0" />
@@ -656,7 +722,7 @@ export default function ExplorerClient({
                           )}
 
                           <div className="flex gap-2">
-                            {eq.source_school_website && userPlan === "pro" && mode === "replacement" && (
+                            {eq.source_school_website && mode === "replacement" && (
                               <a
                                 href={eq.source_school_website.startsWith("http") ? eq.source_school_website : `https://${eq.source_school_website}`}
                                 target="_blank"
@@ -676,8 +742,8 @@ export default function ExplorerClient({
                                 eq.is_bookmarked
                                   ? "bg-orange-50 border-2 border-orange-200 text-orange-500"
                                   : userPlan === "free"
-                                    ? "bg-slate-50 border-2 border-slate-100 text-slate-300 cursor-not-allowed"
-                                    : "bg-white border-2 border-slate-100 text-slate-300 hover:border-slate-200 hover:text-slate-500"
+                                    ? "bg-slate-50 border-2 border-slate-100 text-slate-400 cursor-not-allowed"
+                                    : "bg-white border-2 border-slate-100 text-slate-400 hover:border-primary/30 hover:text-primary"
                               )}
                             >
                               {eq.is_bookmarked ? (
@@ -689,13 +755,21 @@ export default function ExplorerClient({
                             {/* Add to Planner */}
                             <div className="relative">
                               <button
-                                onClick={() => openPlannerPicker(eq.equivalency_id)}
-                                title="Add to Planner"
+                                onClick={() => {
+                                  if (userPlan === "free") {
+                                    toast.error("Upgrade to Pro to add courses to your planner");
+                                    return;
+                                  }
+                                  openPlannerPicker(eq.equivalency_id);
+                                }}
+                                title={userPlan === "free" ? "Upgrade to Pro" : "Add to Planner"}
                                 className={cn(
                                   "w-9 h-9 rounded-xl flex items-center justify-center transition-all",
-                                  plannerEqId === eq.equivalency_id
-                                    ? "bg-primary/10 border-2 border-primary/30 text-primary"
-                                    : "bg-white border-2 border-slate-100 text-slate-400 hover:border-primary/30 hover:text-primary"
+                                  userPlan === "free"
+                                    ? "bg-slate-50 border-2 border-slate-100 text-slate-400 cursor-not-allowed"
+                                    : plannerEqId === eq.equivalency_id
+                                      ? "bg-primary/10 border-2 border-primary/30 text-primary"
+                                      : "bg-white border-2 border-slate-100 text-slate-400 hover:border-primary/30 hover:text-primary"
                                 )}
                               >
                                 <CalendarPlus className="w-4 h-4" />

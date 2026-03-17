@@ -8,7 +8,6 @@ export interface ProfileData {
   home_state: string | null;
   major: string | null;
   use_case: string | null;
-  academic_system: string | null;
   plan: string | null;
   current_school_id: string | null;
   current_school_name: string | null;
@@ -26,7 +25,7 @@ export async function getProfile(): Promise<{ data: ProfileData | null; error: s
     .from("profiles")
     .select(`
       full_name, home_state, major,
-      use_case, academic_system, plan, email,
+      use_case, plan, email,
       current_school_id, target_school_id
     `)
     .eq("id", user.id)
@@ -63,7 +62,6 @@ export async function getProfile(): Promise<{ data: ProfileData | null; error: s
       home_state: profile.home_state,
       major: profile.major,
       use_case: profile.use_case,
-      academic_system: profile.academic_system,
       plan: profile.plan,
       current_school_id: profile.current_school_id,
       current_school_name: currentSchoolName,
@@ -81,7 +79,6 @@ export async function updateProfile(updates: {
   home_state?: string;
   major?: string;
   use_case?: string;
-  academic_system?: string;
 }) {
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();

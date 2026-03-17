@@ -21,7 +21,6 @@ import {
   deleteSemester,
   addPlannedCourse,
   removePlannedCourse,
-  updateAcademicSystem,
   type Semester,
 } from "@/app/actions/planner";
 
@@ -32,26 +31,16 @@ const SEMESTER_TERMS = [
   { value: "winter", label: "Winter" },
 ];
 
-const QUARTER_TERMS = [
-  { value: "fall", label: "Fall" },
-  { value: "winter", label: "Winter" },
-  { value: "spring", label: "Spring" },
-  { value: "summer", label: "Summer" },
-];
-
 interface PlannerClientProps {
-  academicSystem: "semester" | "quarter";
   schoolName: string | null;
   schoolId: string | null;
 }
 
 export default function PlannerClient({
-  academicSystem: initialSystem,
   schoolName,
   schoolId,
 }: PlannerClientProps) {
   const [semesters, setSemesters] = useState<Semester[]>([]);
-  const [academicSystem, setAcademicSystem] = useState(initialSystem);
   const [isLoading, setIsLoading] = useState(true);
   const [isPending, startTransition] = useTransition();
   const [showAddTerm, setShowAddTerm] = useState(false);
@@ -62,8 +51,8 @@ export default function PlannerClient({
   const [newCourseTitle, setNewCourseTitle] = useState("");
   const [newCourseCredits, setNewCourseCredits] = useState("3");
 
-  const termLabel = academicSystem === "quarter" ? "Quarter" : "Semester";
-  const terms = academicSystem === "quarter" ? QUARTER_TERMS : SEMESTER_TERMS;
+  const termLabel = "Semester";
+  const terms = SEMESTER_TERMS;
 
   useEffect(() => {
     loadSemesters();
@@ -78,14 +67,6 @@ export default function PlannerClient({
       setSemesters(result.data);
     }
     setIsLoading(false);
-  }
-
-  async function handleSystemChange(system: "semester" | "quarter") {
-    setAcademicSystem(system);
-    startTransition(async () => {
-      const result = await updateAcademicSystem(system);
-      if (result.error) toast.error(result.error);
-    });
   }
 
   async function handleAddTerm() {
@@ -186,31 +167,6 @@ export default function PlannerClient({
           </p>
         </div>
 
-        {/* Academic System Toggle */}
-        <div className="flex gap-2 bg-slate-50/80 p-1 rounded-xl border border-slate-100 w-fit shrink-0">
-          <button
-            onClick={() => handleSystemChange("semester")}
-            className={cn(
-              "px-4 py-2 rounded-lg text-sm font-bold transition-all",
-              academicSystem === "semester"
-                ? "bg-white text-primary shadow-sm border border-slate-100"
-                : "text-slate-500 hover:text-slate-700"
-            )}
-          >
-            Semesters
-          </button>
-          <button
-            onClick={() => handleSystemChange("quarter")}
-            className={cn(
-              "px-4 py-2 rounded-lg text-sm font-bold transition-all",
-              academicSystem === "quarter"
-                ? "bg-white text-primary shadow-sm border border-slate-100"
-                : "text-slate-500 hover:text-slate-700"
-            )}
-          >
-            Quarters
-          </button>
-        </div>
       </div>
 
       {/* Stats Bar */}

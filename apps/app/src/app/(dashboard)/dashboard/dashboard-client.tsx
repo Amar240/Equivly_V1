@@ -13,8 +13,6 @@ import {
   X,
   ArrowRight,
   Loader2,
-  MessageSquarePlus,
-  Send,
   Sparkles,
   BookOpen,
 } from "lucide-react";
@@ -26,7 +24,6 @@ import {
   addNote,
   toggleNote,
   deleteNote,
-  submitFeedback,
   type Note,
 } from "@/app/actions/notes";
 
@@ -52,9 +49,6 @@ export default function DashboardClient({
   const [isPending, startTransition] = useTransition();
   const [newNoteTitle, setNewNoteTitle] = useState("");
   const [showAddNote, setShowAddNote] = useState(false);
-  const [showFeedback, setShowFeedback] = useState(false);
-  const [feedbackType, setFeedbackType] = useState("suggestion");
-  const [feedbackMessage, setFeedbackMessage] = useState("");
 
   const greetingText =
     useCase === "TRANSFER"
@@ -103,20 +97,6 @@ export default function DashboardClient({
     startTransition(async () => {
       const result = await deleteNote(id);
       if (result.error) toast.error(result.error);
-    });
-  }
-
-  async function handleSubmitFeedback() {
-    if (!feedbackMessage.trim()) return;
-    startTransition(async () => {
-      const result = await submitFeedback(feedbackType, feedbackMessage.trim());
-      if (result.error) {
-        toast.error(result.error);
-      } else {
-        toast.success("Thank you for your feedback!");
-        setFeedbackMessage("");
-        setShowFeedback(false);
-      }
     });
   }
 
@@ -328,70 +308,6 @@ export default function DashboardClient({
             </CardContent>
           </Card>
 
-          {/* Feedback */}
-          <Card className="border-2 border-slate-100 rounded-2xl">
-            <CardContent className="p-5 space-y-3">
-              <div className="flex items-center justify-between">
-                <h2 className="font-black text-slate-800 flex items-center gap-2">
-                  <MessageSquarePlus className="w-5 h-5 text-primary" />
-                  Feedback
-                </h2>
-              </div>
-              {!showFeedback ? (
-                <button
-                  onClick={() => setShowFeedback(true)}
-                  className="w-full flex items-center justify-center gap-2 p-3 rounded-xl border-2 border-dashed border-slate-200 text-sm font-bold text-slate-400 hover:border-primary/30 hover:text-primary hover:bg-primary/5 transition-all"
-                >
-                  <MessageSquarePlus className="w-4 h-4" />
-                  Share your thoughts
-                </button>
-              ) : (
-                <div className="space-y-3 animate-in fade-in duration-200">
-                  <div className="flex gap-2">
-                    {["suggestion", "bug", "feature"].map((type) => (
-                      <button
-                        key={type}
-                        onClick={() => setFeedbackType(type)}
-                        className={cn(
-                          "px-3 py-1.5 rounded-lg text-xs font-bold capitalize transition-all",
-                          feedbackType === type
-                            ? "bg-primary text-white"
-                            : "bg-slate-50 text-slate-500 border border-slate-100 hover:border-slate-200"
-                        )}
-                      >
-                        {type}
-                      </button>
-                    ))}
-                  </div>
-                  <textarea
-                    placeholder="Tell us what's on your mind..."
-                    value={feedbackMessage}
-                    onChange={(e) => setFeedbackMessage(e.target.value)}
-                    className="w-full h-20 rounded-xl border-2 border-slate-200 p-3 text-sm resize-none focus:border-primary/50 focus:ring-4 focus:ring-primary/10 transition-all outline-none"
-                  />
-                  <div className="flex gap-2">
-                    <Button
-                      size="sm"
-                      className="flex-1 h-9 rounded-lg text-xs font-bold"
-                      onClick={handleSubmitFeedback}
-                      disabled={isPending || !feedbackMessage.trim()}
-                    >
-                      <Send className="w-3.5 h-3.5 mr-1" />
-                      Send
-                    </Button>
-                    <Button
-                      size="sm"
-                      variant="ghost"
-                      className="h-9 rounded-lg text-xs font-bold text-slate-400"
-                      onClick={() => setShowFeedback(false)}
-                    >
-                      Cancel
-                    </Button>
-                  </div>
-                </div>
-              )}
-            </CardContent>
-          </Card>
         </div>
       </div>
     </div>

@@ -274,7 +274,7 @@ export function OnboardingForm() {
   const [formData, setFormData] = useState({
     full_name: "",
     home_state: "",
-    student_type: "HIGH_SCHOOL" as "HIGH_SCHOOL" | "COLLEGE",
+    student_type: "COLLEGE" as "HIGH_SCHOOL" | "COLLEGE",
     use_case: null as "SAVE_MONEY" | "TRANSFER" | "EXPLORE" | null,
     current_college: { ...EMPTY_SCHOOL } as SchoolValue,
     target_college: { ...EMPTY_SCHOOL } as SchoolValue,
@@ -308,8 +308,9 @@ export function OnboardingForm() {
 
     // Validate Step 2
     if (step === 2) {
-      if (!formData.graduation_date) {
-        toast.error("Please enter your expected graduation date");
+      const [gradYear, gradMonth] = (formData.graduation_date || "").split("-");
+      if (!gradYear || !gradMonth || gradYear.startsWith("-") || gradMonth.startsWith("-")) {
+        toast.error("Please select your expected graduation month and year");
         return;
       }
       if (formData.student_type === "COLLEGE") {
@@ -497,20 +498,6 @@ export function OnboardingForm() {
             >
               <div>
                 <RadioGroupItem
-                  value="HIGH_SCHOOL"
-                  id="hs"
-                  className="peer sr-only"
-                />
-                <Label
-                  htmlFor="hs"
-                  className="flex flex-col items-center justify-between rounded-2xl border-2 border-slate-100 bg-white p-6 hover:bg-slate-50 hover:border-slate-200 peer-data-[state=checked]:border-primary peer-data-[state=checked]:bg-primary/5 peer-data-[state=checked]:text-primary cursor-pointer transition-all h-full"
-                >
-                  <span className="text-4xl mb-3">🎓</span>
-                  <span className="font-bold text-lg">High School</span>
-                </Label>
-              </div>
-              <div>
-                <RadioGroupItem
                   value="COLLEGE"
                   id="col"
                   className="peer sr-only"
@@ -521,6 +508,20 @@ export function OnboardingForm() {
                 >
                   <span className="text-4xl mb-3">🏫</span>
                   <span className="font-bold text-lg">College</span>
+                </Label>
+              </div>
+              <div>
+                <RadioGroupItem
+                  value="HIGH_SCHOOL"
+                  id="hs"
+                  className="peer sr-only"
+                />
+                <Label
+                  htmlFor="hs"
+                  className="flex flex-col items-center justify-between rounded-2xl border-2 border-slate-100 bg-white p-6 hover:bg-slate-50 hover:border-slate-200 peer-data-[state=checked]:border-primary peer-data-[state=checked]:bg-primary/5 peer-data-[state=checked]:text-primary cursor-pointer transition-all h-full"
+                >
+                  <span className="text-4xl mb-3">🎓</span>
+                  <span className="font-bold text-lg">High School</span>
                 </Label>
               </div>
             </RadioGroup>
@@ -645,14 +646,47 @@ export function OnboardingForm() {
                 <Label className="text-slate-500 font-bold ml-1 uppercase text-xs tracking-wider">
                   Expected Graduation
                 </Label>
-                <Input
-                  type="month"
-                  value={formData.graduation_date}
-                  onChange={(e) =>
-                    updateField("graduation_date", e.target.value)
-                  }
-                  className="h-14 rounded-2xl border-2 border-slate-200 bg-white px-4 text-lg font-medium outline-none placeholder:text-slate-400 focus-visible:border-primary/50 focus-visible:ring-4 focus-visible:ring-primary/10 transition-all text-slate-700"
-                />
+                <div className="grid grid-cols-2 gap-3">
+                  <Select
+                    value={formData.graduation_date ? formData.graduation_date.split("-")[1] : ""}
+                    onValueChange={(month) => {
+                      const year = formData.graduation_date ? formData.graduation_date.split("-")[0] : "";
+                      if (year) updateField("graduation_date", `${year}-${month}`);
+                      else updateField("graduation_date", `-${month}`);
+                    }}
+                  >
+                    <SelectTrigger className="h-14 rounded-2xl border-2 border-slate-200 bg-white px-4 text-base font-medium outline-none focus:ring-4 focus:ring-primary/10 focus:border-primary/50 text-slate-700">
+                      <SelectValue placeholder="Month" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      {[
+                        ["01", "January"], ["02", "February"], ["03", "March"],
+                        ["04", "April"], ["05", "May"], ["06", "June"],
+                        ["07", "July"], ["08", "August"], ["09", "September"],
+                        ["10", "October"], ["11", "November"], ["12", "December"],
+                      ].map(([val, label]) => (
+                        <SelectItem key={val} value={val}>{label}</SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                  <Select
+                    value={formData.graduation_date ? formData.graduation_date.split("-")[0] : ""}
+                    onValueChange={(year) => {
+                      const month = formData.graduation_date ? formData.graduation_date.split("-")[1] : "";
+                      if (month) updateField("graduation_date", `${year}-${month}`);
+                      else updateField("graduation_date", `${year}-`);
+                    }}
+                  >
+                    <SelectTrigger className="h-14 rounded-2xl border-2 border-slate-200 bg-white px-4 text-base font-medium outline-none focus:ring-4 focus:ring-primary/10 focus:border-primary/50 text-slate-700">
+                      <SelectValue placeholder="Year" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      {Array.from({ length: 9 }, (_, i) => String(new Date().getFullYear() + i)).map((year) => (
+                        <SelectItem key={year} value={year}>{year}</SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                </div>
               </div>
             </div>
           </div>

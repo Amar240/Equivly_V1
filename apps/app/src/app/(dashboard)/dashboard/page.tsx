@@ -9,7 +9,7 @@ export default async function DashboardPage() {
 
   const { data: profile } = await supabase
     .from("profiles")
-    .select("full_name, use_case, target_school_id, current_school_id, academic_system")
+    .select("full_name, use_case, target_school_id, current_school_id")
     .eq("id", user.id)
     .single();
 

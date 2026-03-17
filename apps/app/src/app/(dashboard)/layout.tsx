@@ -2,6 +2,7 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import TopNav from "@/components/dashboard/TopNav";
 import MobileNav from "@/components/dashboard/MobileNav";
+import FeedbackButton from "@/components/dashboard/FeedbackButton";
 
 export default async function DashboardLayout({
   children,
@@ -44,6 +45,9 @@ export default async function DashboardLayout({
 
       {/* Mobile Bottom Nav */}
       <MobileNav />
+
+      {/* Global Feedback Button */}
+      <FeedbackButton />
     </div>
   );
 }

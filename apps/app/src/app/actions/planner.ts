@@ -30,23 +30,6 @@ export interface PlannedCourse {
   db_title?: string;
 }
 
-// --- Academic System ---
-
-export async function updateAcademicSystem(system: "semester" | "quarter") {
-  const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
-  if (!user) return { error: "Unauthorized" };
-
-  const { error } = await supabase
-    .from("profiles")
-    .update({ academic_system: system })
-    .eq("id", user.id);
-
-  if (error) return { error: error.message };
-  revalidatePath("/planner");
-  return { success: true };
-}
-
 // --- Semesters ---
 
 export async function getSemesters(): Promise<{ data: Semester[]; error: string | null }> {

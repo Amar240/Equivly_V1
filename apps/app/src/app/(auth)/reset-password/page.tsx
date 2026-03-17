@@ -1,0 +1,80 @@
+"use client";
+
+import { useActionState } from "react";
+import { useFormStatus } from "react-dom";
+import { resetPassword } from "../actions";
+import { Button, Input, Label } from "@repo/ui";
+import { toast } from "sonner";
+import { Loader2 } from "lucide-react";
+
+const initialState = {
+  error: "",
+};
+
+function SubmitButton() {
+  const { pending } = useFormStatus();
+  return (
+    <Button
+      type="submit"
+      className="w-full h-12 rounded-xl text-base font-bold bg-primary hover:bg-primary/90 shadow-lg shadow-primary/20 transition-all hover:-translate-y-0.5"
+      disabled={pending}
+    >
+      {pending ? (
+        <>
+          <Loader2 className="mr-2 h-5 w-5 animate-spin" />
+          Updating...
+        </>
+      ) : "Update Password"}
+    </Button>
+  );
+}
+
+export default function ResetPasswordPage() {
+  const [state, formAction] = useActionState(async (prevState: any, formData: FormData) => {
+    const result = await resetPassword(formData);
+    if (result?.error) {
+      toast.error(result.error);
+      return { error: result.error };
+    }
+    return {};
+  }, initialState);
+
+  return (
+    <>
+      <div className="flex flex-col space-y-2 text-center mb-6">
+        <h1 className="text-2xl font-black tracking-tight text-slate-800">Set new password</h1>
+        <p className="text-sm text-slate-500 font-medium">
+          Choose a strong password for your account
+        </p>
+      </div>
+
+      <div className="grid gap-6">
+        <form action={formAction}>
+          <div className="grid gap-4">
+            <div className="space-y-2">
+              <Label htmlFor="password" className="text-slate-500 font-bold ml-1 uppercase text-xs tracking-wider">New Password</Label>
+              <Input
+                id="password"
+                name="password"
+                type="password"
+                required
+                className="h-12 rounded-xl border-2 border-slate-100 px-4 font-medium focus-visible:border-primary/50 focus-visible:ring-4 focus-visible:ring-primary/10"
+              />
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="confirmPassword" className="text-slate-500 font-bold ml-1 uppercase text-xs tracking-wider">Confirm New Password</Label>
+              <Input
+                id="confirmPassword"
+                name="confirmPassword"
+                type="password"
+                required
+                className="h-12 rounded-xl border-2 border-slate-100 px-4 font-medium focus-visible:border-primary/50 focus-visible:ring-4 focus-visible:ring-primary/10"
+              />
+            </div>
+            <SubmitButton />
+          </div>
+        </form>
+      </div>
+    </>
+  );
+}

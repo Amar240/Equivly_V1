@@ -9,7 +9,7 @@ export default async function PlannerPage() {
 
   const { data: profile } = await supabase
     .from("profiles")
-    .select("academic_system, target_school_id, current_school_id")
+    .select("target_school_id, current_school_id")
     .eq("id", user.id)
     .single();
 
@@ -27,7 +27,6 @@ export default async function PlannerPage() {
 
   return (
     <PlannerClient
-      academicSystem={(profile?.academic_system as "semester" | "quarter") || "semester"}
       schoolName={schoolName}
       schoolId={schoolId || null}
     />

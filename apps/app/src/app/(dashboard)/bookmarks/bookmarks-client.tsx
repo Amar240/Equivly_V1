@@ -208,7 +208,7 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
       ? source.cost_per_credit_out_of_state 
       : source.cost_per_credit_in_state;
 
-    if (targetCost && sourceCost) return acc + Math.max((Number(targetCost) - Number(sourceCost)) * 3, 0);
+    if (targetCost && sourceCost) return acc + Math.round(Math.max((Number(targetCost) - Number(sourceCost)) * 3, 0) * 100) / 100;
     return acc;
   }, 0);
 
@@ -280,10 +280,7 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
 
             const savings =
               targetCost && sourceCost
-                ? Math.max(
-                    (Number(targetCost) - Number(sourceCost)) * 3,
-                    0
-                  )
+                ? Math.round(Math.max((Number(targetCost) - Number(sourceCost)) * 3, 0) * 100) / 100
                 : null;
             const isSelected = selectedForEmail.has(eq.id);
 
@@ -355,7 +352,7 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
                     <div className="flex flex-row md:flex-col items-center md:items-end gap-3 md:gap-2 shrink-0">
                       {savings !== null && savings > 0 && (
                         <div className="bg-green-50 border border-green-100 rounded-xl px-3 py-2 text-center">
-                          <p className="text-lg font-black text-green-600">${savings}</p>
+                          <p className="text-lg font-black text-green-600">${savings?.toLocaleString()}</p>
                           <p className="text-[10px] font-bold text-green-500 uppercase">savings</p>
                         </div>
                       )}
@@ -413,7 +410,7 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
                         <button
                           onClick={() => handleRemoveBookmark(eq.id)}
                           disabled={isPending}
-                          className="w-8 h-8 rounded-lg flex items-center justify-center bg-white border-2 border-slate-100 text-slate-300 hover:border-red-200 hover:text-red-500 hover:bg-red-50 transition-all"
+                          className="w-8 h-8 rounded-lg flex items-center justify-center bg-white border-2 border-slate-100 text-slate-400 hover:border-red-200 hover:text-red-500 hover:bg-red-50 transition-all"
                         >
                           <Trash2 className="w-3.5 h-3.5" />
                         </button>
