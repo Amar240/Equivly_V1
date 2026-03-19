@@ -18,7 +18,8 @@ create table if not exists public.general_waitlist (
 alter table public.general_waitlist enable row level security;
 
 -- Public can insert (waitlist form)
-create policy if not exists "general_waitlist_public_insert"
+drop policy if exists "general_waitlist_public_insert" on public.general_waitlist;
+create policy "general_waitlist_public_insert"
 on public.general_waitlist
 for insert
 with check (true);

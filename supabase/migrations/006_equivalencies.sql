@@ -64,12 +64,14 @@ on public.course_equivalencies (group_id);
 alter table public.course_equivalencies enable row level security;
 
 -- Allow public read access to equivalencies
+drop policy if exists "Enable public read access for course equivalencies" on public.course_equivalencies;
 create policy "Enable public read access for course equivalencies" 
   on public.course_equivalencies
   for select
   using (true);
 
 -- Allow service role to manage equivalencies
+drop policy if exists "Enable service role access for course equivalencies" on public.course_equivalencies;
 create policy "Enable service role access for course equivalencies" 
   on public.course_equivalencies
   using (auth.jwt() ->> 'role' = 'service_role');

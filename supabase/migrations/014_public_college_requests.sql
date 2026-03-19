@@ -11,6 +11,7 @@ CREATE TABLE IF NOT EXISTS public_college_requests (
 ALTER TABLE public_college_requests ENABLE ROW LEVEL SECURITY;
 
 -- Allow inserts from the service role (Server Actions) but deny any direct public web access
+DROP POLICY IF EXISTS "Deny all public access to public_college_requests" ON public_college_requests;
 CREATE POLICY "Deny all public access to public_college_requests" ON public_college_requests
     FOR ALL
     TO public

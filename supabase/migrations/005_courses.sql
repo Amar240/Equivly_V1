@@ -40,12 +40,14 @@ on public.courses (title_normalized);
 alter table public.courses enable row level security;
 
 -- Allow public read access to courses
+drop policy if exists "Enable public read access for courses" on public.courses;
 create policy "Enable public read access for courses" 
   on public.courses
   for select
   using (true);
 
 -- Allow service role to manage courses
+drop policy if exists "Enable service role access for courses" on public.courses;
 create policy "Enable service role access for courses" 
   on public.courses
   using (auth.jwt() ->> 'role' = 'service_role');

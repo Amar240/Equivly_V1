@@ -12,5 +12,6 @@ create table public.partner_waitlist (
 
 alter table public.partner_waitlist enable row level security;
 
+drop policy if exists "Allow public insert" on public.partner_waitlist;
 create policy "Allow public insert" on public.partner_waitlist
   for insert with check (true);

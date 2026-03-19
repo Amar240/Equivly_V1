@@ -38,7 +38,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-slate-500 font-medium">
               <li><a href="/about" className="hover:text-primary">About Us</a></li>
               {/* <li><a href="/affiliates" className="hover:text-primary">Affiliates</a></li> */}
-              <li><a href="/404" className="hover:text-primary">Privacy Policy</a></li>
+              <li><a href="/privacy" className="hover:text-primary">Privacy Policy</a></li>
             </ul>
           </div>
         </div>
