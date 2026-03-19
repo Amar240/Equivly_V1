@@ -35,7 +35,15 @@ export default function SettingsClient({ upgraded, scrollToPricing }: { upgraded
     if (upgraded) {
       toast.success("Welcome to Equivly Pro!");
     }
-  }, []);
+  }, [upgraded]);
+
+  useEffect(() => {
+    if (!isLoading && scrollToPricing) {
+      setTimeout(() => {
+        document.getElementById("pricing")?.scrollIntoView({ behavior: "smooth" });
+      }, 100);
+    }
+  }, [isLoading, scrollToPricing]);
 
   async function loadProfile() {
     setIsLoading(true);
@@ -211,7 +219,7 @@ export default function SettingsClient({ upgraded, scrollToPricing }: { upgraded
       </Card>
 
       {/* Plan Section */}
-      <Card id="pricing" ref={scrollToPricing ? (el: HTMLDivElement | null) => { if (el) el.scrollIntoView({ behavior: "smooth" }); } : undefined} className="border-2 border-primary/20 rounded-2xl bg-gradient-to-br from-primary/5 to-accent/50 overflow-hidden">
+      <Card id="pricing" className="border-2 border-primary/20 rounded-2xl bg-gradient-to-br from-primary/5 to-accent/50 overflow-hidden">
         <CardHeader>
           <CardTitle className="text-xs font-black text-primary uppercase tracking-wider flex items-center gap-2">
             <Crown className="w-4 h-4" />

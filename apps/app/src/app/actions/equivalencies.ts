@@ -235,7 +235,7 @@ export async function getCourseEquivalencies(
       if (filters.schoolType === "college" && level !== 1) return false;
     }
 
-    if (filters.searchQuery && filters.searchQuery.trim() !== "") {
+    if (isPro && filters.searchQuery && filters.searchQuery.trim() !== "") {
       const q = filters.searchQuery.trim().toLowerCase();
       if (!filterSchool.name || !filterSchool.name.toLowerCase().includes(q)) {
         return false;
@@ -288,6 +288,7 @@ export async function getCourseEquivalencies(
         ...r,
         source_school_id: null,
         source_school_name: null,
+        source_school_city: null,
         source_school_website: null,
         source_school_latitude: null,
         source_school_longitude: null,

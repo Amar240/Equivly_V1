@@ -324,9 +324,18 @@ export default function ExplorerClient({
           Transfer Explorer
         </h1>
         <p className="text-base text-slate-500 font-medium">
-          {mode === "replacement"
-            ? `Search ${schoolName || "your university"}'s courses to find approved equivalents at community colleges and other colleges.`
-            : `Search your courses at ${schoolName || "your school"} to see where they transfer.`}
+          {mode === "replacement" ? (
+            <>
+              <span className="md:hidden">
+                Find approved course equivalents for {schoolName || "your university"}.
+              </span>
+              <span className="hidden md:inline">
+                Search {schoolName || "your university"}'s courses to find approved equivalents at community colleges and other colleges.
+              </span>
+            </>
+          ) : (
+            `Search your courses at ${schoolName || "your school"} to see where they transfer.`
+          )}
         </p>
       </div>
 
@@ -414,14 +423,24 @@ export default function ExplorerClient({
                 </div>
                 <div className="space-y-2">
                   <h2 className="text-2xl font-black text-slate-800">
-                    {mode === "replacement"
-                      ? "Find approved course alternatives"
-                      : "See where your credits go"}
+                    {mode === "replacement" ? (
+                      <>
+                        <span className="md:hidden">Find approved course equivalents</span>
+                        <span className="hidden md:inline">Find approved course alternatives</span>
+                      </>
+                    ) : (
+                      "See where your credits go"
+                    )}
                   </h2>
                   <p className="text-base font-medium text-slate-500 max-w-md mx-auto">
-                    {mode === "replacement"
-                      ? `Search ${schoolName || "your school"}'s courses to see where you can take them at community colleges and other colleges at a lower cost`
-                      : `Search for courses you've taken to discover which schools will accept them as transfer credit`}
+                     {mode === "replacement" ? (
+                      <>
+                        <span className="md:hidden">See where you can take your courses at community colleges and other colleges</span>
+                        <span className="hidden md:inline">Search {schoolName || "your school"}'s courses to see where you can take them at community colleges and other colleges at a lower cost</span>
+                      </>
+                    ) : (
+                      `Search for courses you've taken to discover which schools will accept them as transfer credit`
+                    )}
                   </p>
                 </div>
                 <div className="flex flex-wrap justify-center gap-2 pt-2">
@@ -544,11 +563,23 @@ export default function ExplorerClient({
             <div className="relative flex-1">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 pointer-events-none" />
               <Input
-                placeholder="Search by school name..."
+                placeholder={userPlan === "free" ? "Upgrade to search schools" : "Search by school name..."}
                 value={schoolSearch}
-                onChange={(e) => setSchoolSearch(e.target.value)}
-                className="h-10 pl-9 rounded-xl border-2 border-slate-200 font-medium focus-visible:border-primary/50 focus-visible:ring-4 focus-visible:ring-primary/10"
+                onChange={(e) => {
+                  if (userPlan === "free") return;
+                  setSchoolSearch(e.target.value);
+                }}
+                disabled={userPlan === "free"}
+                className={cn(
+                  "h-10 pl-9 rounded-xl border-2 font-medium transition-all",
+                  userPlan === "free"
+                    ? "border-slate-100 bg-slate-50 text-slate-400 cursor-not-allowed"
+                    : "border-slate-200 bg-white focus-visible:border-primary/50 focus-visible:ring-4 focus-visible:ring-primary/10"
+                )}
               />
+              {userPlan === "free" && (
+                <Lock className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-300 pointer-events-none" />
+              )}
             </div>
             <Button
               variant="outline"
@@ -701,10 +732,10 @@ export default function ExplorerClient({
                                   </span>
                                 );
                               })()}
-                              {eq.source_school_city && mode === "replacement" && (
+                              {eq.source_school_state && mode === "replacement" && (
                                 <p className="text-xs font-medium text-slate-400 flex items-center gap-1">
                                   <MapPin className="w-3 h-3 shrink-0" />
-                                  {eq.source_school_city}, {eq.source_school_state}
+                                  {eq.source_school_city ? `${eq.source_school_city}, ` : ""}{eq.source_school_state}
                                 </p>
                               )}
                             </div>

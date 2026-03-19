@@ -1,5 +1,5 @@
 import "@/app/globals.css";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Nunito } from "next/font/google";
 import Navbar from "@/components/landing/Navbar";
 import PartnerModal from "@/components/layout/PartnerModal";
@@ -15,6 +15,12 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   title: "Equivly | Save Time & Money on Your Degree",
   description: "Stop wasting time and money. Find community college courses that transfer to your university. Plan your semester, save thousands, and graduate faster.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
 };
 
 export default function RootLayout({

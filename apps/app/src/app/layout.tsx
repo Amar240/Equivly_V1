@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Nunito } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@repo/ui";
@@ -12,7 +12,12 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   title: "Equivly",
   description: "Manage your course transfers.",
+};
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
 };
 
 export default function RootLayout({

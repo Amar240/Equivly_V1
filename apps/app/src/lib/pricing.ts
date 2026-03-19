@@ -13,7 +13,7 @@ export const PRICING_TIERS = [
     price: "$14.99",
     period: "/ semester",
     priceId: "price_1TCT8zL99lxNGAQpA9CPAHXc",
-    badge: "Most popular",
+    badge: "Popular",
   },
   {
     id: "annual",

@@ -286,7 +286,7 @@ export default function PlannerClient({
                         </div>
                         <button
                           onClick={() => handleRemoveCourse(course.id)}
-                          className="w-6 h-6 rounded-md flex items-center justify-center text-slate-300 hover:text-red-500 hover:bg-red-50 opacity-0 group-hover:opacity-100 transition-all shrink-0"
+                          className="w-6 h-6 rounded-md flex items-center justify-center text-slate-300 hover:text-red-500 hover:bg-red-50 opacity-100 md:opacity-0 group-hover:opacity-100 transition-all shrink-0"
                           disabled={isPending}
                         >
                           <X className="w-3.5 h-3.5" />

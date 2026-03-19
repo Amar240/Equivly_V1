@@ -28,7 +28,7 @@ export default function FeedbackButton() {
       return;
     }
 
-    const finalMessage = feedbackType === "bug" 
+    const finalMessage = feedbackType === "bug"
       ? `[Device: ${device.trim()}]\n\n${feedbackMessage.trim()}`
       : feedbackMessage.trim();
 
@@ -48,7 +48,7 @@ export default function FeedbackButton() {
       {/* Floating button */}
       <button
         onClick={() => setOpen(true)}
-        className="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-primary text-white px-4 py-2.5 rounded-full shadow-lg hover:shadow-xl hover:bg-primary/90 transition-all font-bold text-sm"
+        className="fixed bottom-18 md:bottom-6 right-4 md:right-6 z-50 flex items-center gap-2 bg-primary text-white px-4 py-2.5 rounded-full shadow-lg hover:shadow-xl hover:bg-primary/90 transition-all font-bold text-sm"
       >
         <MessageSquarePlus className="w-4 h-4" />
         Feedback
@@ -64,7 +64,7 @@ export default function FeedbackButton() {
           />
 
           {/* Panel */}
-          <div className="fixed bottom-20 right-6 z-50 w-80 bg-white rounded-2xl shadow-2xl border-2 border-slate-100 p-5 space-y-4 animate-in fade-in slide-in-from-bottom-2 duration-200">
+          <div className="fixed bottom-36 md:bottom-20 right-4 md:right-6 z-50 w-[calc(100vw-2rem)] max-w-80 bg-white rounded-2xl shadow-2xl border-2 border-slate-100 p-5 space-y-4 animate-in fade-in slide-in-from-bottom-2 duration-200">
             <div className="flex items-center justify-between">
               <h3 className="font-black text-slate-800 flex items-center gap-2">
                 <MessageSquarePlus className="w-4 h-4 text-primary" />

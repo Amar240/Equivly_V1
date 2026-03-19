@@ -118,10 +118,12 @@ export default function DashboardClient({
         <h1 className="text-3xl md:text-4xl font-black tracking-tight text-slate-900">
           Welcome back, {firstName} 👋
         </h1>
-        <p className="text-base text-slate-500 font-medium">
-          {greetingText}
+        <p className="text-base text-slate-500 font-medium flex flex-col md:block">
+          <span>{greetingText}</span>
           {schoolName && (
-            <span className="text-primary"> at {schoolName}</span>
+            <span className="text-primary mt-0.5 md:mt-0">
+              <span className="hidden md:inline"> </span>at {schoolName}
+            </span>
           )}
         </p>
       </div>
@@ -294,7 +296,7 @@ export default function DashboardClient({
                 </span>
                 <button
                   onClick={() => handleDeleteNote(note.id)}
-                  className="w-6 h-6 rounded-md flex items-center justify-center text-slate-300 hover:text-red-500 hover:bg-red-50 opacity-0 group-hover:opacity-100 transition-all shrink-0"
+                  className="w-6 h-6 rounded-md flex items-center justify-center text-slate-300 hover:text-red-500 hover:bg-red-50 opacity-100 md:opacity-0 group-hover:opacity-100 transition-all shrink-0"
                 >
                   <Trash2 className="w-3.5 h-3.5" />
                 </button>
