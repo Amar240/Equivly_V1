@@ -1,34 +1,41 @@
 "use client";
 
-import { Search, GraduationCap, DollarSign, Bot, Check } from "lucide-react";
+import { Search, Map, DollarSign, Target, Check, Layers } from "lucide-react";
 
 export default function PlatformCapabilities() {
   const capabilities = [
     {
       icon: Search,
-      title: "Find Course Equivalencies",
-      description: "See where your credits transfer and compare AP/IB credit policies across institutions.",
+      title: "Course Equivalency Search",
+      description: "Find approved equivalent courses at community colleges and other colleges for specific required courses",
       color: "bg-blue-100",
       textColor: "text-blue-600"
     },
     {
-      icon: GraduationCap,
-      title: "Plan Your Degree",
-      description: "Organize semesters, track progress, and optimize your path to graduation.",
+      icon: Layers,
+      title: "Credit Transfer View",
+      description: "See how your completed or planned courses apply toward your degree requirements",
       color: "bg-purple-100",
       textColor: "text-purple-600"
     },
     {
+      icon: Map,
+      title: "Degree Path Planner",
+      description: "Build a clear semester by semester plan once you know which courses count",
+      color: "bg-orange-100",
+      textColor: "text-orange-600"
+    },
+    {
       icon: DollarSign,
-      title: "Calculate Savings",
-      description: "Know your potential and actual savings in real-time as you plan.",
+      title: "Cost Comparison",
+      description: "Compare course costs and identify ways to reduce tuition",
       color: "bg-green-100",
       textColor: "text-green-600"
     },
     {
-      icon: Bot,
-      title: "Get Expert Guidance",
-      description: "24/7 AI advisor answers your questions about transfers and planning.",
+      icon: Target,
+      title: "Guided Steps",
+      description: "Follow clear steps and confirm decisions with your advisor",
       color: "bg-pink-100",
       textColor: "text-pink-600"
     }
@@ -41,12 +48,9 @@ export default function PlatformCapabilities() {
             <h2 className="text-3xl md:text-5xl font-extrabold text-slate-800 mb-6">
                 What You Can Do with <span className="text-primary">Equivly</span>
             </h2>
-            <p className="text-xl text-slate-500 font-bold max-w-2xl mx-auto">
-                A comprehensive platform for course equivalencies, academic planning, and progress tracking—all in one place.
-            </p>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {capabilities.map((capability, index) => (
             <div key={index} className="bg-white rounded-[2rem] p-6 border-4 border-slate-100 shadow-[0_6px_0_0_rgba(241,245,249,1)] hover:-translate-y-1 hover:border-primary/20 hover:shadow-primary/10 transition-all duration-300 group">
               <div className={`w-14 h-14 ${capability.color} rounded-2xl flex items-center justify-center mb-6 transition-transform group-hover:scale-110 duration-300`}>
@@ -60,7 +64,7 @@ export default function PlatformCapabilities() {
 
         <div className="mt-12 text-center">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-50 text-slate-400 text-xs font-bold uppercase tracking-widest">
-                <Check className="w-3 h-3" /> Verified Data • Updated Regularly
+                <Check className="w-3 h-3" /> Built for clarity and confidence
             </div>
         </div>
       </div>

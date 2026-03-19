@@ -1,20 +1,20 @@
-"use client";
-
 import PageLayout from "@/components/layout/PageLayout";
-import PageHero from "@/components/layout/PageHero";
-import AboutContent from "@/components/about/AboutContent";
+import AboutHero from "@/components/about/AboutHero";
+import AboutWhyExists from "@/components/about/AboutWhyExists";
+import AboutImportance from "@/components/about/AboutImportance";
+import AboutApproach from "@/components/about/AboutApproach";
+import AboutMission from "@/components/about/AboutMission";
+import AboutCta from "@/components/about/AboutCta";
 
 export default function AboutPage() {
   return (
     <PageLayout>
-      <PageHero 
-        badge="Our Mission"
-        badgeColor="purple"
-        title={<>Empowering <span className="text-primary block md:inline">Student Success</span></>}
-        description="We believe higher education should be transparent, accessible, and affordable for everyone."
-        actionLabel="Join the Movement"
-      />
-      <AboutContent />
+      <AboutHero />
+      <AboutWhyExists />
+      <AboutImportance />
+      <AboutApproach />
+      <AboutMission />
+      <AboutCta />
     </PageLayout>
   );
 }

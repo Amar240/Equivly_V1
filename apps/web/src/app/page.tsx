@@ -1,10 +1,12 @@
-import AppShowcase from "@/components/landing/AppShowcase";
+import RealityProblemSolution from "@/components/landing/RealityProblemSolution";
 import PlatformCapabilities from "@/components/landing/PlatformCapabilities";
-import UseCasesSection from "@/components/landing/UseCasesSection";
+import StudentPathsSection from "@/components/landing/StudentPathsSection";
 import Navbar from "@/components/landing/Navbar";
 import Hero from "@/components/landing/Hero";
-import WhyEquivly from "@/components/landing/WhyEquivly";
+import WhyEquivalencyMatters from "@/components/landing/WhyEquivalencyMatters";
 import Benefits from "@/components/landing/Benefits";
+import WhyStudentsUseEquivly from "@/components/landing/WhyStudentsUseEquivly";
+import CtaSection from "@/components/landing/CtaSection";
 import Footer from "@/components/landing/Footer";
 
 export default function Home() {
@@ -12,11 +14,13 @@ export default function Home() {
     <main className="min-h-screen">
       <Navbar />
       <Hero />
-      <AppShowcase />
+      <RealityProblemSolution />
       <PlatformCapabilities />
-      <UseCasesSection />
+      <WhyEquivalencyMatters />
       <Benefits />
-      <WhyEquivly />
+      <WhyStudentsUseEquivly />
+      <StudentPathsSection />
+      <CtaSection />
       <Footer />
     </main>
   );

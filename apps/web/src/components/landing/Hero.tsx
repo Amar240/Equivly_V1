@@ -48,7 +48,7 @@ export default function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
             </div>
-            <span className="text-sm font-extrabold text-slate-600 tracking-wide uppercase">Equivly Dev Release</span>
+            <span className="text-sm font-extrabold text-slate-600 tracking-wide uppercase">Course Equivalency Platform</span>
           </div>
 
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-black mb-8 leading-[1.1] tracking-tight text-slate-800 drop-shadow-sm">
@@ -60,37 +60,40 @@ export default function Hero() {
           </h1>
 
           <p className="text-xl md:text-2xl text-slate-500 mb-8 max-w-2xl mx-auto leading-relaxed font-semibold">
-            Find course equivalencies, see where classes transfer, and explore credit options to plan your degree path.
-            <span className="block mt-2 text-slate-800 font-bold">For students, parents, and advisors.</span>
+            Find approved equivalent courses at community colleges that count toward your degree requirements so you can pay less, plan your path, and graduate on time.
+            <span className="block mt-4 text-slate-800 font-bold">For college students</span>
           </p>
 
           {/* Get Started Button */}
-          <div className="max-w-xl mx-auto mb-16 relative flex justify-center">
+          <div className="max-w-xl mx-auto mb-16 relative flex flex-col sm:flex-row justify-center gap-4">
             <Link
               href={`${process.env.NEXT_PUBLIC_APP_URL}/register`}
-              className="inline-flex items-center gap-3 h-16 px-10 bg-primary hover:bg-primary/90 text-white text-xl rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-primary/30 hover:shadow-primary/50 hover:-translate-y-1 active:scale-95 group"
+              className="inline-flex justify-center items-center gap-3 h-16 px-10 bg-primary hover:bg-primary/90 text-white text-xl rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-primary/30 hover:shadow-primary/50 hover:-translate-y-1 active:scale-95 group"
             >
-              Start For Free
+              Sign Up
               <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" strokeWidth={3} />
             </Link>
-
-            {/* Decorative arrow */}
-            {/* <div className="absolute -top-12 -right-4 md:right-12 text-5xl animate-bounce hidden sm:block">👇</div> */}
+            <Link
+              href="/colleges"
+              className="inline-flex justify-center items-center gap-3 h-16 px-10 bg-white border-4 border-slate-100 hover:border-slate-200 text-slate-600 hover:text-slate-800 text-xl rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-slate-200/30 hover:-translate-y-1 active:scale-95 group"
+            >
+              Browse Colleges
+            </Link>
           </div>
 
           {/* Trust Indicators */}
           <div className="flex flex-wrap justify-center gap-6 md:gap-8 text-slate-500 font-bold text-base md:text-lg">
             <div className="flex items-center gap-3 group hover:-translate-y-1 transition-transform cursor-default">
-              <div className="bg-green-100 p-2 rounded-xl group-hover:bg-green-200 transition-colors"><Check className="w-5 h-5 text-success" strokeWidth={3} /></div>
-              Make Every Credit Count
+              <div className="bg-green-100 p-2 rounded-xl group-hover:bg-green-200 transition-colors"><Check className="w-5 h-5 text-green-600" strokeWidth={3} /></div>
+              Make Every Course Count
             </div>
             <div className="flex items-center gap-3 group hover:-translate-y-1 transition-transform cursor-default">
-              <div className="bg-blue-100 p-2 rounded-xl group-hover:bg-blue-200 transition-colors"><Star className="w-5 h-5 text-primary" strokeWidth={3} /></div>
-              Every Scenario, One Platform
+              <div className="bg-blue-100 p-2 rounded-xl group-hover:bg-blue-200 transition-colors"><Star className="w-5 h-5 text-blue-600" strokeWidth={3} /></div>
+              Plan Your Degree Path Clearly
             </div>
             <div className="flex items-center gap-3 group hover:-translate-y-1 transition-transform cursor-default">
-              <div className="bg-orange-100 p-2 rounded-xl group-hover:bg-orange-200 transition-colors"><Check className="w-5 h-5 text-orange-500" strokeWidth={3} /></div>
-              Know Before You Enroll
+              <div className="bg-orange-100 p-2 rounded-xl group-hover:bg-orange-200 transition-colors"><Check className="w-5 h-5 text-orange-600" strokeWidth={3} /></div>
+              Know What Counts Before You Enroll
             </div>
           </div>
 
