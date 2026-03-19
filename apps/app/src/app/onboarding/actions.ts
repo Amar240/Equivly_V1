@@ -1,29 +1,7 @@
 "use server";
 
-import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
 import { revalidatePath } from "next/cache";
-import { redirect } from "next/navigation";
-
-// Validation Schemas
-const basicsSchema = z.object({
-  full_name: z.string().min(2, "Name must be at least 2 characters"),
-  home_state: z.string().length(2, "State must be 2 characters").regex(/^[A-Z]{2}$/, "Invalid state code"),
-});
-
-const studentContextSchema = z.object({
-  student_type: z.enum(["HIGH_SCHOOL", "COLLEGE"]),
-  // HS fields
-  graduation_date: z.string().optional(), // YYYY-MM-01
-  target_college: z.string().optional(), // ID or raw string (handled in logic)
-  // College fields
-  current_college: z.string().optional(), // ID or raw string
-  major: z.string().optional(),
-});
-
-const intentSchema = z.object({
-  intents: z.array(z.string()).min(1, "Please select at least one goal"),
-});
 
 export async function updateOnboardingProfile(step: number, data: any) {
   const supabase = await createClient();
@@ -33,56 +11,29 @@ export async function updateOnboardingProfile(step: number, data: any) {
     return { error: "Unauthorized" };
   }
 
-  let parsed: any;
   let updates: any = { onboarding_step: step, updated_at: new Date().toISOString() };
 
-  try {
-    if (step === 1) {
-      parsed = basicsSchema.parse(data);
-      updates = { ...updates, ...parsed };
-    } else if (step === 2) {
-      const { student_type, graduation_date, major, use_case, current_school_id, unmatched_current_school_name, target_school_id, unmatched_target_school_name } = data;
-
-      updates.student_type = student_type;
-      updates.graduation_date = graduation_date;
-      updates.use_case = use_case;
-
-      if (student_type === "COLLEGE") {
-        updates.current_school_id = current_school_id || null;
-        updates.unmatched_current_school_name = unmatched_current_school_name || null;
-        updates.major = major;
-      }
-
-      // For SAVE_MONEY, target = current (ensure consistency)
-      if (use_case === "SAVE_MONEY") {
-        updates.target_school_id = current_school_id || null;
-        updates.unmatched_target_school_name = unmatched_current_school_name || null;
-      } else {
-        updates.target_school_id = target_school_id || null;
-        updates.unmatched_target_school_name = unmatched_target_school_name || null;
-      }
-
-    } else if (step === 3) {
-      parsed = intentSchema.parse(data);
-      updates = {
-        ...updates,
-        intents: parsed.intents,
-        onboarding_completed: true,
-        onboarding_completed_at: new Date().toISOString()
-      };
-    }
-  } catch (e: any) {
-    return { error: e.flatten ? e.flatten().fieldErrors : e.message };
+  if (step === 1) {
+    // Name + State — partial save, onboarding not yet complete
+    updates.full_name = data.full_name || null;
+    updates.home_state = data.home_state || null;
+  } else if (step === 2) {
+    // School + Major + Grad Date — final step, mark complete
+    updates.student_type = "COLLEGE";
+    updates.use_case = "SAVE_MONEY";
+    updates.graduation_date = data.graduation_date || null;
+    updates.major = data.major || null;
+    updates.current_school_id = data.current_school_id || null;
+    updates.unmatched_current_school_name = data.unmatched_current_school_name || null;
+    updates.target_school_id = data.target_school_id || null;
+    updates.unmatched_target_school_name = data.unmatched_target_school_name || null;
+    updates.onboarding_completed = true;
+    updates.onboarding_completed_at = new Date().toISOString();
   }
 
-  // Use upsert to ensure profile exists even if trigger failed
   const { error } = await supabase
     .from("profiles")
-    .upsert({
-      id: user.id,
-      ...updates,
-      updated_at: new Date().toISOString()
-    })
+    .upsert({ id: user.id, ...updates })
     .select()
     .single();
 
@@ -93,9 +44,5 @@ export async function updateOnboardingProfile(step: number, data: any) {
 
   revalidatePath("/", "layout");
 
-  if (step === 3) {
-    return { success: true, completed: true };
-  }
-
-  return { success: true };
+  return { success: true, completed: step === 2 };
 }

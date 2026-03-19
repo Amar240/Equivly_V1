@@ -49,6 +49,7 @@ export interface EquivalencyResult {
   target_cost_per_credit_in_state: number | null;
   target_cost_per_credit_out_of_state: number | null;
   is_bookmarked: boolean;
+  is_planned: boolean;
   /** True when this result has been redacted due to free-tier limits */
   is_locked: boolean;
 }
@@ -56,6 +57,7 @@ export interface EquivalencyResult {
 export interface SearchFilters {
   states?: string[];
   schoolType?: "all" | "college" | "community_college";
+  searchQuery?: string;
 }
 
 // ====================================================================
@@ -171,17 +173,15 @@ export async function getCourseEquivalencies(
     .eq("user_id", user.id);
   const bookmarkedIds = new Set(bookmarks?.map((b) => b.equivalency_id) || []);
 
+  // Get planned equivalency IDs
+  const { data: planned } = await supabase
+    .from("user_planned_courses")
+    .select("equivalency_id")
+    .eq("user_id", user.id)
+    .not("equivalency_id", "is", null);
+  const plannedIds = new Set(planned?.map((p) => p.equivalency_id) || []);
+
   const fkColumn = mode === "replacement" ? "target_course_id" : "source_course_id";
-
-  // Get total count first
-  const { count: totalCount } = await supabase
-    .from("course_equivalencies")
-    .select("id", { count: "exact", head: true })
-    .eq(fkColumn, courseId);
-
-  // Fetch the page
-  const from = (page - 1) * pageSize;
-  const to = from + pageSize - 1;
 
   const { data, error } = await supabase
     .from("course_equivalencies")
@@ -207,38 +207,48 @@ export async function getCourseEquivalencies(
       )
     `)
     .eq(fkColumn, courseId)
-    .range(from, to);
+    .limit(1000);
 
   if (error) {
     console.error("Equivalency fetch error:", error);
     return { data: [], total: 0, error: error.message };
   }
 
-  if (!data) return { data: [], total: totalCount || 0, error: null };
+  if (!data) return { data: [], total: 0, error: null };
 
-  // Post-process: apply state/type filters on the "other" school
-  const results: EquivalencyResult[] = data
-    .filter((eq: any) => {
-      const source = eq.source_course;
-      const target = eq.target_course;
-      if (!source?.school || !target?.school) return false;
+  // Post-process: apply state/type and search filters on the "other" school
+  const filteredData = data.filter((eq: any) => {
+    const source = eq.source_course;
+    const target = eq.target_course;
+    if (!source?.school || !target?.school) return false;
 
-      // Filter on the school that ISN'T the user's
-      const filterSchool = mode === "replacement" ? source.school : target.school;
+    // Filter on the school that ISN'T the user's
+    const filterSchool = mode === "replacement" ? source.school : target.school;
 
-      if (filters.states && filters.states.length > 0) {
-        if (!filters.states.includes(filterSchool.state || "")) return false;
+    if (filters.states && filters.states.length > 0) {
+      if (!filters.states.includes(filterSchool.state || "")) return false;
+    }
+
+    if (filters.schoolType && filters.schoolType !== "all") {
+      const level = filterSchool.institution_level;
+      if (filters.schoolType === "community_college" && level !== 2) return false;
+      if (filters.schoolType === "college" && level !== 1) return false;
+    }
+
+    if (filters.searchQuery && filters.searchQuery.trim() !== "") {
+      const q = filters.searchQuery.trim().toLowerCase();
+      if (!filterSchool.name || !filterSchool.name.toLowerCase().includes(q)) {
+        return false;
       }
+    }
 
-      if (filters.schoolType && filters.schoolType !== "all") {
-        const level = filterSchool.institution_level;
-        if (filters.schoolType === "community_college" && level !== 2) return false;
-        if (filters.schoolType === "college" && level !== 1) return false;
-      }
+    return true;
+  });
 
-      return true;
-    })
-    .map((eq: any) => mapEquivalency(eq, bookmarkedIds))
+  const totalFiltered = filteredData.length;
+
+  const results: EquivalencyResult[] = filteredData
+    .map((eq: any) => mapEquivalency(eq, bookmarkedIds, plannedIds))
     .sort((a, b) => {
       // Sort: in-state schools first, then by savings descending, no-data last
       const aInState = homeState ? (a.source_school_state === homeState ? 1 : 0) : 0;
@@ -268,9 +278,13 @@ export async function getCourseEquivalencies(
       return bSavings - aSavings;
     });
 
+  // Apply pagination in memory
+  const fromIndex = (page - 1) * pageSize;
+  const paginatedResults = results.slice(fromIndex, fromIndex + pageSize);
+
   const gatedResults = isPro
-    ? results
-    : results.slice(0, FREE_LIMIT).map((r) => ({
+    ? paginatedResults
+    : paginatedResults.slice(0, FREE_LIMIT).map((r) => ({
         ...r,
         source_school_id: null,
         source_school_name: null,
@@ -282,12 +296,12 @@ export async function getCourseEquivalencies(
         is_locked: true,
       }));
 
-  return { data: gatedResults, total: totalCount || 0, error: null };
+  return { data: gatedResults, total: totalFiltered, error: null };
 }
 
 // --- Shared mapper ---
 
-function mapEquivalency(eq: any, bookmarkedIds: Set<string>): EquivalencyResult {
+function mapEquivalency(eq: any, bookmarkedIds: Set<string>, plannedIds: Set<string>): EquivalencyResult {
   const source = eq.source_course;
   const target = eq.target_course;
 
@@ -320,6 +334,7 @@ function mapEquivalency(eq: any, bookmarkedIds: Set<string>): EquivalencyResult 
     target_cost_per_credit_in_state: target.school.cost_per_credit_in_state ? Number(target.school.cost_per_credit_in_state) : null,
     target_cost_per_credit_out_of_state: target.school.cost_per_credit_out_of_state ? Number(target.school.cost_per_credit_out_of_state) : null,
     is_bookmarked: bookmarkedIds.has(eq.id),
+    is_planned: plannedIds.has(eq.id),
     is_locked: false,
   };
 }

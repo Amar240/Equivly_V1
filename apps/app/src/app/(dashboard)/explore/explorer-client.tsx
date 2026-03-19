@@ -2,7 +2,7 @@
 
 import { useState, useTransition, useEffect, useCallback, useRef } from "react";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
-import { Card, CardContent, Button, Input } from "@repo/ui";
+import { Card, CardContent, Button, Input, Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from "@repo/ui";
 import {
   Search,
   SlidersHorizontal,
@@ -22,6 +22,10 @@ import {
   ChevronRight,
   Hash,
   CalendarPlus,
+  CalendarCheck,
+  Check,
+  ChevronsUpDown,
+  BookOpen,
 } from "lucide-react";
 import { cn } from "@repo/ui";
 import {
@@ -47,8 +51,10 @@ interface ExplorerClientProps {
   useCase: string;
   targetSchoolId: string | null;
   targetSchoolName: string | null;
+  targetIsSupported: boolean;
   currentSchoolId: string | null;
   currentSchoolName: string | null;
+  currentIsSupported: boolean;
   homeState: string | null;
   userPlan: "free" | "pro";
   initialQuery?: string;
@@ -61,8 +67,10 @@ export default function ExplorerClient({
   useCase,
   targetSchoolId,
   targetSchoolName,
+  targetIsSupported,
   currentSchoolId,
   currentSchoolName,
+  currentIsSupported,
   homeState,
   userPlan,
   initialQuery = "",
@@ -91,9 +99,18 @@ export default function ExplorerClient({
 
   // Filters (apply at level 2)
   const [showFilters, setShowFilters] = useState(false);
-  const [selectedStates, setSelectedStates] = useState<string[]>([]);
+  const [selectedState, setSelectedState] = useState<string>("all");
   const [schoolType, setSchoolType] = useState<"all" | "college" | "community_college">("all");
   const [schoolSearch, setSchoolSearch] = useState("");
+  const [debouncedSchoolSearch, setDebouncedSchoolSearch] = useState("");
+
+  // Debounce school search
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setDebouncedSchoolSearch(schoolSearch);
+    }, 300);
+    return () => clearTimeout(timer);
+  }, [schoolSearch]);
 
   const [isPending, startTransition] = useTransition();
   const isInitialMount = useRef(true);
@@ -125,11 +142,18 @@ export default function ExplorerClient({
     else {
       toast.success("Added to planner!");
       setPlannerEqId(null);
+      // Mark as planned in local state
+      setEquivalencies((prev) =>
+        prev.map((r) =>
+          r.equivalency_id === eq.equivalency_id ? { ...r, is_planned: true } : r
+        )
+      );
     }
   }
 
   const schoolId = mode === "replacement" ? targetSchoolId : currentSchoolId;
   const schoolName = mode === "replacement" ? targetSchoolName : currentSchoolName;
+  const isSupported = mode === "replacement" ? targetIsSupported : currentIsSupported;
 
   // --- Debounce ---
   useEffect(() => {
@@ -196,8 +220,9 @@ export default function ExplorerClient({
     setIsLoadingEquivalencies(true);
 
     const filters: SearchFilters = {
-      states: selectedStates.length > 0 ? selectedStates : undefined,
+      states: selectedState !== "all" ? [selectedState] : undefined,
       schoolType,
+      searchQuery: debouncedSchoolSearch,
     };
 
     const result = await getCourseEquivalencies(
@@ -216,7 +241,7 @@ export default function ExplorerClient({
       setTotalEquivalencies(result.total);
     }
     setIsLoadingEquivalencies(false);
-  }, [selectedCourse, mode, selectedStates, schoolType]);
+  }, [selectedCourse, mode, selectedState, schoolType, debouncedSchoolSearch]);
 
   useEffect(() => {
     if (selectedCourse) {
@@ -251,7 +276,7 @@ export default function ExplorerClient({
     params.set("course", course.course_id);
     router.push(`${pathname}?${params.toString()}`, { scroll: false });
     setShowFilters(false);
-    setSelectedStates([]);
+    setSelectedState("all");
     setSchoolType("all");
     setSchoolSearch("");
   }
@@ -284,18 +309,11 @@ export default function ExplorerClient({
   };
 
   const toggleState = (state: string) => {
-    setSelectedStates((prev) =>
-      prev.includes(state) ? prev.filter((s) => s !== state) : [...prev, state]
-    );
+    // Deprecated for single select
   };
 
   const totalPages = Math.ceil(totalEquivalencies / PAGE_SIZE);
-  const visibleEquivalencies = schoolSearch.trim()
-    ? equivalencies.filter((eq) => {
-        const name = (mode === "replacement" ? eq.source_school_name : eq.target_school_name) ?? "";
-        return name.toLowerCase().includes(schoolSearch.trim().toLowerCase());
-      })
-    : equivalencies;
+  const visibleEquivalencies = equivalencies;
   const hiddenCount = userPlan === "free" ? Math.max(totalEquivalencies - FREE_LIMIT, 0) : 0;
 
   return (
@@ -307,12 +325,13 @@ export default function ExplorerClient({
         </h1>
         <p className="text-base text-slate-500 font-medium">
           {mode === "replacement"
-            ? `Search ${schoolName || "your university"}'s courses to find equivalents at other schools.`
+            ? `Search ${schoolName || "your university"}'s courses to find approved equivalents at community colleges and other colleges.`
             : `Search your courses at ${schoolName || "your school"} to see where they transfer.`}
         </p>
       </div>
 
       {/* Mode Toggle */}
+      {/*       
       {(useCase === "SAVE_MONEY" || useCase === "TRANSFER") && (
         <div className="flex gap-2 bg-slate-50/80 p-1 rounded-xl border border-slate-100 w-fit">
           <button
@@ -340,15 +359,30 @@ export default function ExplorerClient({
             Where Credits Transfer
           </button>
         </div>
-      )}
+      )} */}
 
-      {/* No School Warning */}
-      {!schoolId && (
-        <Card className="border-2 border-amber-100 bg-amber-50 rounded-2xl">
-          <CardContent className="p-6 text-center">
-            <p className="text-amber-700 font-bold">
-              Select your school in Settings to see equivalency results.
-            </p>
+      {/* Unsupported School Empty State */}
+      {!isSupported && (
+        <Card className="border-2 border-slate-100 rounded-2xl overflow-hidden mt-6 shadow-sm">
+          <CardContent className="p-8 md:p-12 text-center space-y-6">
+            <div className="w-20 h-20 mx-auto bg-amber-50 rounded-3xl flex items-center justify-center">
+              <BookOpen className="w-10 h-10 text-amber-500" />
+            </div>
+            <div className="space-y-3">
+              <h2 className="text-2xl font-black text-slate-800">Transfer Explorer Unavailable</h2>
+              <p className="text-base text-slate-500 max-w-lg mx-auto font-medium leading-relaxed">
+                Oops! We don't have course equivalency data for <strong className="text-slate-700 font-black">{schoolName || "your school"}</strong> yet so we can't search for matches. We're working hard to add more universities soon!
+                <br /><br />
+                In the meantime, you can manually map out your degree using our Course Planner.
+              </p>
+            </div>
+            <div className="pt-4 flex justify-center">
+              <Link href="/planner">
+                <Button className="h-12 px-8 rounded-xl bg-primary hover:bg-primary/90 text-white font-bold shadow-lg shadow-primary/20 transition-all hover:-translate-y-0.5">
+                  Go to Course Planner
+                </Button>
+              </Link>
+            </div>
           </CardContent>
         </Card>
       )}
@@ -356,14 +390,14 @@ export default function ExplorerClient({
       {/* ============================================ */}
       {/* LEVEL 1: Course Search */}
       {/* ============================================ */}
-      {!selectedCourse && schoolId && (
+      {!selectedCourse && isSupported && (
         <>
           {/* Search Bar */}
           <div className="flex gap-3">
             <div className="relative flex-1">
               <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400" />
               <Input
-                placeholder={`Search ${schoolName || "your school"}'s courses (e.g. MATH, ENGL 101)...`}
+                placeholder={`Search ${schoolName || "your school"}'s courses (e.g. MATH 101, ENGL 101)...`}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="h-12 pl-12 rounded-xl border-2 border-slate-200 bg-white text-base font-medium focus-visible:border-primary/50 focus-visible:ring-4 focus-visible:ring-primary/10 transition-all"
@@ -381,12 +415,12 @@ export default function ExplorerClient({
                 <div className="space-y-2">
                   <h2 className="text-2xl font-black text-slate-800">
                     {mode === "replacement"
-                      ? "Find cheaper alternatives"
+                      ? "Find approved course alternatives"
                       : "See where your credits go"}
                   </h2>
                   <p className="text-base font-medium text-slate-500 max-w-md mx-auto">
                     {mode === "replacement"
-                      ? `Search for a course at ${schoolName || "your school"} to find equivalent courses at other schools`
+                      ? `Search ${schoolName || "your school"}'s courses to see where you can take them at community colleges and other colleges at a lower cost`
                       : `Search for courses you've taken to discover which schools will accept them as transfer credit`}
                   </p>
                 </div>
@@ -528,10 +562,8 @@ export default function ExplorerClient({
             >
               <SlidersHorizontal className="w-4 h-4 mr-2" />
               Filters
-              {selectedStates.length > 0 && (
-                <span className="ml-2 text-xs bg-primary text-white rounded-full w-5 h-5 flex items-center justify-center">
-                  {selectedStates.length}
-                </span>
+              {selectedState !== "all" && (
+                <span className="ml-2 w-2 h-2 rounded-full bg-primary" />
               )}
             </Button>
           </div>
@@ -539,12 +571,12 @@ export default function ExplorerClient({
           {/* Filter Panel */}
           {showFilters && (
             <Card className="border-2 border-slate-100 rounded-2xl animate-in fade-in duration-200">
-              <CardContent className="p-4 space-y-4">
-                <div className="space-y-2">
+              <CardContent className="p-4 flex flex-col md:flex-row gap-6">
+                <div className="space-y-2 shrink-0">
                   <label className="text-xs font-black text-slate-400 uppercase tracking-wider">
                     School Type
                   </label>
-                  <div className="flex gap-2">
+                  <div className="flex flex-wrap gap-2">
                     {[
                       { value: "all", label: "All" },
                       { value: "college", label: "4-Year College" },
@@ -566,36 +598,33 @@ export default function ExplorerClient({
                   </div>
                 </div>
 
-                <div className="space-y-2">
+                <div className="space-y-2 flex-1 max-w-[200px] relative md:pt-0">
                   <div className="flex items-center justify-between">
                     <label className="text-xs font-black text-slate-400 uppercase tracking-wider">
-                      States
+                      State
                     </label>
-                    {selectedStates.length > 0 && (
-                      <button
-                        onClick={() => { setSelectedStates([]); setCurrentPage(1); }}
-                        className="text-xs font-bold text-primary hover:text-primary/80 transition-colors"
-                      >
-                        Clear all
-                      </button>
-                    )}
                   </div>
-                  <div className="flex flex-wrap gap-1.5">
-                    {US_STATES.map((state) => (
-                      <button
-                        key={state}
-                        onClick={() => { toggleState(state); setCurrentPage(1); }}
-                        className={cn(
-                          "px-2 py-1 rounded-md text-xs font-bold transition-all",
-                          selectedStates.includes(state)
-                            ? "bg-primary text-white"
-                            : "bg-slate-50 text-slate-500 hover:bg-slate-100"
-                        )}
-                      >
-                        {state}
-                      </button>
-                    ))}
-                  </div>
+                  <Select
+                    value={selectedState}
+                    onValueChange={(v) => { setSelectedState(v); setCurrentPage(1); }}
+                  >
+                    <SelectTrigger className={cn(
+                      "w-full h-[36px] px-3 rounded-lg border-2 bg-white text-sm font-bold outline-none focus:ring-4 focus:ring-primary/10 transition-all text-left",
+                      selectedState === "all"
+                        ? "border-slate-100 text-slate-500 hover:border-slate-200"
+                        : "border-primary/30 text-primary bg-primary/5"
+                    )}>
+                      <SelectValue placeholder="All States" />
+                    </SelectTrigger>
+                    <SelectContent className="max-h-[300px]">
+                      <SelectItem value="all" className="font-bold text-primary">All States</SelectItem>
+                      {US_STATES.map((state) => (
+                        <SelectItem key={state} value={state} className="font-medium text-slate-700">
+                          {state}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
                 </div>
               </CardContent>
             </Card>
@@ -740,7 +769,7 @@ export default function ExplorerClient({
                               className={cn(
                                 "w-9 h-9 rounded-xl flex items-center justify-center transition-all",
                                 eq.is_bookmarked
-                                  ? "bg-orange-50 border-2 border-orange-200 text-orange-500"
+                                  ? "bg-primary/10 border-2 border-primary/30 text-primary"
                                   : userPlan === "free"
                                     ? "bg-slate-50 border-2 border-slate-100 text-slate-400 cursor-not-allowed"
                                     : "bg-white border-2 border-slate-100 text-slate-400 hover:border-primary/30 hover:text-primary"
@@ -760,19 +789,33 @@ export default function ExplorerClient({
                                     toast.error("Upgrade to Pro to add courses to your planner");
                                     return;
                                   }
+                                  if (eq.is_planned) {
+                                    toast.info("Already in your planner");
+                                    return;
+                                  }
                                   openPlannerPicker(eq.equivalency_id);
                                 }}
-                                title={userPlan === "free" ? "Upgrade to Pro" : "Add to Planner"}
+                                title={
+                                  userPlan === "free"
+                                    ? "Upgrade to Pro"
+                                    : eq.is_planned
+                                      ? "Already in your planner"
+                                      : "Add to Planner"
+                                }
                                 className={cn(
                                   "w-9 h-9 rounded-xl flex items-center justify-center transition-all",
                                   userPlan === "free"
                                     ? "bg-slate-50 border-2 border-slate-100 text-slate-400 cursor-not-allowed"
-                                    : plannerEqId === eq.equivalency_id
-                                      ? "bg-primary/10 border-2 border-primary/30 text-primary"
-                                      : "bg-white border-2 border-slate-100 text-slate-400 hover:border-primary/30 hover:text-primary"
+                                    : eq.is_planned
+                                      ? "bg-primary/10 border-2 border-primary/30 text-primary cursor-default"
+                                      : plannerEqId === eq.equivalency_id
+                                        ? "bg-primary/10 border-2 border-primary/30 text-primary"
+                                        : "bg-white border-2 border-slate-100 text-slate-400 hover:border-primary/30 hover:text-primary"
                                 )}
                               >
-                                <CalendarPlus className="w-4 h-4" />
+                                {eq.is_planned
+                                  ? <CalendarCheck className="w-4 h-4" />
+                                  : <CalendarPlus className="w-4 h-4" />}
                               </button>
                               {plannerEqId === eq.equivalency_id && (
                                 <div className="absolute right-0 top-full mt-1 z-20 bg-white border-2 border-slate-100 rounded-xl shadow-lg p-1.5 min-w-[160px]">

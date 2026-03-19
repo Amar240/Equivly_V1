@@ -13,6 +13,7 @@ import { createClient } from "@/lib/supabase/client";
 import { getProfile, updateProfile, type ProfileData } from "@/app/actions/profile";
 import { createCheckoutSession, createPortalSession } from "@/app/actions/stripe";
 import { PRICING_TIERS } from "@/lib/pricing";
+import { SchoolSearch, type SchoolValue, EMPTY_SCHOOL } from "@/components/shared/school-search";
 
 
 export default function SettingsClient({ upgraded, scrollToPricing }: { upgraded?: boolean; scrollToPricing?: boolean }) {
@@ -21,12 +22,13 @@ export default function SettingsClient({ upgraded, scrollToPricing }: { upgraded
   const [isLoading, setIsLoading] = useState(true);
   const [isPending, startTransition] = useTransition();
   const [isBillingPending, startBillingTransition] = useTransition();
-  const [selectedTier, setSelectedTier] = useState<(typeof PRICING_TIERS)[number]["id"]>("fourmonth");
+  const [selectedTier, setSelectedTier] = useState<(typeof PRICING_TIERS)[number]["id"]>("semester");
 
   // Form state
   const [fullName, setFullName] = useState("");
   const [homeState, setHomeState] = useState("");
   const [major, setMajor] = useState("");
+  const [currentSchool, setCurrentSchool] = useState<SchoolValue>({ ...EMPTY_SCHOOL });
 
   useEffect(() => {
     loadProfile();
@@ -45,6 +47,11 @@ export default function SettingsClient({ upgraded, scrollToPricing }: { upgraded
       setFullName(result.data.full_name || "");
       setHomeState(result.data.home_state || "");
       setMajor(result.data.major || "");
+      setCurrentSchool({
+        id: result.data.current_school_id,
+        name: result.data.current_school_name || result.data.unmatched_current_school_name || null,
+        is_supported: result.data.current_school_is_supported ?? false,
+      });
     }
     setIsLoading(false);
   }
@@ -55,6 +62,10 @@ export default function SettingsClient({ upgraded, scrollToPricing }: { upgraded
         full_name: fullName.trim() || undefined,
         home_state: homeState.trim() || undefined,
         major: major.trim() || undefined,
+        current_school_id: currentSchool.id,
+        unmatched_current_school_name: currentSchool.id ? null : currentSchool.name,
+        target_school_id: currentSchool.id,
+        unmatched_target_school_name: currentSchool.id ? null : currentSchool.name,
       });
       if (result.error) {
         toast.error(result.error);
@@ -157,6 +168,7 @@ export default function SettingsClient({ upgraded, scrollToPricing }: { upgraded
                   <SelectValue placeholder="Select your state" />
                 </SelectTrigger>
                 <SelectContent>
+                  <SelectItem value="INTL">International Student</SelectItem>
                   {["AL","AK","AZ","AR","CA","CO","CT","DE","DC","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA","WV","WI","WY"].map((s) => (
                     <SelectItem key={s} value={s}>{s}</SelectItem>
                   ))}
@@ -174,34 +186,14 @@ export default function SettingsClient({ upgraded, scrollToPricing }: { upgraded
             </div>
           </div>
 
-          {/* School info (read-only) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="space-y-2">
-              <Label className="text-xs font-black text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
-                <GraduationCap className="w-3.5 h-3.5" />
-                Current School
-              </Label>
-              <Input
-                value={profile?.current_school_name || "Not set"}
-                className="h-11 rounded-xl border-2 border-slate-200 bg-slate-50 font-medium text-slate-500"
-                disabled
-              />
-            </div>
-            {profile?.target_school_name && (
-              <div className="space-y-2">
-                <Label className="text-xs font-black text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
-                  <MapPin className="w-3.5 h-3.5" />
-                  Target School
-                </Label>
-                <Input
-                  value={profile.target_school_name}
-                  className="h-11 rounded-xl border-2 border-slate-200 bg-slate-50 font-medium text-slate-500"
-                  disabled
-                />
-              </div>
-            )}
+          {/* School info */}
+          <div className="space-y-4 items-end">
+            <SchoolSearch
+              label="Current School"
+              value={currentSchool}
+              onSelect={setCurrentSchool}
+            />
           </div>
-
 
           <Button
             onClick={handleSave}
@@ -294,7 +286,7 @@ export default function SettingsClient({ upgraded, scrollToPricing }: { upgraded
           {!isPro && (
             <div className="space-y-3 pt-2">
               <p className="text-xs font-black text-slate-400 uppercase tracking-wider">Choose a plan</p>
-              <div className="grid grid-cols-2 gap-3">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
                 {PRICING_TIERS.map((tier) => (
                   <button
                     key={tier.id}
@@ -327,16 +319,21 @@ export default function SettingsClient({ upgraded, scrollToPricing }: { upgraded
 
               <Button
                 onClick={handleUpgrade}
-                disabled={isBillingPending}
-                className="w-full h-12 rounded-2xl font-extrabold text-base shadow-xl shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all"
+                disabled={isBillingPending || profile?.is_supported === false}
+                className="w-full h-12 rounded-2xl font-extrabold text-base shadow-xl shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all disabled:opacity-50 disabled:hover:translate-y-0 disabled:shadow-none"
               >
                 {isBillingPending ? (
                   <Loader2 className="w-5 h-5 animate-spin mr-2" />
                 ) : (
                   <Crown className="w-5 h-5 mr-2" />
                 )}
-                Upgrade to Pro
+                {profile?.is_supported === false ? "Unavailable for your school" : "Unlock Pro Access"}
               </Button>
+              {profile?.is_supported === false && (
+                <p className="text-center text-xs text-amber-600 font-bold mt-2">
+                  We don't have course data for your school yet, so Pro features are unavailable.
+                </p>
+              )}
             </div>
           )}
         </CardContent>

@@ -263,6 +263,12 @@ export default function PlannerClient({
                               {course.source_school_name}
                             </p>
                           )}
+                          {!course.is_transfer && schoolName && (
+                            <p className="text-[10px] font-bold text-green-600 mt-0.5 flex items-center gap-1">
+                              <GraduationCap className="w-3 h-3 -translate-y-px" />
+                              {schoolName}
+                            </p>
+                          )}
                         </div>
                         <div className="flex flex-col items-end gap-1 shrink-0">
                           <span className="text-xs font-black text-slate-400">
@@ -271,7 +277,7 @@ export default function PlannerClient({
                           {!course.is_transfer && course.has_equivalencies && (
                             <Link
                               href={`/explore?q=${encodeURIComponent(course.custom_code || course.db_code || "")}`}
-                              className="text-[10px] font-black text-amber-600 bg-amber-50 px-1.5 py-0.5 rounded-md uppercase border border-amber-200 hover:bg-amber-100 transition-colors"
+                              className="text-[10px] font-black text-primary bg-primary/10 px-1.5 py-.5 rounded-md uppercase border border-primary/20 hover:bg-primary/20 transition-colors mt-2.5"
                               onClick={(e) => e.stopPropagation()}
                             >
                               Equiv. Avail.

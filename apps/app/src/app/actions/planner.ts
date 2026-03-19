@@ -157,6 +157,26 @@ export async function addPlannedCourse(
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) return { error: "Unauthorized" };
 
+  // Duplicate check: prevent adding the same course to the same semester twice
+  if (course.equivalency_id) {
+    const { data: existing } = await supabase
+      .from("user_planned_courses")
+      .select("id")
+      .eq("semester_id", semesterId)
+      .eq("equivalency_id", course.equivalency_id)
+      .maybeSingle();
+    if (existing) return { error: "This course is already planned for that semester." };
+  } else if (course.custom_code) {
+    const { data: existing } = await supabase
+      .from("user_planned_courses")
+      .select("id")
+      .eq("semester_id", semesterId)
+      .eq("custom_code", course.custom_code)
+      .eq("is_transfer", false)
+      .maybeSingle();
+    if (existing) return { error: "This course is already planned for that semester." };
+  }
+
   let hasEquivs = false;
 
   // Auto-detect if equivalency exists for this course code (flag only, do NOT auto mark as transfer)

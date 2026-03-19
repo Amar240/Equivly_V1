@@ -3,7 +3,7 @@
 import { useState, useEffect, useTransition } from "react";
 import { Card, CardContent, Button, Input } from "@repo/ui";
 import {
-  Compass,
+  DollarSign,
   CalendarDays,
   Bookmark,
   CheckSquare,
@@ -26,6 +26,7 @@ import {
   deleteNote,
   type Note,
 } from "@/app/actions/notes";
+import { PricingModal } from "@/components/dashboard/pricing-modal";
 
 interface DashboardClientProps {
   firstName: string;
@@ -34,6 +35,9 @@ interface DashboardClientProps {
   bookmarkCount: number;
   semesterCount: number;
   plannedCourseCount: number;
+  potentialSavings: number;
+  userPlan: "free" | "pro";
+  isSupported: boolean;
 }
 
 export default function DashboardClient({
@@ -43,6 +47,9 @@ export default function DashboardClient({
   bookmarkCount,
   semesterCount,
   plannedCourseCount,
+  potentialSavings,
+  userPlan,
+  isSupported,
 }: DashboardClientProps) {
   const [notes, setNotes] = useState<Note[]>([]);
   const [isLoadingNotes, setIsLoadingNotes] = useState(true);
@@ -54,8 +61,8 @@ export default function DashboardClient({
     useCase === "TRANSFER"
       ? "Plan your transfer path"
       : useCase === "EXPLORE"
-      ? "Explore your credit options"
-      : "Find courses & save money";
+        ? "Explore your credit options"
+        : "Save money on your courses";
 
   useEffect(() => {
     loadNotes();
@@ -104,6 +111,8 @@ export default function DashboardClient({
 
   return (
     <div className="p-6 md:p-8 pt-8 md:pt-12 max-w-6xl mx-auto w-full space-y-6">
+      {userPlan === "free" && <PricingModal isSupported={isSupported} />}
+      
       {/* Header */}
       <div className="space-y-1 animate-fade-in-up">
         <h1 className="text-3xl md:text-4xl font-black tracking-tight text-slate-900">
@@ -117,17 +126,39 @@ export default function DashboardClient({
         </p>
       </div>
 
+      {!isSupported && schoolName && (
+        <div className="flex bg-amber-50 border-2 border-amber-200 p-4 rounded-xl items-start gap-4 animate-fade-in-up">
+          <div className="bg-amber-100 p-2 rounded-lg shrink-0">
+            <Sparkles className="w-5 h-5 text-amber-600" />
+          </div>
+          <div className="space-y-1">
+            <h3 className="text-amber-900 font-bold">Transfer data is on its way!</h3>
+            <p className="text-sm text-amber-700/90 font-medium">
+              We don't have course equivalencies for {schoolName} yet, so a few features like the Explorer are temporarily locked. You can still map out your degree manually using the Course Planner!
+            </p>
+          </div>
+        </div>
+      )}
+
       {/* Quick Stats */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-        <Link href="/explore">
+        <Link href={userPlan === "pro" ? "/bookmarks" : "/settings?scroll=pricing"}>
           <Card className="border-2 border-slate-100 hover:border-primary/30 rounded-2xl transition-all hover:shadow-md group cursor-pointer">
             <CardContent className="p-4">
-              <div className="w-10 h-10 bg-primary/10 rounded-xl flex items-center justify-center mb-3 group-hover:bg-primary/20 transition-colors">
-                <Compass className="w-5 h-5 text-primary" />
+              <div className="w-10 h-10 bg-green-50 rounded-xl flex items-center justify-center mb-3 group-hover:bg-green-100 transition-colors">
+                <DollarSign className="w-5 h-5 text-green-600" />
               </div>
-              <p className="text-2xl font-black text-slate-800">Explorer</p>
+              {!isSupported ? (
+                <p className="text-lg font-black text-slate-400">Unavailable</p>
+              ) : userPlan === "pro" ? (
+                <p className="text-2xl font-black text-slate-800">
+                  {potentialSavings > 0 ? `$${potentialSavings.toLocaleString()}` : "$$$"}
+                </p>
+              ) : (
+                <p className="text-lg font-black text-slate-400">Upgrade to find out!</p>
+              )}
               <p className="text-xs font-bold text-slate-400 mt-0.5">
-                Find equivalencies
+                {!isSupported ? "School not supported" : "Potential savings"}
               </p>
             </CardContent>
           </Card>
@@ -169,7 +200,7 @@ export default function DashboardClient({
               </div>
               <p className="text-2xl font-black text-slate-800">{semesterCount}</p>
               <p className="text-xs font-bold text-slate-400 mt-0.5">
-                Terms planned
+                Semesters planned
               </p>
             </CardContent>
           </Card>

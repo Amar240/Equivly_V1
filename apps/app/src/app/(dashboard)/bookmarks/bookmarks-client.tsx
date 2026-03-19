@@ -67,9 +67,10 @@ interface BookmarkItem {
 interface Props {
   schoolName: string | null;
   homeState: string | null;
+  isSupported: boolean;
 }
 
-export default function BookmarksClient({ schoolName, homeState }: Props) {
+export default function BookmarksClient({ schoolName, homeState, isSupported }: Props) {
   const [bookmarks, setBookmarks] = useState<BookmarkItem[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [isPending, startTransition] = useTransition();
@@ -251,15 +252,31 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
 
       {/* Empty State */}
       {!isLoading && bookmarks.length === 0 && (
-        <Card className="border-2 border-slate-100 rounded-2xl">
-          <CardContent className="p-12 text-center">
-            <Bookmark className="w-12 h-12 text-slate-200 mx-auto mb-4" />
-            <p className="text-lg font-bold text-slate-400">No saved courses yet</p>
-            <p className="text-sm text-slate-400 mt-1">
-              Explore equivalencies and bookmark courses you&apos;re interested in.
-            </p>
-          </CardContent>
-        </Card>
+        !isSupported ? (
+          <Card className="border-2 border-slate-100 rounded-2xl overflow-hidden shadow-sm">
+            <CardContent className="p-8 md:p-12 text-center space-y-6">
+              <div className="w-20 h-20 mx-auto bg-amber-50 rounded-3xl flex items-center justify-center">
+                <Bookmark className="w-10 h-10 text-amber-500" />
+              </div>
+              <div className="space-y-3">
+                <h2 className="text-2xl font-black text-slate-800">Bookmarks Unavailable</h2>
+                <p className="text-base text-slate-500 max-w-lg mx-auto font-medium leading-relaxed">
+                  Since we don't have course equivalency data for <strong className="text-slate-700 font-black">{schoolName || "your school"}</strong> yet, you won't be able to bookmark equivalent courses here. We're working hard to add more universities soon!
+                </p>
+              </div>
+            </CardContent>
+          </Card>
+        ) : (
+          <Card className="border-2 border-slate-100 rounded-2xl">
+            <CardContent className="p-12 text-center">
+              <Bookmark className="w-12 h-12 text-slate-200 mx-auto mb-4" />
+              <p className="text-lg font-bold text-slate-400">No saved courses yet</p>
+              <p className="text-sm text-slate-400 mt-1">
+                Explore equivalencies and bookmark courses you&apos;re interested in.
+              </p>
+            </CardContent>
+          </Card>
+        )
       )}
 
       {/* Bookmark Cards */}
@@ -287,8 +304,9 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
             return (
               <Card
                 key={b.id}
+                onClick={() => toggleEmailSelection(eq.id)}
                 className={cn(
-                  "border-2 rounded-2xl transition-all",
+                  "border-2 rounded-2xl transition-all cursor-pointer",
                   isSelected
                     ? "border-primary/30 bg-primary/5"
                     : "border-slate-100 hover:border-slate-200 hover:shadow-md"
@@ -297,8 +315,7 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
                 <CardContent className="p-5">
                   <div className="flex flex-col md:flex-row md:items-center gap-4">
                     {/* Checkbox */}
-                    <button
-                      onClick={() => toggleEmailSelection(eq.id)}
+                    <div
                       className={cn(
                         "w-6 h-6 rounded-lg border-2 flex items-center justify-center shrink-0 transition-all",
                         isSelected
@@ -307,7 +324,7 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
                       )}
                     >
                       {isSelected && <Check className="w-3.5 h-3.5" />}
-                    </button>
+                    </div>
 
                     {/* Source */}
                     <div className="flex-1 min-w-0">
@@ -362,6 +379,7 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
                             href={source.school.website.startsWith("http") ? source.school.website : `https://${source.school.website}`}
                             target="_blank"
                             rel="noopener noreferrer"
+                            onClick={(e) => e.stopPropagation()}
                             className="w-8 h-8 rounded-lg flex items-center justify-center bg-white border-2 border-slate-100 text-slate-400 hover:border-primary/30 hover:text-primary transition-all"
                           >
                             <ExternalLink className="w-3.5 h-3.5" />
@@ -369,7 +387,7 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
                         )}
                         <div className="relative">
                           <button
-                            onClick={() => openPlannerPicker(eq.id)}
+                            onClick={(e) => { e.stopPropagation(); openPlannerPicker(eq.id); }}
                             title="Add to Planner"
                             className={cn(
                               "w-8 h-8 rounded-lg flex items-center justify-center border-2 transition-all",
@@ -381,7 +399,7 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
                             <CalendarPlus className="w-3.5 h-3.5" />
                           </button>
                           {plannerBmId === eq.id && (
-                            <div className="absolute right-0 top-full mt-1 z-20 bg-white border-2 border-slate-100 rounded-xl shadow-lg p-1.5 min-w-[160px]">
+                            <div onClick={(e) => e.stopPropagation()} className="absolute right-0 top-full mt-1 z-20 bg-white border-2 border-slate-100 rounded-xl shadow-lg p-1.5 min-w-[160px]">
                               {plannerLoading ? (
                                 <div className="flex items-center justify-center p-3">
                                   <Loader2 className="w-4 h-4 animate-spin text-primary" />
@@ -397,7 +415,7 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
                                 plannerSemesters.map((sem) => (
                                   <button
                                     key={sem.id}
-                                    onClick={() => handleAddToPlanner(sem.id, b)}
+                                    onClick={(e) => { e.stopPropagation(); handleAddToPlanner(sem.id, b); }}
                                     className="w-full text-left px-3 py-2 text-sm font-bold text-slate-600 hover:bg-primary/5 hover:text-primary rounded-lg transition-colors"
                                   >
                                     {sem.label}
@@ -408,7 +426,7 @@ export default function BookmarksClient({ schoolName, homeState }: Props) {
                           )}
                         </div>
                         <button
-                          onClick={() => handleRemoveBookmark(eq.id)}
+                          onClick={(e) => { e.stopPropagation(); handleRemoveBookmark(eq.id); }}
                           disabled={isPending}
                           className="w-8 h-8 rounded-lg flex items-center justify-center bg-white border-2 border-slate-100 text-slate-400 hover:border-red-200 hover:text-red-500 hover:bg-red-50 transition-all"
                         >

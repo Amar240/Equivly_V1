@@ -15,18 +15,15 @@ export async function requestSchoolSupport(
         return { error: "Unauthorized" };
     }
 
-    const { error } = await supabase.from("school_demand").upsert(
+    const { error } = await supabase.from("school_demand").insert(
         {
             user_id: user.id,
             school_id: schoolId,
             school_name: schoolName,
-        },
-        {
-            onConflict: "user_id",
         }
     );
 
-    if (error) {
+    if (error && error.code !== "23505") {
         console.error("School demand insert error:", error);
         return { error: error.message };
     }

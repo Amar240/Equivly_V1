@@ -11,18 +11,29 @@ export default function FeedbackButton() {
   const [open, setOpen] = useState(false);
   const [feedbackType, setFeedbackType] = useState("suggestion");
   const [feedbackMessage, setFeedbackMessage] = useState("");
+  const [device, setDevice] = useState("");
   const [isPending, startTransition] = useTransition();
 
   function handleClose() {
     setOpen(false);
     setFeedbackMessage("");
+    setDevice("");
     setFeedbackType("suggestion");
   }
 
   function handleSubmit() {
     if (!feedbackMessage.trim()) return;
+    if (feedbackType === "bug" && !device.trim()) {
+      toast.error("Please specify your device/browser.");
+      return;
+    }
+
+    const finalMessage = feedbackType === "bug" 
+      ? `[Device: ${device.trim()}]\n\n${feedbackMessage.trim()}`
+      : feedbackMessage.trim();
+
     startTransition(async () => {
-      const result = await submitFeedback(feedbackType, feedbackMessage.trim());
+      const result = await submitFeedback(feedbackType, finalMessage);
       if (result.error) {
         toast.error(result.error);
       } else {
@@ -84,6 +95,16 @@ export default function FeedbackButton() {
               ))}
             </div>
 
+            {feedbackType === "bug" && (
+              <input
+                type="text"
+                placeholder="What device/browser are you on?"
+                value={device}
+                onChange={(e) => setDevice(e.target.value)}
+                className="w-full h-10 rounded-xl border-2 border-slate-200 px-3 text-sm focus:border-primary/50 focus:ring-4 focus:ring-primary/10 transition-all outline-none"
+              />
+            )}
+
             <textarea
               placeholder="Tell us what's on your mind..."
               value={feedbackMessage}
@@ -96,7 +117,7 @@ export default function FeedbackButton() {
                 size="sm"
                 className="flex-1 h-9 rounded-lg text-xs font-bold"
                 onClick={handleSubmit}
-                disabled={isPending || !feedbackMessage.trim()}
+                disabled={isPending || !feedbackMessage.trim() || (feedbackType === "bug" && !device.trim())}
               >
                 <Send className="w-3.5 h-3.5 mr-1.5" />
                 Send
