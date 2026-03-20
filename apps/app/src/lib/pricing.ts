@@ -4,7 +4,7 @@ export const PRICING_TIERS = [
     label: "Monthly Subscription",
     price: "$4.99",
     period: "/ month",
-    priceId: "price_1TCT9sL99lxNGAQpg3eVMTi2",
+    priceId: process.env.NEXT_PUBLIC_STRIPE_PRICE_MONTHLY!,
     badge: null,
   },
   {
@@ -12,7 +12,7 @@ export const PRICING_TIERS = [
     label: "Semester Subscription",
     price: "$14.99",
     period: "/ semester",
-    priceId: "price_1TCT8zL99lxNGAQpA9CPAHXc",
+    priceId: process.env.NEXT_PUBLIC_STRIPE_PRICE_SEMESTER!,
     badge: "Popular",
   },
   {
@@ -20,7 +20,7 @@ export const PRICING_TIERS = [
     label: "Annual Subscription",
     price: "$39.99",
     period: "/ year",
-    priceId: "price_1TCT7rL99lxNGAQp4L0W81Ig",
+    priceId: process.env.NEXT_PUBLIC_STRIPE_PRICE_ANNUAL!,
     badge: "Best value",
   },
 ] as const;
