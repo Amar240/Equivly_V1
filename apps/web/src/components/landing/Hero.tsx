@@ -51,7 +51,7 @@ export default function Hero() {
             <span className="text-sm font-extrabold text-slate-600 tracking-wide uppercase">Course Equivalency Platform</span>
           </div>
 
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-black mb-8 leading-[1.1] tracking-tight text-slate-800 drop-shadow-sm">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-8 leading-[1.1] tracking-tight text-slate-800 drop-shadow-sm">
             Save Time & Money <br />
             <span className="text-primary inline-block transform hover:scale-105 transition-transform duration-300 relative">
               on Your Degree
@@ -59,8 +59,8 @@ export default function Hero() {
             </span>
           </h1>
 
-          <p className="text-xl md:text-2xl text-slate-500 mb-8 max-w-2xl mx-auto leading-relaxed font-semibold">
-            Find approved equivalent courses at community colleges that count toward your degree requirements so you can pay less, plan your path, and graduate on time.
+          <p className="text-lg md:text-xl text-slate-500 mb-8 max-w-2xl mx-auto leading-relaxed font-semibold">
+            Search your required courses to see approved equivalents at community colleges and other colleges so you can save thousands.
             <span className="block mt-4 text-slate-800 font-bold">For college students</span>
           </p>
 
@@ -68,14 +68,13 @@ export default function Hero() {
           <div className="max-w-xl mx-auto mb-16 relative flex flex-col sm:flex-row justify-center gap-4">
             <Link
               href={`${process.env.NEXT_PUBLIC_APP_URL}/register`}
-              className="inline-flex justify-center items-center gap-3 h-16 px-10 bg-primary hover:bg-primary/90 text-white text-xl rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-primary/30 hover:shadow-primary/50 hover:-translate-y-1 active:scale-95 group"
+              className="inline-flex justify-center items-center gap-3 h-12 sm:h-14 px-6 sm:px-8 bg-primary hover:bg-primary/90 text-white text-base sm:text-lg rounded-xl sm:rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-primary/30 hover:shadow-primary/50 hover:-translate-y-1 active:scale-95 group"
             >
               Sign Up
-              <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" strokeWidth={3} />
             </Link>
             <Link
               href="/colleges"
-              className="inline-flex justify-center items-center gap-3 h-16 px-10 bg-white border-4 border-slate-100 hover:border-slate-200 text-slate-600 hover:text-slate-800 text-xl rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-slate-200/30 hover:-translate-y-1 active:scale-95 group"
+              className="inline-flex justify-center items-center gap-3 h-12 sm:h-14 px-6 sm:px-8 bg-white border-4 border-slate-100 hover:border-slate-200 text-slate-600 hover:text-slate-800 text-base sm:text-lg rounded-xl sm:rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-slate-200/30 hover:-translate-y-1 active:scale-95 group"
             >
               Browse Colleges
             </Link>
@@ -89,11 +88,11 @@ export default function Hero() {
             </div>
             <div className="flex items-center gap-3 group hover:-translate-y-1 transition-transform cursor-default">
               <div className="bg-blue-100 p-2 rounded-xl group-hover:bg-blue-200 transition-colors"><Star className="w-5 h-5 text-blue-600" strokeWidth={3} /></div>
-              Plan Your Degree Path Clearly
+              Plan Your Degree Path
             </div>
             <div className="flex items-center gap-3 group hover:-translate-y-1 transition-transform cursor-default">
               <div className="bg-orange-100 p-2 rounded-xl group-hover:bg-orange-200 transition-colors"><Check className="w-5 h-5 text-orange-600" strokeWidth={3} /></div>
-              Know What Counts Before You Enroll
+              Everything in One Place
             </div>
           </div>
 

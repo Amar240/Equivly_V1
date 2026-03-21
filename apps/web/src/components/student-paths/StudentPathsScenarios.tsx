@@ -31,13 +31,13 @@ const SCENARIOS = [
 
 export default function StudentPathsScenarios() {
   return (
-    <section className="py-32 px-4 bg-white">
+    <section className="py-24 px-4 bg-white">
       <div className="container mx-auto max-w-5xl">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-black text-slate-800 mb-6 tracking-tight">
             Common Scenarios
           </h2>
-          <p className="text-xl text-slate-500 font-bold max-w-2xl mx-auto">
+          <p className="text-lg md:text-xl text-slate-500 font-bold max-w-2xl mx-auto">
             Actionable strategies used by students to optimize their degree path.
           </p>
         </div>
@@ -48,8 +48,8 @@ export default function StudentPathsScenarios() {
               key={i} 
               className="group bg-slate-50 rounded-[2.5rem] p-10 border-[3px] border-slate-100 hover:border-slate-200 transition-all duration-300 hover:bg-white hover:shadow-2xl hover:shadow-slate-200/50 hover:-translate-y-2 flex flex-col h-full"
             >
-              <div className="w-20 h-20 rounded-3xl bg-white border-2 border-slate-100 shadow-sm flex items-center justify-center mb-8 shrink-0 transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-3">
-                <scenario.icon className="w-10 h-10 text-slate-700 group-hover:text-primary transition-colors" strokeWidth={2.5} />
+              <div className="w-16 h-16 rounded-2xl bg-white border-2 border-slate-100 shadow-sm flex items-center justify-center mb-8 shrink-0 transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-3">
+                <scenario.icon className="w-8 h-8 text-slate-700 group-hover:text-primary transition-colors" strokeWidth={2.5} />
               </div>
               
               <div className="flex-1">

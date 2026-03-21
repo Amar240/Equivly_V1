@@ -9,10 +9,10 @@ export default function WhyEquivalencyMatters() {
         <div className="inline-flex items-center justify-center p-3 bg-blue-100 rounded-2xl mb-8">
             <Info className="w-8 h-8 text-blue-600" strokeWidth={3} />
         </div>
-        <h2 className="text-3xl md:text-5xl font-black text-slate-800 mb-8 leading-tight">
+        <h2 className="text-3xl md:text-4xl font-black text-slate-800 mb-8 leading-tight">
           You do not have to take every required course at your college
         </h2>
-        <div className="text-xl md:text-2xl text-slate-600 font-medium leading-relaxed max-w-3xl mx-auto space-y-6">
+        <div className="text-lg md:text-xl text-slate-600 font-medium leading-relaxed max-w-3xl mx-auto space-y-6">
             <p>
                 Many required courses can be taken at community colleges or other colleges and still count toward your degree path if they are approved equivalents.
             </p>

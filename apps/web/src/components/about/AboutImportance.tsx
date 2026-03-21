@@ -28,13 +28,13 @@ const OPPORTUNITIES = [
 
 export default function AboutImportance() {
   return (
-    <section className="py-24 md:py-32 px-4 bg-white relative overflow-hidden">
+    <section className="py-24 px-4 bg-white relative overflow-hidden">
       <div className="container mx-auto max-w-5xl">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-black text-slate-800 mb-8 leading-tight">
             What Makes This Important
           </h2>
-          <p className="text-xl md:text-2xl text-slate-500 font-bold max-w-3xl mx-auto leading-relaxed">
+          <p className="text-lg md:text-xl text-slate-500 font-bold max-w-3xl mx-auto leading-relaxed">
             Many required courses can be taken at community colleges or other colleges and still count toward your degree if they are approved equivalents.
           </p>
         </div>

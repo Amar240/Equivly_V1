@@ -18,7 +18,7 @@ export default function PrivacyHero() {
           </span>
         </div>
 
-        <h1 className="text-5xl md:text-7xl font-black text-slate-800 mb-6 tracking-tight leading-[1.1]">
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-slate-800 mb-6 tracking-tight leading-[1.1]">
           Privacy{" "}
           <span className="text-primary relative inline-block">
             Policy
@@ -26,7 +26,7 @@ export default function PrivacyHero() {
           </span>
         </h1>
 
-        <p className="text-xl md:text-2xl text-slate-500 font-bold max-w-3xl mx-auto leading-relaxed">
+        <p className="text-lg md:text-xl text-slate-500 font-bold max-w-3xl mx-auto leading-relaxed">
           We built Equivly to help students succeed — not to profit from your
           data. Here is exactly what we collect, why we collect it, and how we
           protect it.

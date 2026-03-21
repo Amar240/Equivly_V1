@@ -19,8 +19,11 @@ export async function GET(request: Request) {
           .eq("id", user.id)
           .single();
 
-        if (!profile || !profile.onboarding_completed) {
-          return NextResponse.redirect(`${process.env.NEXT_PUBLIC_APP_URL}/onboarding`);
+        // Don't redirect to onboarding if this is a password reset flow
+        if (next !== "/reset-password") {
+          if (!profile || !profile.onboarding_completed) {
+            return NextResponse.redirect(`${process.env.NEXT_PUBLIC_APP_URL}/onboarding`);
+          }
         }
       }
 
@@ -28,7 +31,7 @@ export async function GET(request: Request) {
       const isLocalEnv = process.env.NODE_ENV === "development";
 
       if (isLocalEnv) {
-        return NextResponse.redirect(`${origin}${next}`);
+        return NextResponse.redirect(`${process.env.NEXT_PUBLIC_APP_URL}${next}`);
       } else if (forwardedHost) {
         return NextResponse.redirect(`https://${forwardedHost}${next}`);
       } else {
@@ -38,5 +41,5 @@ export async function GET(request: Request) {
   }
 
   // return the user to an error page with instructions
-  return NextResponse.redirect(`${origin}/login?error=auth-code-error`);
+  return NextResponse.redirect(`${process.env.NEXT_PUBLIC_APP_URL}/login?error=auth-code-error`);
 }

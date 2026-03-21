@@ -35,15 +35,15 @@ export default function PageHero({
         <div className={`inline-block px-6 py-2 rounded-full font-black text-sm mb-6 uppercase tracking-widest animate-in fade-in zoom-in duration-500 ${colorMap[badgeColor]}`}>
           {badge}
         </div>
-        <h1 className="text-5xl md:text-7xl font-black text-slate-800 mb-8 tracking-tight">
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-slate-800 mb-8 tracking-tight">
           {title}
         </h1>
-        <p className="text-xl md:text-2xl text-slate-500 max-w-2xl mx-auto font-bold leading-relaxed mb-10">
+        <p className="text-lg md:text-xl text-slate-500 max-w-2xl mx-auto font-bold leading-relaxed mb-10">
           {description}
         </p>
         {onAction ? (
           <Button
-            className="h-14 px-8 text-lg rounded-2xl font-extrabold uppercase shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-1 transition-all"
+            className="h-12 sm:h-14 px-6 sm:px-8 text-base sm:text-lg rounded-xl sm:rounded-2xl font-extrabold uppercase shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-1 transition-all"
             onClick={onAction}
           >
             {actionLabel}
@@ -51,7 +51,7 @@ export default function PageHero({
         ) : (
           <Link
             href={`${process.env.NEXT_PUBLIC_APP_URL}/register`}
-            className="inline-flex items-center justify-center h-14 px-8 text-lg rounded-2xl font-extrabold uppercase shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-1 transition-all bg-primary text-primary-foreground border-b-4 border-b-primary/60 hover:bg-primary/90 active:border-b-0"
+            className="inline-flex items-center justify-center h-12 sm:h-14 px-6 sm:px-8 text-base sm:text-lg rounded-xl sm:rounded-2xl font-extrabold uppercase shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-1 transition-all bg-primary text-primary-foreground border-b-4 border-b-primary/60 hover:bg-primary/90 active:border-b-0"
           >
             {actionLabel}
           </Link>

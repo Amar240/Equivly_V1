@@ -4,7 +4,7 @@ import { Building2, Compass } from "lucide-react";
 
 export default function AboutMission() {
   return (
-    <section className="py-24 md:py-32 px-4 bg-slate-900 relative overflow-hidden">
+    <section className="py-24 px-4 bg-slate-900 relative overflow-hidden">
       {/* Pristine pure dark background, strictly controlled contrast so it doesn't clash */}
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-slate-800/50 rounded-full blur-[100px] pointer-events-none -translate-y-1/2 translate-x-1/3" />
       
@@ -20,12 +20,12 @@ export default function AboutMission() {
                 What We Are Building
               </h2>
             </div>
-            <p className="text-3xl md:text-5xl font-black text-white leading-tight mb-8">
+            <p className="text-3xl md:text-4xl font-black text-white leading-tight mb-8">
               A system where college students can clearly understand:
             </p>
             <ul className="space-y-4 mb-8 pl-4 border-l-2 border-slate-700">
               {["What courses count", "Where they can take them", "How they fit into their degree path"].map((item, i) => (
-                <li key={i} className="flex items-center gap-4 text-xl md:text-2xl font-bold text-slate-400">
+                <li key={i} className="flex items-center gap-4 text-lg md:text-xl font-bold text-slate-400">
                   <div className="w-2 h-2 rounded-full bg-slate-500" />
                   {item}
                 </li>
@@ -47,7 +47,7 @@ export default function AboutMission() {
                   Our Mission
                 </h2>
               </div>
-              <p className="text-2xl md:text-3xl font-medium text-slate-300 leading-relaxed">
+              <p className="text-xl md:text-2xl font-medium text-slate-300 leading-relaxed">
                 Help college students <strong className="text-white font-black">save money</strong> on required courses, <strong className="text-white font-black">avoid wasted time</strong> and credits, and <strong className="text-white font-black">stay on track</strong> to graduate.
               </p>
             </div>

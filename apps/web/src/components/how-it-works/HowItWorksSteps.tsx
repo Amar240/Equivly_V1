@@ -63,7 +63,7 @@ const STEPS = [
 
 export default function HowItWorksSteps() {
   return (
-    <section className="py-32 px-4 bg-slate-50 relative overflow-hidden border-b border-slate-200">
+    <section className="py-24 px-4 bg-slate-50 relative overflow-hidden border-b border-slate-200">
       <div className="container mx-auto max-w-5xl relative">
         
         <div className="hidden lg:block absolute top-0 bottom-0 left-1/2 -translate-x-[2px] w-1 bg-slate-200 rounded-full" />

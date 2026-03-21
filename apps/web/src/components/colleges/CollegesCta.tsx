@@ -23,7 +23,6 @@ export default function CollegesCta() {
             className="inline-flex justify-center items-center gap-3 h-14 px-8 bg-white text-primary text-base rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl hover:-translate-y-1 active:scale-95 group"
           >
             Create Account
-            <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" strokeWidth={3} />
           </Link>
           <a
             href="#browse"

@@ -11,6 +11,7 @@ import {
   BookOpen,
   X,
   ChevronDown,
+  Equal,
 } from "lucide-react";
 import { cn } from "@repo/ui";
 import { toast } from "sonner";
@@ -237,7 +238,7 @@ export default function PlannerClient({
                 <CardContent className="p-3 space-y-2 min-h-[80px]">
                   {/* Course Cards */}
                   {sem.courses.map((course) => {
-                    const code = course.db_code || course.custom_code || "—";
+                    const baseCode = course.db_code || course.custom_code || "—";
                     const title = course.db_title || course.custom_title || "Untitled";
 
                     return (
@@ -251,21 +252,25 @@ export default function PlannerClient({
                         )}
                       >
                         <div className="flex-1 min-w-0">
-                          <p className="text-sm font-bold text-slate-800 truncate">
-                            {code}
-                          </p>
-                          <p className="text-xs font-medium text-slate-500 truncate">
+                          <div className="flex items-center gap-1.5 text-sm font-bold text-slate-800 truncate">
+                            <span className="truncate">{baseCode}</span>
+                            {course.is_transfer && course.target_db_code && (
+                              <>
+                                <ArrowLeftRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                                <span className="truncate">{course.target_db_code}</span>
+                              </>
+                            )}
+                          </div>
+                          <p className="text-xs font-medium text-slate-500 truncate mt-0.5">
                             {title}
                           </p>
                           {course.is_transfer && course.source_school_name && (
                             <p className="text-[10px] font-bold text-primary mt-0.5 flex items-center gap-1">
-                              <ArrowLeftRight className="w-3 h-3" />
                               {course.source_school_name}
                             </p>
                           )}
                           {!course.is_transfer && schoolName && (
                             <p className="text-[10px] font-bold text-green-600 mt-0.5 flex items-center gap-1">
-                              <GraduationCap className="w-3 h-3 -translate-y-px" />
                               {schoolName}
                             </p>
                           )}

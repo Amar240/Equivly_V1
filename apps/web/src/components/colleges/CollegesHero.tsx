@@ -20,28 +20,26 @@ export default function CollegesHero() {
           <span className="text-sm font-extrabold text-slate-600 tracking-wide uppercase">Growing College by College</span>
         </div>
 
-        <h1 className="text-5xl md:text-7xl font-black text-slate-800 mb-6 tracking-tight leading-tight">
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-slate-800 mb-6 tracking-tight leading-tight">
           Colleges on <span className="text-primary">Equivly</span>
         </h1>
 
-        <p className="text-xl md:text-2xl text-slate-500 font-bold max-w-2xl mx-auto leading-relaxed mb-12">
+        <p className="text-lg md:text-xl text-slate-500 font-bold max-w-2xl mx-auto leading-relaxed mb-12">
           Browse available colleges or request yours to start planning your degree path
         </p>
 
         <div className="flex flex-col sm:flex-row justify-center gap-4">
           <a
             href="#browse"
-            className="inline-flex justify-center items-center gap-3 h-14 px-8 bg-primary text-white text-base rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-primary/30 hover:shadow-primary/50 hover:-translate-y-1 active:scale-95"
+            className="inline-flex justify-center items-center gap-3 h-12 sm:h-14 px-6 sm:px-8 bg-primary text-white text-base sm:text-lg rounded-xl sm:rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-primary/30 hover:shadow-primary/50 hover:-translate-y-1 active:scale-95"
           >
             Browse Colleges
-            <ArrowRight className="w-5 h-5" strokeWidth={3} />
           </a>
 
           <a
             href="#request"
-            className="inline-flex justify-center items-center gap-3 h-14 px-8 bg-white border-4 border-slate-100 hover:border-slate-200 text-slate-600 hover:text-slate-800 text-base rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-slate-200/30 hover:-translate-y-1 active:scale-95"
+            className="inline-flex justify-center items-center gap-3 h-12 sm:h-14 px-6 sm:px-8 bg-white border-4 border-slate-100 hover:border-slate-200 text-slate-600 hover:text-slate-800 text-base sm:text-lg rounded-xl sm:rounded-2xl font-black uppercase tracking-wider transition-all shadow-xl shadow-slate-200/30 hover:-translate-y-1 active:scale-95"
           >
-            <Mail className="w-5 h-5" strokeWidth={3} />
             Request a College
           </a>
         </div>

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Mail } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -36,9 +37,20 @@ export default function Footer() {
           <div>
             <h4 className="font-bold text-slate-800 mb-4">Company</h4>
             <ul className="space-y-2 text-sm text-slate-500 font-medium">
-              <li><a href="/about" className="hover:text-primary">About Us</a></li>
-              {/* <li><a href="/affiliates" className="hover:text-primary">Affiliates</a></li> */}
-              <li><a href="/privacy" className="hover:text-primary">Privacy Policy</a></li>
+              <li><a href="/about" className="hover:text-primary transition-colors">About Us</a></li>
+              {/* <li><a href="/affiliates" className="hover:text-primary transition-colors">Affiliates</a></li> */}
+              <li><a href="/privacy" className="hover:text-primary transition-colors">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-bold text-slate-800 mb-4">Contact</h4>
+            <ul className="space-y-2 text-sm text-slate-500 font-medium">
+              <li>
+                <a href="mailto:support@equivly.com" className="flex items-center gap-2 hover:text-primary transition-colors group">
+                  support@equivly.com
+                </a>
+              </li>
             </ul>
           </div>
         </div>

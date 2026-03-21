@@ -28,6 +28,8 @@ export interface PlannedCourse {
   // Joined from courses table
   db_code?: string;
   db_title?: string;
+  // Joined from course_equivalencies -> target_course
+  target_db_code?: string;
 }
 
 // --- Semesters ---
@@ -52,7 +54,10 @@ export async function getSemesters(): Promise<{ data: Semester[]; error: string 
     .from("user_planned_courses")
     .select(`
       *,
-      course:courses(course_code_raw, title)
+      course:courses(course_code_raw, title),
+      equivalency:course_equivalencies(
+        target_course:courses!course_equivalencies_target_course_id_fkey(course_code_raw)
+      )
     `)
     .in("semester_id", semesterIds)
     .order("created_at", { ascending: true });
@@ -76,6 +81,7 @@ export async function getSemesters(): Promise<{ data: Semester[]; error: string 
       has_equivalencies: c.has_equivalencies,
       db_code: c.course?.course_code_raw,
       db_title: c.course?.title,
+      target_db_code: c.equivalency?.target_course?.course_code_raw,
     });
   });
 

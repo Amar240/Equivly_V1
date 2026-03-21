@@ -14,17 +14,17 @@ export default function PricingHero() {
           </div>
         </div>
 
-        <h1 className="text-5xl md:text-7xl font-black text-slate-800 mb-6 tracking-tight">
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-slate-800 mb-6 tracking-tight">
           Start Free. <span className="text-primary block md:inline">Unlock Everything.</span>
         </h1>
 
-        <p className="text-xl text-slate-500 max-w-2xl mx-auto font-bold mb-10 leading-relaxed">
+        <p className="text-lg sm:text-xl text-slate-500 max-w-2xl mx-auto font-bold mb-10 leading-relaxed">
           Explore course equivalencies for free. Upgrade to Pro for complete savings tracking, AI academic advisor, and comprehensive degree planning tools.
         </p>
 
         <Link
           href={`${process.env.NEXT_PUBLIC_APP_URL}/register`}
-          className="inline-flex items-center justify-center h-14 px-8 text-lg rounded-2xl font-extrabold uppercase shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-1 transition-all bg-primary text-primary-foreground hover:bg-primary/90"
+          className="inline-flex items-center justify-center h-12 sm:h-14 px-6 sm:px-8 text-base sm:text-lg rounded-xl sm:rounded-2xl font-extrabold uppercase shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-1 transition-all bg-primary text-primary-foreground hover:bg-primary/90"
         >
           Start Free
         </Link>
