@@ -1,6 +1,7 @@
 import "@/app/globals.css";
 import type { Metadata, Viewport } from "next";
 import { Nunito } from "next/font/google";
+import Script from "next/script";
 import Navbar from "@/components/landing/Navbar";
 import PartnerModal from "@/components/layout/PartnerModal";
 import { ModalProvider } from "@/context/ModalContext";
@@ -44,6 +45,19 @@ export default function RootLayout({
           }} />
           {/* </WaitlistProvider> */}
         </ModalProvider>
+        {/* Google tag (gtag.js) */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-DEGLMXHTVQ"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-DEGLMXHTVQ');
+          `}
+        </Script>
       </body>
     </html>
   );
