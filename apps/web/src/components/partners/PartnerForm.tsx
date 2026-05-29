@@ -66,7 +66,7 @@ export default function PartnerForm({ className }: { className?: string }) {
         </div>
         <h3 className="text-2xl font-black text-slate-800 mb-2">Application Received!</h3>
         <p className="text-slate-500 font-bold max-w-xs mx-auto">
-          Thanks for your interest in partnering with us. We'll review your application and be in touch soon!
+          Thanks for your interest in partnering with us. We&apos;ll review your application and be in touch soon!
         </p>
       </div>
     );

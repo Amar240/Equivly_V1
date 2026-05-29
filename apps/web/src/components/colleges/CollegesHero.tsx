@@ -1,8 +1,5 @@
 "use client";
 
-import Link from "next/link";
-import { ArrowRight, Mail } from "lucide-react";
-
 export default function CollegesHero() {
   return (
     <section className="relative py-28 px-4 overflow-hidden bg-slate-50 border-b border-slate-200">

@@ -1,0 +1,6 @@
+exam_type,exam_name,admit_year_start,admit_year_end,minimum_score,credit_hours,equivalent_course_code,equivalent_course_title,requirement_satisfied,notes
+AP,Calculus AB,2024,2025,4,4,MATH 241,Calculus I,MATH gen ed,
+AP,Calculus AB,2024,2025,5,4,MATH 241,Calculus I,MATH gen ed,Higher score same credit
+AP,Calculus BC,2024,2025,4,8,MATH 241+242,Calculus I and II,MATH gen ed,Awards two courses
+IB,Higher Level Mathematics,2024,2025,5,4,MATH 241,Calculus I,MATH gen ed,
+CLEP,College Mathematics,2024,2025,50,3,MATH 113,Contemporary Mathematics,MATH gen ed,

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="-apple-system, system-ui, Segoe UI, sans-serif">
+  <title>Equivly — How the System Works</title>
+  <desc>A simple overview of the Equivly platform showing the four layers: front door, applications, brain, and monitoring.</desc>
+
+  <!-- Title -->
+  <text x="600" y="40" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">How Equivly Works</text>
+  <text x="600" y="68" text-anchor="middle" font-size="14" fill="#64748b">A simple view of what each part of the system does</text>
+
+  <!-- Layer 1: Front Door -->
+  <rect x="60" y="100" width="1080" height="120" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="80" y="128" font-size="14" font-weight="700" fill="#1e40af">FRONT DOOR — security &amp; speed</text>
+  <text x="80" y="146" font-size="12" fill="#475569">When anyone visits equivly.com, they pass through this layer first.</text>
+
+  <g>
+    <rect x="100" y="160" width="220" height="50" rx="8" fill="white" stroke="#3b82f6"/>
+    <text x="210" y="182" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Phone Book</text>
+    <text x="210" y="200" text-anchor="middle" font-size="11" fill="#64748b">Turns the URL into an address</text>
+  </g>
+
+  <g>
+    <rect x="340" y="160" width="220" height="50" rx="8" fill="white" stroke="#3b82f6"/>
+    <text x="450" y="182" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Security Guard</text>
+    <text x="450" y="200" text-anchor="middle" font-size="11" fill="#64748b">Blocks attacks &amp; bad traffic</text>
+  </g>
+
+  <g>
+    <rect x="580" y="160" width="220" height="50" rx="8" fill="white" stroke="#3b82f6"/>
+    <text x="690" y="182" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Lock Icon</text>
+    <text x="690" y="200" text-anchor="middle" font-size="11" fill="#64748b">Encrypts every connection</text>
+  </g>
+
+  <g>
+    <rect x="820" y="160" width="220" height="50" rx="8" fill="white" stroke="#3b82f6"/>
+    <text x="930" y="182" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Global Cache</text>
+    <text x="930" y="200" text-anchor="middle" font-size="11" fill="#64748b">Loads pages fast worldwide</text>
+  </g>
+
+  <!-- arrow down -->
+  <path d="M 600 230 L 600 250" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 2: Applications -->
+  <rect x="60" y="260" width="1080" height="160" rx="12" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+  <text x="80" y="288" font-size="14" font-weight="700" fill="#166534">APPLICATIONS — the three doors visitors walk through</text>
+  <text x="80" y="306" font-size="12" fill="#475569">Three different websites for three different audiences. All built from the same codebase.</text>
+
+  <g>
+    <rect x="100" y="320" width="320" height="80" rx="8" fill="white" stroke="#22c55e"/>
+    <text x="260" y="346" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Marketing Site</text>
+    <text x="260" y="368" text-anchor="middle" font-size="12" fill="#64748b">equivly.com</text>
+    <text x="260" y="388" text-anchor="middle" font-size="11" fill="#64748b">Where registrars learn what we do</text>
+  </g>
+
+  <g>
+    <rect x="440" y="320" width="320" height="80" rx="8" fill="white" stroke="#22c55e"/>
+    <text x="600" y="346" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Student App</text>
+    <text x="600" y="368" text-anchor="middle" font-size="12" fill="#64748b">app.equivly.com</text>
+    <text x="600" y="388" text-anchor="middle" font-size="11" fill="#64748b">Where students search, plan, save</text>
+  </g>
+
+  <g>
+    <rect x="780" y="320" width="320" height="80" rx="8" fill="white" stroke="#22c55e"/>
+    <text x="940" y="346" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Internal Admin Tool</text>
+    <text x="940" y="368" text-anchor="middle" font-size="12" fill="#64748b">admin.equivly.com (us only)</text>
+    <text x="940" y="388" text-anchor="middle" font-size="11" fill="#64748b">Where we onboard new schools</text>
+  </g>
+
+  <!-- arrow down -->
+  <path d="M 600 430 L 600 450" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 3: Brain -->
+  <rect x="60" y="460" width="1080" height="200" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="80" y="488" font-size="14" font-weight="700" fill="#92400e">THE BRAIN — where the real work happens</text>
+  <text x="80" y="506" font-size="12" fill="#475569">Behind the scenes: storage, calculations, AI. Everything stays inside Amazon's secure data centers.</text>
+
+  <g>
+    <rect x="100" y="520" width="240" height="120" rx="8" fill="white" stroke="#f59e0b"/>
+    <text x="220" y="548" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Database</text>
+    <text x="220" y="572" text-anchor="middle" font-size="11" fill="#64748b">Schools, courses,</text>
+    <text x="220" y="588" text-anchor="middle" font-size="11" fill="#64748b">equivalencies, students,</text>
+    <text x="220" y="604" text-anchor="middle" font-size="11" fill="#64748b">planners, audit logs</text>
+    <text x="220" y="624" text-anchor="middle" font-size="10" fill="#92400e" font-style="italic">Encrypted at rest</text>
+  </g>
+
+  <g>
+    <rect x="360" y="520" width="240" height="120" rx="8" fill="white" stroke="#f59e0b"/>
+    <text x="480" y="548" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">File Storage</text>
+    <text x="480" y="572" text-anchor="middle" font-size="11" fill="#64748b">Degree audit PDFs,</text>
+    <text x="480" y="588" text-anchor="middle" font-size="11" fill="#64748b">school CSV files,</text>
+    <text x="480" y="604" text-anchor="middle" font-size="11" fill="#64748b">logos, backups</text>
+    <text x="480" y="624" text-anchor="middle" font-size="10" fill="#92400e" font-style="italic">Encrypted, private</text>
+  </g>
+
+  <g>
+    <rect x="620" y="520" width="240" height="120" rx="8" fill="white" stroke="#f59e0b"/>
+    <text x="740" y="548" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Workers</text>
+    <text x="740" y="572" text-anchor="middle" font-size="11" fill="#64748b">Run search queries,</text>
+    <text x="740" y="588" text-anchor="middle" font-size="11" fill="#64748b">process uploads,</text>
+    <text x="740" y="604" text-anchor="middle" font-size="11" fill="#64748b">send emails</text>
+    <text x="740" y="624" text-anchor="middle" font-size="10" fill="#92400e" font-style="italic">On-demand only</text>
+  </g>
+
+  <g>
+    <rect x="880" y="520" width="240" height="120" rx="8" fill="white" stroke="#f59e0b"/>
+    <text x="1000" y="548" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">AI</text>
+    <text x="1000" y="572" text-anchor="middle" font-size="11" fill="#64748b">Reads degree audits,</text>
+    <text x="1000" y="588" text-anchor="middle" font-size="11" fill="#64748b">extracts AP/IB data,</text>
+    <text x="1000" y="604" text-anchor="middle" font-size="11" fill="#64748b">suggests matches</text>
+    <text x="1000" y="624" text-anchor="middle" font-size="10" fill="#92400e" font-style="italic">All inside AWS</text>
+  </g>
+
+  <!-- Layer 4: Monitoring -->
+  <rect x="60" y="690" width="1080" height="100" rx="12" fill="#f3e8ff" stroke="#a855f7" stroke-width="2"/>
+  <text x="80" y="718" font-size="14" font-weight="700" fill="#6b21a8">WATCHDOGS — monitoring &amp; security (always on)</text>
+  <text x="80" y="736" font-size="12" fill="#475569">Cross-cutting safety nets. They watch everything else.</text>
+
+  <g>
+    <rect x="100" y="748" width="240" height="32" rx="6" fill="white" stroke="#a855f7"/>
+    <text x="220" y="769" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Logs &amp; alerts</text>
+  </g>
+
+  <g>
+    <rect x="360" y="748" width="240" height="32" rx="6" fill="white" stroke="#a855f7"/>
+    <text x="480" y="769" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Error tracking</text>
+  </g>
+
+  <g>
+    <rect x="620" y="748" width="240" height="32" rx="6" fill="white" stroke="#a855f7"/>
+    <text x="740" y="769" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Audit log</text>
+  </g>
+
+  <g>
+    <rect x="880" y="748" width="240" height="32" rx="6" fill="white" stroke="#a855f7"/>
+    <text x="1000" y="769" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Backups</text>
+  </g>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0 0, 10 5, 0 10" fill="#94a3b8"/>
+    </marker>
+  </defs>
+</svg>

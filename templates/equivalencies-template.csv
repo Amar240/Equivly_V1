@@ -1,0 +1,4 @@
+source_school_name,source_school_state,source_course_code,source_course_title,target_course_code,target_course_title,credit_hours,equivalency_type,effective_date_start,effective_date_end,notes
+Delaware Technical Community College,DE,ACC 105,Managerial Accounting,ACCT 208,Managerial Accounting,3,DIRECT,2024-08-15,,Requires C or better
+Delaware Technical Community College,DE,MAT 153,Calculus I,MATH 241,Calculus I,4,DIRECT,2024-08-15,,
+Delaware Technical Community College,DE,ENG 101,English Composition,ENGL 110,Critical Reading and Writing,3,DIRECT,2022-08-15,2026-05-30,

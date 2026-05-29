@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="-apple-system, system-ui, Segoe UI, sans-serif">
+  <title>Who Can Do What in Equivly</title>
+  <desc>A use-case style diagram showing the four kinds of users and what each is allowed to do.</desc>
+
+  <text x="600" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">Who Can Do What</text>
+  <text x="600" y="66" text-anchor="middle" font-size="14" fill="#64748b">The four kinds of users and what each is allowed to do</text>
+
+  <!-- Actors (left side) -->
+  <g>
+    <!-- Student stick figure -->
+    <circle cx="100" cy="170" r="20" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <line x1="100" y1="190" x2="100" y2="225" stroke="#3b82f6" stroke-width="2"/>
+    <line x1="80" y1="205" x2="120" y2="205" stroke="#3b82f6" stroke-width="2"/>
+    <line x1="100" y1="225" x2="80" y2="250" stroke="#3b82f6" stroke-width="2"/>
+    <line x1="100" y1="225" x2="120" y2="250" stroke="#3b82f6" stroke-width="2"/>
+    <text x="100" y="280" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Student</text>
+    <text x="100" y="298" text-anchor="middle" font-size="11" fill="#64748b">Free, public</text>
+  </g>
+
+  <g>
+    <circle cx="100" cy="370" r="20" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+    <line x1="100" y1="390" x2="100" y2="425" stroke="#22c55e" stroke-width="2"/>
+    <line x1="80" y1="405" x2="120" y2="405" stroke="#22c55e" stroke-width="2"/>
+    <line x1="100" y1="425" x2="80" y2="450" stroke="#22c55e" stroke-width="2"/>
+    <line x1="100" y1="425" x2="120" y2="450" stroke="#22c55e" stroke-width="2"/>
+    <text x="100" y="480" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Registrar</text>
+    <text x="100" y="498" text-anchor="middle" font-size="11" fill="#64748b">Phase 2 (later)</text>
+  </g>
+
+  <g>
+    <circle cx="100" cy="570" r="20" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+    <line x1="100" y1="590" x2="100" y2="625" stroke="#f59e0b" stroke-width="2"/>
+    <line x1="80" y1="605" x2="120" y2="605" stroke="#f59e0b" stroke-width="2"/>
+    <line x1="100" y1="625" x2="80" y2="650" stroke="#f59e0b" stroke-width="2"/>
+    <line x1="100" y1="625" x2="120" y2="650" stroke="#f59e0b" stroke-width="2"/>
+    <text x="100" y="680" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Us (admins)</text>
+    <text x="100" y="698" text-anchor="middle" font-size="11" fill="#64748b">You + Alec</text>
+  </g>
+
+  <!-- The boundary box (the system) -->
+  <rect x="290" y="120" width="660" height="600" rx="20" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="620" y="148" text-anchor="middle" font-size="14" font-weight="700" fill="#475569">EQUIVLY PLATFORM</text>
+
+  <!-- Use cases for Student -->
+  <g>
+    <ellipse cx="500" cy="180" rx="140" ry="22" fill="white" stroke="#3b82f6" stroke-width="2"/>
+    <text x="500" y="186" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Search for course equivalents</text>
+    <line x1="120" y1="170" x2="362" y2="180" stroke="#3b82f6" stroke-width="1.5"/>
+  </g>
+
+  <g>
+    <ellipse cx="500" cy="225" rx="140" ry="22" fill="white" stroke="#3b82f6" stroke-width="2"/>
+    <text x="500" y="231" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Save courses + see savings</text>
+    <line x1="120" y1="170" x2="362" y2="222" stroke="#3b82f6" stroke-width="1.5"/>
+  </g>
+
+  <g>
+    <ellipse cx="500" cy="270" rx="140" ry="22" fill="white" stroke="#3b82f6" stroke-width="2"/>
+    <text x="500" y="276" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Look up AP/IB/CLEP credit</text>
+    <line x1="120" y1="170" x2="362" y2="265" stroke="#3b82f6" stroke-width="1.5"/>
+  </g>
+
+  <g>
+    <ellipse cx="500" cy="315" rx="140" ry="22" fill="white" stroke="#3b82f6" stroke-width="2"/>
+    <text x="500" y="321" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Upload degree audit (PDF)</text>
+    <line x1="120" y1="170" x2="362" y2="310" stroke="#3b82f6" stroke-width="1.5"/>
+  </g>
+
+  <g>
+    <ellipse cx="800" cy="225" rx="120" ry="22" fill="white" stroke="#3b82f6" stroke-width="2"/>
+    <text x="800" y="231" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Plan their semesters</text>
+    <line x1="120" y1="170" x2="685" y2="222" stroke="#3b82f6" stroke-width="1.5"/>
+  </g>
+
+  <g>
+    <ellipse cx="800" cy="270" rx="120" ry="22" fill="white" stroke="#3b82f6" stroke-width="2"/>
+    <text x="800" y="276" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Track their checklist</text>
+    <line x1="120" y1="170" x2="685" y2="265" stroke="#3b82f6" stroke-width="1.5"/>
+  </g>
+
+  <!-- Use cases for Registrar (Phase 2) -->
+  <g>
+    <ellipse cx="500" cy="400" rx="140" ry="22" fill="white" stroke="#22c55e" stroke-width="2" stroke-dasharray="3 2"/>
+    <text x="500" y="406" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Review pre-approval requests</text>
+    <line x1="120" y1="370" x2="362" y2="400" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="3 2"/>
+  </g>
+
+  <g>
+    <ellipse cx="500" cy="445" rx="140" ry="22" fill="white" stroke="#22c55e" stroke-width="2" stroke-dasharray="3 2"/>
+    <text x="500" y="451" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Evaluate new courses</text>
+    <line x1="120" y1="370" x2="362" y2="445" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="3 2"/>
+  </g>
+
+  <g>
+    <ellipse cx="800" cy="400" rx="130" ry="22" fill="white" stroke="#22c55e" stroke-width="2" stroke-dasharray="3 2"/>
+    <text x="800" y="406" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">See AI match suggestions</text>
+    <line x1="120" y1="370" x2="675" y2="400" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="3 2"/>
+  </g>
+
+  <g>
+    <ellipse cx="800" cy="445" rx="130" ry="22" fill="white" stroke="#22c55e" stroke-width="2" stroke-dasharray="3 2"/>
+    <text x="800" y="451" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Pull audit log of decisions</text>
+    <line x1="120" y1="370" x2="675" y2="445" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="3 2"/>
+  </g>
+
+  <!-- Use cases for Admins (us) -->
+  <g>
+    <ellipse cx="500" cy="540" rx="140" ry="22" fill="white" stroke="#f59e0b" stroke-width="2"/>
+    <text x="500" y="546" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Onboard new schools</text>
+    <line x1="120" y1="570" x2="362" y2="545" stroke="#f59e0b" stroke-width="1.5"/>
+  </g>
+
+  <g>
+    <ellipse cx="500" cy="585" rx="140" ry="22" fill="white" stroke="#f59e0b" stroke-width="2"/>
+    <text x="500" y="591" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Upload school CSV data</text>
+    <line x1="120" y1="570" x2="362" y2="585" stroke="#f59e0b" stroke-width="1.5"/>
+  </g>
+
+  <g>
+    <ellipse cx="500" cy="630" rx="140" ry="22" fill="white" stroke="#f59e0b" stroke-width="2"/>
+    <text x="500" y="636" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Configure school branding</text>
+    <line x1="120" y1="570" x2="362" y2="630" stroke="#f59e0b" stroke-width="1.5"/>
+  </g>
+
+  <g>
+    <ellipse cx="800" cy="540" rx="130" ry="22" fill="white" stroke="#f59e0b" stroke-width="2"/>
+    <text x="800" y="546" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Track sales pipeline</text>
+    <line x1="120" y1="570" x2="675" y2="540" stroke="#f59e0b" stroke-width="1.5"/>
+  </g>
+
+  <g>
+    <ellipse cx="800" cy="585" rx="130" ry="22" fill="white" stroke="#f59e0b" stroke-width="2"/>
+    <text x="800" y="591" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">View audit log</text>
+    <line x1="120" y1="570" x2="675" y2="585" stroke="#f59e0b" stroke-width="1.5"/>
+  </g>
+
+  <g>
+    <ellipse cx="800" cy="630" rx="130" ry="22" fill="white" stroke="#f59e0b" stroke-width="2"/>
+    <text x="800" y="636" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Monitor system health</text>
+    <line x1="120" y1="570" x2="675" y2="630" stroke="#f59e0b" stroke-width="1.5"/>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(990, 170)">
+    <rect x="0" y="0" width="180" height="160" rx="8" fill="white" stroke="#e2e8f0"/>
+    <text x="14" y="22" font-size="12" font-weight="700" fill="#0f172a">Legend</text>
+    <line x1="14" y1="40" x2="40" y2="40" stroke="#3b82f6" stroke-width="2"/>
+    <text x="48" y="44" font-size="11" fill="#475569">Student (live now)</text>
+    <line x1="14" y1="64" x2="40" y2="64" stroke="#f59e0b" stroke-width="2"/>
+    <text x="48" y="68" font-size="11" fill="#475569">Admin (live now)</text>
+    <line x1="14" y1="88" x2="40" y2="88" stroke="#22c55e" stroke-width="2" stroke-dasharray="3 2"/>
+    <text x="48" y="92" font-size="11" fill="#475569">Registrar (Phase 2)</text>
+    <text x="14" y="120" font-size="11" fill="#64748b">Dashed = future feature</text>
+    <text x="14" y="138" font-size="11" fill="#64748b">Solid = built now</text>
+  </g>
+</svg>

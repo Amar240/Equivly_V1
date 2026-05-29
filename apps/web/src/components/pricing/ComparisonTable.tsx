@@ -31,7 +31,7 @@ export default function ComparisonTable() {
       <div className="container mx-auto max-w-5xl">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-5xl font-extrabold text-slate-800 mb-4">Compare Plans</h2>
-          <p className="text-xl text-slate-500 font-bold">See exactly what's included.</p>
+          <p className="text-xl text-slate-500 font-bold">See exactly what&apos;s included.</p>
         </div>
 
         <div className="bg-white rounded-[2rem] border-4 border-slate-100 shadow-xl overflow-hidden">

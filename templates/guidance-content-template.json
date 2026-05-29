@@ -1,0 +1,179 @@
+{
+  "school_name": "University of Delaware",
+  "school_state": "DE",
+  "audiences": [
+    {
+      "audience": "enrolled",
+      "description": "Currently enrolled students at this school finding equivalents at community colleges",
+      "steps": [
+        {
+          "step_order": 1,
+          "step_key": "find_equivalent",
+          "title": "Find an approved equivalent",
+          "description": "Search Equivly for community-college courses that are pre-approved to transfer to your UD requirement.",
+          "action_label": "Search equivalencies",
+          "action_url": "https://app.equivly.com/explore",
+          "estimated_duration_text": "5 minutes",
+          "prerequisites": []
+        },
+        {
+          "step_order": 2,
+          "step_key": "pre_approval",
+          "title": "Get advisor pre-approval",
+          "description": "Book your advisor and submit a pre-approval request for the course before you enroll. UD will not award credit for unapproved courses taken elsewhere.",
+          "action_label": "Book your UD advisor",
+          "action_url": "REPLACE_WITH_REAL_UD_ADVISOR_BOOKING_URL",
+          "estimated_duration_text": "1-2 weeks",
+          "prerequisites": ["find_equivalent"]
+        },
+        {
+          "step_order": 3,
+          "step_key": "enroll_at_cc",
+          "title": "Enroll at the community college",
+          "description": "Once pre-approval is granted, register for the course at the source institution.",
+          "action_label": "Find CC enrollment instructions",
+          "action_url": "REPLACE_WITH_CC_ENROLLMENT_URL",
+          "estimated_duration_text": "Varies",
+          "prerequisites": ["pre_approval"]
+        },
+        {
+          "step_order": 4,
+          "step_key": "complete",
+          "title": "Complete the course with a passing grade",
+          "description": "UD requires a C or better for transfer credit on most equivalencies. Verify the grade requirement on your specific equivalency.",
+          "action_label": null,
+          "action_url": null,
+          "estimated_duration_text": "Full term",
+          "prerequisites": ["enroll_at_cc"]
+        },
+        {
+          "step_order": 5,
+          "step_key": "request_transcript",
+          "title": "Request an official transcript from the CC",
+          "description": "Submit an official transcript request to the community college. Most CCs require a fee and 5-10 business days.",
+          "action_label": null,
+          "action_url": null,
+          "estimated_duration_text": "1-2 weeks",
+          "prerequisites": ["complete"]
+        },
+        {
+          "step_order": 6,
+          "step_key": "submit_transcript",
+          "title": "Send the transcript to UD's registrar",
+          "description": "Have the CC send the official transcript directly to UD. This is critical — student-handled transcripts are not accepted.",
+          "action_label": "UD transcript submission",
+          "action_url": "REPLACE_WITH_REAL_UD_TRANSCRIPT_URL",
+          "estimated_duration_text": "1 week",
+          "prerequisites": ["request_transcript"]
+        },
+        {
+          "step_order": 7,
+          "step_key": "confirm_posted",
+          "title": "Confirm credit posts to your degree audit",
+          "description": "Check your UD degree audit (Stellic) within 2-3 weeks of submission. If credit hasn't posted, contact the registrar.",
+          "action_label": "Check Stellic",
+          "action_url": "REPLACE_WITH_REAL_UD_STELLIC_URL",
+          "estimated_duration_text": "2-3 weeks",
+          "prerequisites": ["submit_transcript"]
+        }
+      ]
+    },
+    {
+      "audience": "incoming_cc",
+      "description": "Students transferring in from a community college",
+      "steps": [
+        {
+          "step_order": 1,
+          "step_key": "see_what_transfers",
+          "title": "See how your credits will transfer",
+          "description": "Search the courses you've completed at your CC against UD's equivalency table.",
+          "action_label": "Search your courses",
+          "action_url": "https://app.equivly.com/explore",
+          "estimated_duration_text": "10 minutes"
+        },
+        {
+          "step_order": 2,
+          "step_key": "apply_transfer",
+          "title": "Apply as a transfer student",
+          "description": "Submit your transfer application to UD admissions.",
+          "action_label": "UD transfer admissions",
+          "action_url": "REPLACE_WITH_REAL_UD_TRANSFER_ADMISSIONS_URL",
+          "prerequisites": ["see_what_transfers"]
+        },
+        {
+          "step_order": 3,
+          "step_key": "send_official_transcript_with_app",
+          "title": "Send your official transcript with your application",
+          "description": "Have your CC send your official transcript directly to UD admissions.",
+          "prerequisites": ["apply_transfer"]
+        },
+        {
+          "step_order": 4,
+          "step_key": "review_evaluation",
+          "title": "Review your transfer credit evaluation",
+          "description": "After admission, UD will send you an official transfer credit evaluation. Compare this to what Equivly showed you.",
+          "prerequisites": ["send_official_transcript_with_app"]
+        }
+      ]
+    },
+    {
+      "audience": "incoming_4yr",
+      "description": "Students transferring in from another four-year college",
+      "steps": [
+        {
+          "step_order": 1,
+          "step_key": "see_what_transfers",
+          "title": "See how your credits will transfer",
+          "description": "Search your completed courses against UD's equivalency table.",
+          "action_url": "https://app.equivly.com/explore"
+        },
+        {
+          "step_order": 2,
+          "step_key": "apply_transfer",
+          "title": "Apply as a transfer student",
+          "action_url": "REPLACE_WITH_REAL_UD_TRANSFER_ADMISSIONS_URL"
+        },
+        {
+          "step_order": 3,
+          "step_key": "send_official_transcript",
+          "title": "Send your official transcript",
+          "description": "Have your current school send your official transcript to UD admissions."
+        },
+        {
+          "step_order": 4,
+          "step_key": "review_evaluation",
+          "title": "Review your transfer credit evaluation"
+        }
+      ]
+    },
+    {
+      "audience": "highschool",
+      "description": "High school students with AP, IB, or CLEP credit who plan to attend this school",
+      "steps": [
+        {
+          "step_order": 1,
+          "step_key": "look_up_credit",
+          "title": "Look up your AP/IB/CLEP credit",
+          "description": "See exactly which UD courses your exam scores will earn credit for.",
+          "action_label": "AP/IB/CLEP lookup",
+          "action_url": "https://app.equivly.com/exam-credit"
+        },
+        {
+          "step_order": 2,
+          "step_key": "send_scores",
+          "title": "Send your official scores to UD",
+          "description": "Request that the College Board (AP/CLEP) or IB sends your official scores directly to UD.",
+          "action_label": "Send AP scores to UD",
+          "action_url": "REPLACE_WITH_REAL_AP_SEND_SCORES_URL",
+          "prerequisites": ["look_up_credit"]
+        },
+        {
+          "step_order": 3,
+          "step_key": "confirm_posted",
+          "title": "Confirm credit posts after enrollment",
+          "description": "Once you're enrolled, check Stellic to confirm credit was awarded for your exams."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 "use client";
 
-import { CheckCircle, DollarSign, TrendingUp, Check } from "lucide-react";
+import { CheckCircle, DollarSign, TrendingUp } from "lucide-react";
 
 export default function PricingROI() {
   return (

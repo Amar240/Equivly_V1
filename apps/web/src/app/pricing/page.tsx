@@ -2,7 +2,6 @@
 
 import Navbar from "@/components/landing/Navbar";
 import Footer from "@/components/landing/Footer";
-import PricingHero from "@/components/pricing/PricingHero";
 import PricingPlans from "@/components/pricing/PricingPlans";
 import ComparisonTable from "@/components/pricing/ComparisonTable";
 import PageHero from "@/components/layout/PageHero";

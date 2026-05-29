@@ -1,6 +1,5 @@
 "use client";
 
-import { Button } from "@repo/ui";
 import Link from "next/link";
 import { Check, Star, Users } from "lucide-react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@repo/ui";
@@ -30,7 +29,7 @@ export default function PricingPlans() {
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-extrabold text-slate-800 mb-4">Choose Your Plan</h2>
-          <p className="text-xl text-slate-500 font-bold">Start free and upgrade when you're ready.</p>
+          <p className="text-xl text-slate-500 font-bold">Start free and upgrade when you&apos;re ready.</p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto">

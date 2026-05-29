@@ -1,6 +1,6 @@
 "use client";
 
-import { Info, GraduationCap } from "lucide-react";
+import { Info } from "lucide-react";
 
 export default function WhyItMatters() {
   return (

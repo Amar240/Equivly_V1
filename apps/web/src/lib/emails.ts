@@ -96,6 +96,8 @@ export async function sendWelcomeEmail(email: string) {
 
 export async function sendPartnerWelcomeEmail(email: string, fullName: string, partnerRoles: string[]) {
   try {
+    const rolesSummary = partnerRoles.length ? partnerRoles.join(", ") : "partner";
+
     await resend.emails.send({
       from: 'Equivly <support@equivly.com>',
       to: email,
@@ -113,10 +115,10 @@ export async function sendPartnerWelcomeEmail(email: string, fullName: string, p
 
             <p style="margin:0 0 14px 0;">Hey there!</p>
 
-            <p style="margin:0 0 18px 0;">
-              Thanks for your interest in becoming an Equivly Partner${fullName ? `, ${fullName}` : ""
-        }! You're officially on the waitlist.
-            </p>
+	            <p style="margin:0 0 18px 0;">
+	              Thanks for your interest in becoming an Equivly Partner${fullName ? `, ${fullName}` : ""
+	        }! You're officially on the waitlist as a ${rolesSummary}.
+	            </p>
 
             <h2 style="margin:0 0 8px 0; font-size:16px;">What's the Equivly Partner Program?</h2>
             <p style="margin:0 0 18px 0;">

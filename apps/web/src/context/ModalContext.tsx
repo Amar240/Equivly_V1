@@ -1,7 +1,6 @@
 "use client";
 
-import { createContext, useContext, useState, ReactNode, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
+import { createContext, useContext, useState, ReactNode } from "react";
 
 interface ModalContextType {
   isPartnerOpen: boolean;

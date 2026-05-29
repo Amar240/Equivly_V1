@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { Button } from "@repo/ui";
 
 export default function PricingHero() {
 

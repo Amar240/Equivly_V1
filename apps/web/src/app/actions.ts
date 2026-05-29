@@ -3,7 +3,7 @@
 import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
 import { after } from "next/server";
-import { sendWelcomeEmail, sendPartnerWelcomeEmail } from "@/lib/emails";
+import { sendPartnerWelcomeEmail } from "@/lib/emails";
 
 // Schema for validation
 // Schema for validation
@@ -59,7 +59,8 @@ export async function submitPartnerApplication(prevState: State, formData: FormD
     };
   }
 
-  let { email, fullName, partnerRoles, otherPartnerRole, instagramHandle, tiktokHandle, linkedinHandle } = validatedFields.data;
+  const { email, fullName, otherPartnerRole, instagramHandle, tiktokHandle, linkedinHandle } = validatedFields.data;
+  let { partnerRoles } = validatedFields.data;
 
   // Handle "Other" specific logic for partner roles
   if (otherPartnerRole?.trim()) {

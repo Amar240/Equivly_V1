@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 920" font-family="-apple-system, system-ui, Segoe UI, sans-serif">
+  <title>What Happens When a Student Uses Equivly</title>
+  <desc>A step-by-step walkthrough of one student searching for a course equivalency, from the moment she opens the app to seeing her checklist update.</desc>
+
+  <text x="600" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">What Happens When Sarah Searches for a Course</text>
+  <text x="600" y="66" text-anchor="middle" font-size="14" fill="#64748b">A real student journey, from click to result</text>
+
+  <!-- Lifelines -->
+  <g font-size="13" font-weight="700" fill="#0f172a">
+    <rect x="60"  y="100" width="180" height="40" rx="8" fill="#dbeafe" stroke="#3b82f6"/>
+    <text x="150" y="125" text-anchor="middle">Sarah (student)</text>
+    <line x1="150" y1="140" x2="150" y2="860" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+
+    <rect x="290" y="100" width="180" height="40" rx="8" fill="#dcfce7" stroke="#22c55e"/>
+    <text x="380" y="125" text-anchor="middle">Equivly App</text>
+    <line x1="380" y1="140" x2="380" y2="860" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+
+    <rect x="520" y="100" width="180" height="40" rx="8" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="610" y="125" text-anchor="middle">Database</text>
+    <line x1="610" y1="140" x2="610" y2="860" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+
+    <rect x="750" y="100" width="180" height="40" rx="8" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="840" y="125" text-anchor="middle">AI</text>
+    <line x1="840" y1="140" x2="840" y2="860" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+
+    <rect x="980" y="100" width="180" height="40" rx="8" fill="#f3e8ff" stroke="#a855f7"/>
+    <text x="1070" y="125" text-anchor="middle">Audit Log</text>
+    <line x1="1070" y1="140" x2="1070" y2="860" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Step 1 -->
+  <g>
+    <circle cx="80" cy="190" r="14" fill="#0f172a"/>
+    <text x="80" y="195" text-anchor="middle" font-size="12" font-weight="700" fill="white">1</text>
+    <text x="110" y="194" font-size="13" fill="#0f172a" font-weight="600">Sarah opens Equivly and types "MATH 241"</text>
+    <line x1="150" y1="210" x2="378" y2="210" stroke="#0f172a" stroke-width="2" marker-end="url(#arrowhead2)"/>
+    <text x="265" y="205" text-anchor="middle" font-size="11" fill="#64748b">search</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g>
+    <circle cx="80" cy="260" r="14" fill="#0f172a"/>
+    <text x="80" y="265" text-anchor="middle" font-size="12" font-weight="700" fill="white">2</text>
+    <text x="110" y="264" font-size="13" fill="#0f172a" font-weight="600">App asks the database for matching courses</text>
+    <line x1="380" y1="280" x2="608" y2="280" stroke="#0f172a" stroke-width="2" marker-end="url(#arrowhead2)"/>
+    <text x="495" y="275" text-anchor="middle" font-size="11" fill="#64748b">find courses</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g>
+    <circle cx="80" cy="330" r="14" fill="#0f172a"/>
+    <text x="80" y="335" text-anchor="middle" font-size="12" font-weight="700" fill="white">3</text>
+    <text x="110" y="334" font-size="13" fill="#0f172a" font-weight="600">Database returns 3 matches in under 50ms</text>
+    <line x1="608" y1="350" x2="382" y2="350" stroke="#0f172a" stroke-width="2" marker-end="url(#arrowhead2)"/>
+    <text x="495" y="345" text-anchor="middle" font-size="11" fill="#64748b">3 results</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g>
+    <circle cx="80" cy="400" r="14" fill="#0f172a"/>
+    <text x="80" y="405" text-anchor="middle" font-size="12" font-weight="700" fill="white">4</text>
+    <text x="110" y="404" font-size="13" fill="#0f172a" font-weight="600">App shows Sarah the results</text>
+    <line x1="378" y1="420" x2="152" y2="420" stroke="#0f172a" stroke-width="2" marker-end="url(#arrowhead2)"/>
+    <text x="265" y="415" text-anchor="middle" font-size="11" fill="#64748b">3 courses + savings</text>
+  </g>
+
+  <!-- Step 5 -->
+  <g>
+    <circle cx="80" cy="470" r="14" fill="#0f172a"/>
+    <text x="80" y="475" text-anchor="middle" font-size="12" font-weight="700" fill="white">5</text>
+    <text x="110" y="474" font-size="13" fill="#0f172a" font-weight="600">Sarah clicks "MATH 241 - Calculus I"</text>
+    <line x1="150" y1="490" x2="378" y2="490" stroke="#0f172a" stroke-width="2" marker-end="url(#arrowhead2)"/>
+  </g>
+
+  <!-- Step 6 -->
+  <g>
+    <circle cx="80" cy="540" r="14" fill="#0f172a"/>
+    <text x="80" y="545" text-anchor="middle" font-size="12" font-weight="700" fill="white">6</text>
+    <text x="110" y="544" font-size="13" fill="#0f172a" font-weight="600">App finds approved equivalents at community colleges</text>
+    <line x1="380" y1="560" x2="608" y2="560" stroke="#0f172a" stroke-width="2" marker-end="url(#arrowhead2)"/>
+    <text x="495" y="555" text-anchor="middle" font-size="11" fill="#64748b">find equivalents</text>
+  </g>
+
+  <!-- Step 7 -->
+  <g>
+    <circle cx="80" cy="610" r="14" fill="#0f172a"/>
+    <text x="80" y="615" text-anchor="middle" font-size="12" font-weight="700" fill="white">7</text>
+    <text x="110" y="614" font-size="13" fill="#0f172a" font-weight="600">Database calculates savings ($1,200 per course)</text>
+    <line x1="608" y1="630" x2="382" y2="630" stroke="#0f172a" stroke-width="2" marker-end="url(#arrowhead2)"/>
+    <text x="495" y="625" text-anchor="middle" font-size="11" fill="#64748b">5 equivalents + $</text>
+  </g>
+
+  <!-- Step 8 -->
+  <g>
+    <circle cx="80" cy="680" r="14" fill="#0f172a"/>
+    <text x="80" y="685" text-anchor="middle" font-size="12" font-weight="700" fill="white">8</text>
+    <text x="110" y="684" font-size="13" fill="#0f172a" font-weight="600">Sarah saves the course she likes</text>
+    <line x1="150" y1="700" x2="378" y2="700" stroke="#0f172a" stroke-width="2" marker-end="url(#arrowhead2)"/>
+    <text x="265" y="695" text-anchor="middle" font-size="11" fill="#64748b">save</text>
+  </g>
+
+  <!-- Step 9 -->
+  <g>
+    <circle cx="80" cy="750" r="14" fill="#0f172a"/>
+    <text x="80" y="755" text-anchor="middle" font-size="12" font-weight="700" fill="white">9</text>
+    <text x="110" y="754" font-size="13" fill="#0f172a" font-weight="600">Saves the action; checklist updates with next step</text>
+    <line x1="380" y1="770" x2="608" y2="770" stroke="#0f172a" stroke-width="2" marker-end="url(#arrowhead2)"/>
+    <line x1="380" y1="790" x2="1068" y2="790" stroke="#a855f7" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrowhead3)"/>
+    <text x="724" y="786" text-anchor="middle" font-size="11" fill="#a855f7">log: Sarah saved a course</text>
+  </g>
+
+  <!-- Step 10 -->
+  <g>
+    <circle cx="80" cy="830" r="14" fill="#0f172a"/>
+    <text x="80" y="835" text-anchor="middle" font-size="12" font-weight="700" fill="white">10</text>
+    <text x="110" y="834" font-size="13" fill="#0f172a" font-weight="600">Sarah sees: "Next step — book your UD advisor"</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="900" text-anchor="middle" font-size="13" fill="#475569" font-style="italic">Total time: under 1 second. Total AI calls: zero. (AI is only used for degree audit uploads.)</text>
+
+  <defs>
+    <marker id="arrowhead2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0 0, 10 5, 0 10" fill="#0f172a"/>
+    </marker>
+    <marker id="arrowhead3" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0 0, 10 5, 0 10" fill="#a855f7"/>
+    </marker>
+  </defs>
+</svg>
